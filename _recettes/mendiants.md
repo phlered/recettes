@@ -4,6 +4,8 @@ title: Mendiants
 tags: [chocolat, festif, amande, noix, noisette, fruits confits, gourmandise]
 ---
 
+![illustration de la recette]({{ site.baseurl }}/images/mendiants.jpeg)
+
 # Mendiants
 
 ## Ingrédients (40 pièces)
@@ -23,6 +25,3 @@ tags: [chocolat, festif, amande, noix, noisette, fruits confits, gourmandise]
 ## Astuces
 
 -   Varier la proportion de chocolat au lait et de chocolat noir selon vos goûts.
-
-
-<!-- Image : ![illustration de la recette]({{ site.baseurl }}/images/mendiants.jpg) -->
