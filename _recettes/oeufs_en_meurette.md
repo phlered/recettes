@@ -1,0 +1,46 @@
+---
+layout: default
+title: Oeufs en meurette
+tags: [oeufs, meurette, bourguignon, entrée chaude, entrée, plat principal, vin rouge, facile]
+---
+
+![illustration de la recette]({{ site.baseurl }}/images/oeufs_en_meurette.png)
+
+# Oeufs en meurette
+
+## Ingrédients (4 personnes)
+
+-   100 ml de vinaigre pour cuire les oeufs
+-   250 g de champignons de Paris 
+-   50 g de beurre
+-   8 oeufs
+-   8 tranches de pain
+
+Pour la sauce :
+
+-   200 g de lardons fumés
+-   5 échalottes
+-   thym éventuellement
+-   1 cuillère à soupe de farine
+-   75 cl de vin rouge corsé (par exemple un côte du Rhône)
+-   laurier éventuellement
+
+## Préparation
+
+1.  Couper de belles tranches dans le pain puis les sauter au beurre et les réserver.
+2.  Dans une cocotte, sauter les champignons dans un peu de beurre, les réserver et les ajouter à la sauce en fin de cuisson.
+3.  Dans la cocotte vidée, mettre les échalottes ciselées avec le beurre, ajouter les lardons fumés.
+4.  Quand le tout est doré ajouter deux cuillerées de farine, remuer le tout en ajoutant le vin, le thym et le laurier.
+5.  Faire réduire la sauce, laisser bien épaissir. (la sauce est cuite quand on ne sent plus l'odeur de l'alcool du vin).
+6.  En fin de cuisson, ajouter deux carrés de chocolat noir pour lier la sauce et lui donner un goût plus rond. Saler et poivrer à votre convenance.
+7.  Casser les oeufs et les pocher dans de l'eau vinaigrée frémissante.
+8.  Les laisser environ 2 mn 30 puis les égoutter sur du papier absorbant.
+9.  Dresser les oeufs sur les tranches de pain, napper de sauce et servir aussitôt.
+
+## Astuces
+
+-   Recette typiquement bourguignonne.
+-   La sauce peut être préparée à l'avance et réchauffée au moment de servir.
+-   Les carrés de chocolat est une astuce donnée par un cuisinier pour le boeuf bourguignon, mais elle est très efficace pour cette recette également.
+
+[Source : Marmiton](https://www.marmiton.org/recettes/recette_oeufs-en-meurette_22037.aspx)
