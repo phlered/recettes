@@ -1,5 +1,5 @@
 ---
-description: Crée une recette dans _recettes/ — soit à partir d'une URL de site de cuisine (/recette https://...), soit une fiche vierge à remplir (/recette Titre de la recette)
+description: Crée une recette dans _recettes/ — depuis une URL de site de cuisine (/recette https://...), depuis un PDF de recette (/recette fichier.pdf), ou une fiche vierge à remplir (/recette Titre de la recette)
 ---
 
 Tu crées une fiche de recette dans le projet **recettes** (site Jekyll), sans faire de commit ni de push (c'est le rôle de `/push`).
@@ -8,11 +8,12 @@ Tu crées une fiche de recette dans le projet **recettes** (site Jekyll), sans f
 
 `$ARGUMENTS`
 
-Deux cas possibles :
+Trois cas possibles :
 
 - **L'argument commence par `http://` ou `https://`** → mode **IMPORT** : récupère la recette depuis cette URL.
+- **L'argument désigne un PDF** (se termine par `.pdf`, ou un chemin/PDF joint dans la conversation) → mode **PDF** : suis intégralement le skill **`recette-depuis-pdf`** (conversion du PDF en texte ou en images, lecture, extraction fidèle, recadrage éventuel de l'illustration, création de la fiche).
 - **Sinon** → mode **VIERGE** : crée une fiche à remplir à la main, dont le titre est la chaîne reçue.
-- Si l'argument est vide → pose **une seule question fermée** demandant soit une URL, soit un titre.
+- Si l'argument est vide → pose **une seule question fermée** demandant soit une URL, soit un PDF, soit un titre.
 
 ---
 
