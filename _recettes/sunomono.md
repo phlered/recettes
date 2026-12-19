@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Sunomono"
+tags: [entrée, salade, concombre, japonaise, vegan]
 source: "https://recettesb.blogspot.com/2020/11/sunomono.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/sunomono.png"

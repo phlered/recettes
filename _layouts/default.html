@@ -8,7 +8,14 @@ layout: null
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }}</title>
+    {% assign _img_parts = content | split: 'images/' %}
+    {% assign _img_name = _img_parts[1] | split: ')' | first | split: '"' | first | strip %}
+    {% seo %}
+    {% if _img_parts.size > 1 and _img_name != '' %}
+    <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/images/{{ _img_name }}">
+    <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/images/{{ _img_name }}">
+    {% endif %}
+    <meta name="theme-color" content="#0f1117">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>">
     <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
   </head>
@@ -21,6 +28,7 @@ layout: null
         </a>
         <div class="search-bar" id="searchBar">
           <input type="text" id="headerSearchInput" placeholder="Rechercher une recette..." />
+          <button type="button" id="headerSearchSubmitBtn" aria-label="Rechercher">🔍</button>
           <button type="button" id="clearSearchBtn" aria-label="Effacer la recherche">✖</button>
         </div>
         <div class="recipe-nav" id="recipeNav" style="display: none;">
@@ -36,6 +44,7 @@ layout: null
     <script>
     (function() {
       const searchInput = document.getElementById("headerSearchInput");
+      const searchSubmitBtn = document.getElementById("headerSearchSubmitBtn");
       const clearBtn = document.getElementById("clearSearchBtn");
       const recetteCards = document.getElementById("recetteCards");
       const recettesTitle = document.getElementById("recettes-title");
@@ -45,7 +54,8 @@ layout: null
       const nextBtn = document.getElementById("nextRecipeBtn");
       
       const isRecipePage = document.body.classList.contains('recette-page');
-      const isHomePage = !isRecipePage;
+      const isHomePage = !!recetteCards;
+      const searchPageUrl = "{{ '/search/' | relative_url }}";
       
       // ===== Gestion de l'historique des recettes =====
       function getRecipeHistory() {
@@ -171,18 +181,65 @@ layout: null
       
       function clearSearch() {
         searchInput.value = '';
-        filterRecipes();
+        if (recetteCards) filterRecipes();
+        updateClearButton();
         searchInput.focus();
       }
       
-      if (isHomePage) {
-        if (searchInput) {
+      function updateClearButton() {
+        if (!clearBtn || !searchInput) return;
+        clearBtn.style.display = searchInput.value.trim() !== '' ? 'flex' : 'none';
+      }
+
+      if (clearBtn) {
+        clearBtn.addEventListener("click", clearSearch);
+        clearBtn.style.display = 'none'; // Caché par défaut
+      }
+
+      function goToSearchPage() {
+        const q = searchInput.value.trim();
+        window.location.href = searchPageUrl + (q ? '?q=' + encodeURIComponent(q) : '');
+      }
+
+      if (searchSubmitBtn) {
+        searchSubmitBtn.addEventListener("click", () => {
+          if (isHomePage) {
+            filterRecipes();
+            searchInput.focus();
+          } else {
+            goToSearchPage();
+          }
+        });
+      }
+
+      if (searchInput) {
+        if (isHomePage) {
           searchInput.addEventListener("input", debounce(filterRecipes, 200));
+          searchInput.addEventListener("keydown", (event) => {
+            if (event.key === "Enter") {
+              event.preventDefault();
+              filterRecipes();
+            }
+          });
+        } else {
+          // Sur les autres pages : Entrée (ou le bouton 🔍) lance la recherche sur la page dédiée
+          searchInput.addEventListener("keydown", (event) => {
+            if (event.key === "Enter") {
+              event.preventDefault();
+              goToSearchPage();
+            }
+          });
+          searchInput.addEventListener("input", updateClearButton);
         }
-        
-        if (clearBtn) {
-          clearBtn.addEventListener("click", clearSearch);
-          clearBtn.style.display = 'none'; // Caché par défaut
+
+        // Sur la page Recherche, reprendre la requête de l'URL dans la barre du haut
+        const cleanSearchPath = searchPageUrl.replace(/\/$/, '');
+        if (window.location.pathname.indexOf(cleanSearchPath) === 0) {
+          const qParam = new URLSearchParams(window.location.search).get('q');
+          if (qParam) {
+            searchInput.value = qParam;
+            updateClearButton();
+          }
         }
       }
     })();

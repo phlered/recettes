@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Salade de pastèque et féta"
+tags: [entrée, salade, pastèque, feta, estivale, végétarien]
 source: "https://recettesb.blogspot.com/2020/03/title-salade-de-pasteque-et-feta.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/salade_de_pasteque_et_feta.jpg"

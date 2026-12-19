@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Mkhanfar - crêpes berbères marocaines hyper moelleuses et légères"
+tags: [petit déjeuner, crêpes, semoule, marocaine, berbère]
 source: "https://recettesb.blogspot.com/2022/03/mkhanfar-crepes-berberes-marocaines.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/mkhanfar_crepes_berberes_marocaines_hyper_moelleuses_et_legeres.jpg"

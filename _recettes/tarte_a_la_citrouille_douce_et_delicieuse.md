@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Tarte à la citrouille douce et délicieuse"
+tags: [dessert, tarte, citrouille, amandes, sucrée]
 source: "https://recettesb.blogspot.com/2020/03/title-tarte-la-citrouille-douce-et.html?m=1"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/tarte_a_la_citrouille_douce_et_delicieuse.jpg"

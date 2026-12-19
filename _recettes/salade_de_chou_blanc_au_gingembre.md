@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Salade de chou blanc au gingembre"
+tags: [entrée, salade, chou blanc, pomme, gingembre, végétarien]
 source: "https://recettesb.blogspot.com/2020/03/salade-de-chou-blanc-au-gingembre.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/salade_de_chou_blanc_au_gingembre.jpg"

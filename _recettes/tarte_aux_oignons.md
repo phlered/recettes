@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Tarte aux oignons"
+tags: [plat principal, tarte, oignons, salée]
 source: "https://recettesb.blogspot.com/2020/03/title-tarte-aux-oignons-description.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/tarte_aux_oignons.jpg"

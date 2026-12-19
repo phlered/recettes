@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Gozleme turque au fromage et aux épinards"
+tags: [plat principal, turque, galette, épinards, fromage, végétarien]
 source: "https://recettesb.blogspot.com/2023/08/turkish-gozleme-recipe-with-cheese.html?m=1"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/gozleme_turque_au_fromage_et_aux_epinards.jpg"

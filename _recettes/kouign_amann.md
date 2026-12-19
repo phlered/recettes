@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Kouign-Amann"
+tags: [dessert, pâtisserie, breton, beurre, sucre]
 source: "https://recettesb.blogspot.com/2020/03/title-kouign-amann-description-recette.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/kouign_amann.jpg"

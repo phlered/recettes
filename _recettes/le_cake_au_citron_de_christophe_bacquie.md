@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Le cake au citron de Christophe Bacquié"
+tags: [dessert, cake, citron, pâtisserie]
 source: "https://recettesb.blogspot.com/2021/09/le-cake-au-citron-de-christophe-bacquie.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/le_cake_au_citron_de_christophe_bacquie.png"

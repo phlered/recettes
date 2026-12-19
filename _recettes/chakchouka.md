@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Chakchouka"
+tags: [plat principal, œufs, tomates, poivrons, épices, végétarien]
 source: "https://recettesb.blogspot.com/2023/08/chakchouka.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/chakchouka.jpg"

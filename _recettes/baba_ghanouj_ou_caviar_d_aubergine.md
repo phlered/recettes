@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Baba ghanouj ou caviar d'aubergine"
+tags: [entrée, mezze, aubergine, tahini, citron, végétarien]
 source: "https://recettesb.blogspot.com/2020/08/baba-ghanouj-ou-caviar-daubergine.html?m=1"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/baba_ghanouj_ou_caviar_d_aubergine.png"

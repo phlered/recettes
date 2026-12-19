@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Tarte au sucre Cédric Grolet"
+tags: [dessert, tarte, sucre, pâtisserie]
 source: "https://recettesb.blogspot.com/2022/06/tarte-au-sucre-cedric-grolet.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/tarte_au_sucre_cedric_grolet.jpg"

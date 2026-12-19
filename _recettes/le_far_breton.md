@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Le far breton"
+tags: [dessert, breton, lait, pruneaux, pâtisserie]
 source: "https://recettesb.blogspot.com/2020/11/le-far-breton.html?m=1"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/le_far_breton.png"

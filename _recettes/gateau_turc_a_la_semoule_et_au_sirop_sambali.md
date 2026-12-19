@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Gâteau turc à la semoule et au sirop « Sambali »"
+tags: [dessert, gâteau, semoule, sirop, amandes, turque]
 source: "https://recettesb.blogspot.com/2023/08/turkish-semolina-cake-with-syrup-sambali.html?m=1"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/gateau_turc_a_la_semoule_et_au_sirop_sambali.jpg"

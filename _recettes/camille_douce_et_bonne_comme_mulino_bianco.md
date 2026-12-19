@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Camille: douce et bonne comme Mulino Bianco"
+tags: [dessert, gâteau, carottes, amandes, orange, italienne]
 source: "https://recettesb.blogspot.com/2020/03/title-recette-camille-douce-et-bonne.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/camille_douce_et_bonne_comme_mulino_bianco.jpg"

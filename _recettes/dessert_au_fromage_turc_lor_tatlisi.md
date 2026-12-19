@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Dessert au fromage turc « Lor Tatlısı »"
+tags: [dessert, turque, fromage, semoule, sirop, pâtisserie]
 source: "https://recettesb.blogspot.com/2023/08/turkish-cheese-dessert-lor-tatls.html?m=1"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/dessert_au_fromage_turc_lor_tatlisi.jpg"

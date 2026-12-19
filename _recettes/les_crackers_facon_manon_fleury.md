@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Les crackers façon Manon Fleury"
+tags: [apéritif, crackers, flocons d'avoine, graines, vegan]
 source: "https://recettesb.blogspot.com/2022/11/les-crackers-facon-manon-fleury.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/les_crackers_facon_manon_fleury.jpg"

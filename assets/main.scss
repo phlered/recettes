@@ -179,6 +179,12 @@ body.recette-page .recette-main h1:first-child {
 .search-bar button:hover {
   background: #ff5252;
 }
+#headerSearchSubmitBtn {
+  background: #5b7bff;
+}
+#headerSearchSubmitBtn:hover {
+  background: #7a9cff;
+}
 
 /* Navigation historique des recettes */
 .recipe-nav {
@@ -214,10 +220,7 @@ body.recette-page .recette-main h1:first-child {
   opacity: 0.5;
 }
 
-/* Masquer la barre de recherche sur les pages recettes */
-body.recette-page .search-bar {
-  display: none !important;
-}
+
 
 .logo-btn:hover {
   color: #ffd700;
@@ -323,6 +326,15 @@ body.recette-page .search-bar {
   border-top-left-radius: 14px;
   border-top-right-radius: 14px;
   box-shadow: 0 2px 8px #0006;
+}
+.recette-card-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  background: linear-gradient(135deg, #23243a 0%, #151925 100%);
+  color: #ffd700;
+  opacity: 0.85;
 }
 .recette-card-content {
   padding: 10px 12px;

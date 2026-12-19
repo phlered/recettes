@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Raita concombre et menthe"
+tags: [accompagnement, sauce, concombre, yaourt, menthe, indienne]
 source: "https://recettesb.blogspot.com/2020/03/title-raita-concombre-et-menthe.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/raita_concombre_et_menthe.jpg"

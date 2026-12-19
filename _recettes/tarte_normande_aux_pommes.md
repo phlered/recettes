@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Tarte normande aux pommes"
+tags: [dessert, tarte, pommes, normande, amandes]
 source: "https://recettesb.blogspot.com/2020/03/title-tarte-normande-aux-pommes.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/tarte_normande_aux_pommes.jpg"

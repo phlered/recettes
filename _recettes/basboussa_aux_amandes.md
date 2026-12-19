@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Basboussa aux amandes"
+tags: [dessert, gâteau, semoule, amande, sirop, orientale]
 source: "https://recettesb.blogspot.com/2020/08/basboussa-aux-amandes.html?m=1"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/basboussa_aux_amandes.png"

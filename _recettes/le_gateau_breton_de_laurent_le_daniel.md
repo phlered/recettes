@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Le gâteau breton de Laurent Le Daniel"
+tags: [dessert, breton, beurre, pâtisserie]
 source: "https://recettesb.blogspot.com/2022/12/le-gateau-breton-de-laurent-le-daniel.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/le_gateau_breton_de_laurent_le_daniel.jpg"

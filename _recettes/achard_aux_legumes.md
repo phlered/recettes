@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Achard aux légumes"
+tags: [légumes, chou, carottes, haricots verts, condiment, accompagnement, végétarien]
 source: "https://recettesb.blogspot.com/2021/12/achard-aux-legumes.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/achard_aux_legumes.jpg"

@@ -1,4 +1,4 @@
-title: Accueil
+title: Mes recettes maison
 description: Recettes testées et approuvées
 
 
@@ -23,3 +23,26 @@ collections:
 header_pages:
   - about.md
   - search.md
+
+# Fichiers techniques/utilisaires : ne pas publier sur le site
+exclude:
+  - BORIS_README.md
+  - TEMPLATE_RECETTE.md
+  - boris.py
+  - boris_fixed.py
+  - boris_old.py
+  - debug_jsonld.txt
+  - howto.md
+  - liste_recettes_boris.md
+  - marmiton
+  - marmiton.py
+  - slugify.py
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .bundle
+  - .jekyll-cache
+  - .opencode
+  - .vscode
+  - .github

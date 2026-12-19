@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Sablés de Conticini"
+tags: [dessert, biscuits, sablés, vanille, pâtisserie]
 source: "https://recettesb.blogspot.com/2021/09/sables-de-conticcini.html?m=1"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/sables_de_conticini.jpg"

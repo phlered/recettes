@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Velouté carotte châtaigne"
+tags: [entrée, velouté, soupe, carottes, châtaignes, végétarien]
 source: "https://recettesb.blogspot.com/2020/03/title-veloute-carotte-chataigne.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/veloute_carotte_chataigne.jpg"

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Sauce bolognaise sans viande de François-Régis Gaudry"
+tags: [sauce, bolognaise, lentilles, tomate, végétarien]
 source: "https://recettesb.blogspot.com/2023/07/sauce-bolognaise-sans-viande-de.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/sauce_bolognaise_sans_viande_de_francois_regis_gaudry.jpg"

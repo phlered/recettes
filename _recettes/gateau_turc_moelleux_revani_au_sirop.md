@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Gâteau turc moelleux Revani au sirop"
+tags: [dessert, gâteau, semoule, sirop, coco, turque]
 source: "https://recettesb.blogspot.com/2023/08/fluffy-turkish-cake-revani-with-syrup.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/gateau_turc_moelleux_revani_au_sirop.jpg"

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Mhalbia (ou mhalbi)"
+tags: [dessert, riz, lait, fleur d'oranger, sucré]
 source: "https://recettesb.blogspot.com/2020/11/mhalbia-ou-mhalbi.html?m=1"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/mhalbia_ou_mhalbi.jpg"

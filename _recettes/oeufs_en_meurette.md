@@ -4,7 +4,7 @@ title: Oeufs en meurette
 tags: [oeufs, meurette, bourguignon, entrée chaude, entrée, plat principal, vin rouge, facile]
 ---
 
-![illustration de la recette]({{ site.baseurl }}/images/oeufs_en_meurette.png)
+![illustration de la recette]({{ site.baseurl }}/images/oeufs_en_meurette.jpg)
 
 # Oeufs en meurette
 

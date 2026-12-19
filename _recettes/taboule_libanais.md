@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Taboulé libanais"
+tags: [entrée, salade, persil, menthe, boulgour, libanaise, vegan]
 source: "https://recettesb.blogspot.com/2020/03/title-taboule-libanais-description-pur.html?m=1"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/taboule_libanais.jpg"

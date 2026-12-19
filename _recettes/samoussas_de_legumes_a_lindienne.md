@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Samoussas de légumes à l’Indienne"
+tags: [entrée, samoussas, légumes, indienne, feuilles de brick, végétarien]
 source: "https://recettesb.blogspot.com/2020/07/samoussas-de-legumes-lindienne.html"
 date: "2025-12-23"
 image: "{{ site.baseurl }}/images/samoussas_de_legumes_a_lindienne.jpg"

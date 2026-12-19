@@ -1,0 +1,15 @@
+# Site généré par Jekyll
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# Dépendances
+vendor/
+.bundle/
+
+# Python
+__pycache__/
+*.pyc
+
+# Système
+.DS_Store
