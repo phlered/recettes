@@ -1,0 +1,46 @@
+---
+layout: default
+title: Lasagnes à la courge et aux épinards
+tags: [lasagnes, courge, butternut, épinards, végétarien, plat principal, facile]
+---
+
+![illustration de la recette]({{ site.baseurl }}/images/lasagnes_courge_epinards.jpg)
+
+# Lasagnes à la courge et aux épinards
+
+**Pour 4 personnes** — Préparation 25 min — Cuisson 45 min — Repos 5 min
+
+## Ingrédients
+
+-   600 g de courge butternut
+-   400 g d'épinards frais (ou 250 g d'épinards surgelés)
+-   1 oignon
+-   1 gousse d'ail
+-   50 g de parmesan râpé
+-   9 à 12 feuilles de lasagnes, selon la taille du plat
+-   1 c. à soupe d'huile d'olive
+-   Noix de muscade
+-   Sel et poivre
+
+**Pour la béchamel légère :**
+
+-   50 cl de lait demi-écrémé
+-   80 g de fromage frais nature
+-   30 g de fécule de maïs
+-   1 pincée de noix de muscade
+-   Sel et poivre
+
+## Préparation
+
+1.  Préchauffer le four à 180 °C. Éplucher la courge, retirer les graines et la couper en petits dés. Peler l'oignon et l'ail et les hacher.
+2.  Faire revenir l'oignon dans l'huile d'olive pendant 3 minutes. Ajouter la courge et un petit fond d'eau. Couvrir et laisser cuire 12 à 15 minutes, jusqu'à ce que la courge soit tendre. L'écraser grossièrement à la fourchette. Saler et poivrer.
+3.  Faire tomber les épinards dans une autre poêle avec l'ail pendant 5 minutes. S'ils rendent beaucoup d'eau, les égoutter soigneusement.
+4.  Délayer la fécule de maïs dans un peu de lait froid. Faire chauffer le reste du lait dans une casserole. Verser le mélange à la fécule en fouettant, puis laisser épaissir à feu doux 2 à 3 minutes. Hors du feu, incorporer le fromage frais, la muscade, du sel et du poivre.
+5.  Étaler une fine couche de béchamel au fond d'un plat à gratin. Disposer une couche de feuilles de lasagnes, puis une partie de la courge, des épinards et de la béchamel. Renouveler l'opération en terminant par les feuilles de lasagnes recouvertes de béchamel.
+6.  Parsemer de parmesan et enfourner pour 30 à 35 minutes. Laisser reposer 5 minutes avant de servir.
+
+## Astuces
+
+-   La béchamel sans beurre réduit la quantité de matières grasses ajoutées, tout en conservant une texture crémeuse. Si le lait vous ballonne, opter pour une version sans lactose.
+
+[Source : Vital Food – hiver 2026/2027, p. 36](https://www.cafeyn.co/fr/reader/1895678/22729433)
