@@ -128,6 +128,9 @@ layout: null
       // ===== Tri des recettes (page d'accueil seulement) =====
       const sortButtons = document.querySelectorAll('.sort-btn');
       const SORT_STORAGE_KEY = 'recetteSort';
+      const themeButtons = document.querySelectorAll('.theme-btn');
+      const THEME_STORAGE_KEY = 'recetteThemes';
+      const selectedThemes = new Set();
 
       function compareTitles(a, b) {
         return (a.dataset.title || '').localeCompare(b.dataset.title || '', 'fr', { sensitivity: 'base' });
@@ -187,6 +190,52 @@ layout: null
         sortCards(currentSort);
       }
 
+      // ===== Filtres par thème (page d'accueil seulement) =====
+      function updateThemeButtons() {
+        themeButtons.forEach(btn => {
+          const theme = btn.dataset.theme;
+          if (theme === '') {
+            btn.setAttribute('aria-pressed', selectedThemes.size === 0 ? 'true' : 'false');
+          } else {
+            btn.setAttribute('aria-pressed', selectedThemes.has(theme) ? 'true' : 'false');
+          }
+        });
+      }
+
+      if (isHomePage && themeButtons.length) {
+        try {
+          const savedThemes = JSON.parse(localStorage.getItem(THEME_STORAGE_KEY) || '[]');
+          if (Array.isArray(savedThemes)) {
+            savedThemes.forEach(t => {
+              if (typeof t === 'string' && t) selectedThemes.add(t);
+            });
+          }
+        } catch (e) {}
+
+        themeButtons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const theme = btn.dataset.theme;
+            if (!theme) {
+              selectedThemes.clear();
+            } else if (selectedThemes.has(theme)) {
+              selectedThemes.delete(theme);
+            } else {
+              selectedThemes.add(theme);
+            }
+            try {
+              localStorage.setItem(THEME_STORAGE_KEY, JSON.stringify(Array.from(selectedThemes)));
+            } catch (e) {}
+            filterRecipes();
+          });
+        });
+
+        updateThemeButtons();
+      }
+
+      if (isHomePage) {
+        filterRecipes();
+      }
+
       // ===== Gestion de la barre de recherche (page d'accueil seulement) =====
       function debounce(fn, delay) {
         let timer = null;
@@ -199,30 +248,20 @@ layout: null
       function filterRecipes() {
         if (!recetteCards) return; // Pas sur la page d'accueil
         
-        const q = searchInput.value.toLowerCase().trim();
+        const q = searchInput ? searchInput.value.toLowerCase().trim() : '';
         const cards = recetteCards.querySelectorAll('.recette-card');
         let visibleCount = 0;
         
-        if (q === "") {
-          // Afficher toutes les cartes
-          cards.forEach(card => {
-            card.style.display = '';
-          });
-          if (recettesTitle) {
-            recettesTitle.textContent = '';
-            recettesTitle.hidden = true;
-          }
-          if (clearBtn) clearBtn.style.display = 'none';
-          return;
-        }
-        
-        // Filtrer les cartes
+        // Filtrer les cartes (recherche + thèmes cumulés)
         cards.forEach(card => {
           const title = card.dataset.title || '';
           const tags = card.dataset.tags || '';
           const content = card.dataset.content || '';
+          const cardThemes = (card.dataset.themes || '').split(',').filter(Boolean);
+          const matchesSearch = q === '' || title.includes(q) || tags.includes(q) || content.includes(q);
+          const matchesThemes = Array.from(selectedThemes).every(t => cardThemes.includes(t));
           
-          if (title.includes(q) || tags.includes(q) || content.includes(q)) {
+          if (matchesSearch && matchesThemes) {
             card.style.display = '';
             visibleCount++;
           } else {
@@ -231,18 +270,25 @@ layout: null
         });
         
         // Mettre à jour le titre
+        const hasFilter = q !== '' || selectedThemes.size > 0;
         if (recettesTitle) {
-          if (visibleCount === 0) {
-            recettesTitle.textContent = 'Aucune recette trouvée';
-          } else if (visibleCount === 1) {
-            recettesTitle.textContent = '1 recette trouvée';
+          if (!hasFilter) {
+            recettesTitle.textContent = '';
+            recettesTitle.hidden = true;
           } else {
-            recettesTitle.textContent = `${visibleCount} recettes trouvées`;
+            if (visibleCount === 0) {
+              recettesTitle.textContent = 'Aucune recette trouvée';
+            } else if (visibleCount === 1) {
+              recettesTitle.textContent = '1 recette trouvée';
+            } else {
+              recettesTitle.textContent = `${visibleCount} recettes trouvées`;
+            }
+            recettesTitle.hidden = false;
           }
-          recettesTitle.hidden = false;
         }
         
-        if (clearBtn) clearBtn.style.display = 'flex';
+        if (clearBtn) clearBtn.style.display = q !== '' ? 'flex' : 'none';
+        updateThemeButtons();
       }
       
       function clearSearch() {

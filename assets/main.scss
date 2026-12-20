@@ -337,6 +337,48 @@ body.recette-page .recette-main h1:first-child {
   box-shadow: 0 2px 10px #ffd70055;
 }
 
+/* Filtres par thème (boutons-pilules cochables, page d'accueil) */
+.theme-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 14px auto 0;
+  max-width: 920px;
+}
+.theme-filters-label {
+  color: #b8c0cc;
+  font-size: 0.9rem;
+  margin-right: 2px;
+}
+.theme-btn {
+  background: rgba(30, 32, 40, 0.82);
+  border: 1px solid #23243a;
+  border-radius: 999px;
+  color: #e8ecf2;
+  font-size: 0.86rem;
+  line-height: 1.15;
+  padding: 6px 12px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #0004;
+  transition: background 0.18s, border-color 0.18s, transform 0.12s, box-shadow 0.18s;
+}
+.theme-btn:hover {
+  border-color: #ffd700;
+  transform: translateY(-1px);
+}
+.theme-btn:focus-visible {
+  outline: 2px solid #ffd700;
+  outline-offset: 2px;
+}
+.theme-btn[aria-pressed="true"] {
+  background: #ffd700;
+  border-color: #ffd700;
+  color: #111;
+  box-shadow: 0 2px 10px #ffd70055;
+}
+
 /* Cartes recettes sur la page d'accueil */
 .recette-cards {
   display: flex;
