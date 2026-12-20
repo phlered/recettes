@@ -208,7 +208,10 @@ layout: null
           cards.forEach(card => {
             card.style.display = '';
           });
-          if (recettesTitle) recettesTitle.textContent = 'Toutes mes recettes';
+          if (recettesTitle) {
+            recettesTitle.textContent = '';
+            recettesTitle.hidden = true;
+          }
           if (clearBtn) clearBtn.style.display = 'none';
           return;
         }
@@ -236,6 +239,7 @@ layout: null
           } else {
             recettesTitle.textContent = `${visibleCount} recettes trouvées`;
           }
+          recettesTitle.hidden = false;
         }
         
         if (clearBtn) clearBtn.style.display = 'flex';
