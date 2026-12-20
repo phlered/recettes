@@ -304,6 +304,7 @@ body.recette-page .recette-main h1:first-child {
   justify-content: center;
   gap: 14px;
   flex-wrap: wrap;
+  margin-top: 10px;
 }
 .sort-controls {
   display: inline-flex;
@@ -343,7 +344,7 @@ body.recette-page .recette-main h1:first-child {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 10px 14px;
   margin: 14px auto 0;
   max-width: 920px;
 }
@@ -351,6 +352,19 @@ body.recette-page .recette-main h1:first-child {
   color: #b8c0cc;
   font-size: 0.9rem;
   margin-right: 2px;
+}
+.theme-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.theme-group-label {
+  color: #8a94a6;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 .theme-btn {
   background: rgba(30, 32, 40, 0.82);
@@ -377,6 +391,69 @@ body.recette-page .recette-main h1:first-child {
   border-color: #ffd700;
   color: #111;
   box-shadow: 0 2px 10px #ffd70055;
+}
+.theme-toggle {
+  display: none;
+}
+@media (max-width: 700px) {
+  .theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(30, 32, 40, 0.82);
+    border: 1px solid #23243a;
+    border-radius: 8px;
+    color: #e8ecf2;
+    font-size: 1rem;
+    line-height: 1;
+    padding: 8px 12px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #0004;
+    transition: background 0.18s, border-color 0.18s, transform 0.12s, box-shadow 0.18s;
+  }
+  .theme-toggle:hover {
+    border-color: #ffd700;
+  }
+  .theme-toggle:focus-visible {
+    outline: 2px solid #ffd700;
+    outline-offset: 2px;
+  }
+  .theme-toggle[aria-expanded="true"] {
+    background: #ffd700;
+    border-color: #ffd700;
+    color: #111;
+    box-shadow: 0 2px 10px #ffd70055;
+  }
+  .theme-toggle-count {
+    background: #ffd700;
+    color: #111;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 1px 6px;
+    line-height: 1.2;
+  }
+  .theme-toggle[aria-expanded="true"] .theme-toggle-count {
+    background: #111;
+    color: #ffd700;
+  }
+  .theme-filters {
+    display: none;
+  }
+  .theme-filters.open {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 10px auto 0;
+    padding: 10px 12px;
+    background: rgba(18, 20, 27, 0.72);
+    border: 1px solid #23243a;
+    border-radius: 12px;
+  }
+  .theme-filters-label {
+    display: none;
+  }
 }
 
 /* Cartes recettes sur la page d'accueil */

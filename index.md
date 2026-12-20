@@ -3,8 +3,6 @@ layout: default
 title: Accueil
 ---
 
-<h1 class="accueil-title">🍽️ Mes recettes maison</h1>
-
 <div class="recettes-header">
   <h2 id="recettes-title" class="recettes-title" hidden></h2>
   <div class="sort-controls" role="group" aria-label="Trier les recettes">
@@ -12,23 +10,32 @@ title: Accueil
     <button type="button" class="sort-btn" data-sort="date" title="Date d'ajout (la plus récente en premier)" aria-label="Trier par date d'ajout, la plus récente en premier" aria-pressed="true">📅</button>
     <button type="button" class="sort-btn" data-sort="random" title="Ordre aléatoire" aria-label="Trier dans un ordre aléatoire" aria-pressed="false">🎲</button>
   </div>
+  <button type="button" class="theme-toggle" id="themeToggle" aria-expanded="false" aria-controls="themeFilters" title="Afficher ou masquer les filtres par thème">
+    🎛️ Filtrer<span class="theme-toggle-count" id="themeToggleCount" hidden></span>
+  </button>
 </div>
 
 <div class="theme-filters" id="themeFilters" role="group" aria-label="Filtrer les recettes par thème (plusieurs thèmes cochables à la fois)">
-  <span class="theme-filters-label">Filtrer :</span>
-  <button type="button" class="theme-btn" data-theme="" aria-pressed="true" title="Afficher toutes les recettes">Tous</button>
-  <button type="button" class="theme-btn" data-theme="entree" aria-pressed="false">🥗 Entrée</button>
-  <button type="button" class="theme-btn" data-theme="aperitif" aria-pressed="false">🍸 Apéritif</button>
-  <button type="button" class="theme-btn" data-theme="plat" aria-pressed="false">🍽️ Plat</button>
-  <button type="button" class="theme-btn" data-theme="dessert" aria-pressed="false">🍰 Dessert</button>
-  <button type="button" class="theme-btn" data-theme="petit_dejeuner" aria-pressed="false">🥐 Petit-déj</button>
-  <button type="button" class="theme-btn" data-theme="accompagnement" aria-pressed="false">🥖 Accompagnement</button>
-  <button type="button" class="theme-btn" data-theme="base" aria-pressed="false">🧩 Base</button>
-  <button type="button" class="theme-btn" data-theme="vegetarien" aria-pressed="false">🥬 Végétarien</button>
-  <button type="button" class="theme-btn" data-theme="vegan" aria-pressed="false">🌱 Vegan</button>
-  <button type="button" class="theme-btn" data-theme="viande" aria-pressed="false">🥩 Viande</button>
-  <button type="button" class="theme-btn" data-theme="poisson" aria-pressed="false">🐟 Poisson</button>
-  <button type="button" class="theme-btn" data-theme="saison" aria-pressed="false">🍂 Saison</button>
+  <span class="theme-filters-label">Thèmes :</span>
+  <div class="theme-group" role="group" aria-label="Type de plat">
+    <span class="theme-group-label">Type</span>
+    <button type="button" class="theme-btn" data-theme="" aria-pressed="true" title="Afficher toutes les recettes">Tous</button>
+    <button type="button" class="theme-btn" data-theme="entree" aria-pressed="false">🥗 Entrée</button>
+    <button type="button" class="theme-btn" data-theme="aperitif" aria-pressed="false">🍸 Apéritif</button>
+    <button type="button" class="theme-btn" data-theme="plat" aria-pressed="false">🍽️ Plat</button>
+    <button type="button" class="theme-btn" data-theme="dessert" aria-pressed="false">🍰 Dessert</button>
+    <button type="button" class="theme-btn" data-theme="petit_dejeuner" aria-pressed="false">🥐 Petit-déj</button>
+    <button type="button" class="theme-btn" data-theme="accompagnement" aria-pressed="false">🥖 Accompagnement</button>
+    <button type="button" class="theme-btn" data-theme="base" aria-pressed="false">🧩 Base</button>
+  </div>
+  <div class="theme-group" role="group" aria-label="Spécificités">
+    <span class="theme-group-label">Spécificités</span>
+    <button type="button" class="theme-btn" data-theme="vegetarien" aria-pressed="false">🥬 Végétarien</button>
+    <button type="button" class="theme-btn" data-theme="vegan" aria-pressed="false">🌱 Vegan</button>
+    <button type="button" class="theme-btn" data-theme="viande" aria-pressed="false">🥩 Viande</button>
+    <button type="button" class="theme-btn" data-theme="poisson" aria-pressed="false">🐟 Poisson</button>
+    <button type="button" class="theme-btn" data-theme="saison" aria-pressed="false">🍂 Saison</button>
+  </div>
 </div>
 
 <div class="recette-cards" id="recetteCards">

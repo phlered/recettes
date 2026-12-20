@@ -129,6 +129,9 @@ layout: null
       const sortButtons = document.querySelectorAll('.sort-btn');
       const SORT_STORAGE_KEY = 'recetteSort';
       const themeButtons = document.querySelectorAll('.theme-btn');
+      const themeToggle = document.getElementById('themeToggle');
+      const themeToggleCount = document.getElementById('themeToggleCount');
+      const themeFilters = document.getElementById('themeFilters');
       const THEME_STORAGE_KEY = 'recetteThemes';
       const selectedThemes = new Set();
 
@@ -199,6 +202,22 @@ layout: null
           } else {
             btn.setAttribute('aria-pressed', selectedThemes.has(theme) ? 'true' : 'false');
           }
+        });
+        if (themeToggleCount) {
+          if (selectedThemes.size > 0) {
+            themeToggleCount.textContent = String(selectedThemes.size);
+            themeToggleCount.hidden = false;
+          } else {
+            themeToggleCount.textContent = '';
+            themeToggleCount.hidden = true;
+          }
+        }
+      }
+
+      if (themeToggle && themeFilters) {
+        themeToggle.addEventListener('click', () => {
+          const open = themeFilters.classList.toggle('open');
+          themeToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
       }
 
