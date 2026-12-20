@@ -1,4 +1,5 @@
 ---
+date: "2026-12-19"
 layout: default
 title: Lasagnes à la courge et aux épinards
 tags: [lasagnes, courge, butternut, épinards, végétarien, plat principal, facile]

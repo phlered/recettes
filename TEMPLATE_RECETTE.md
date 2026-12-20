@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Titre de la recette
+date: "AAAA-MM-JJ"
 tags: [dessert, facile, rapide]
 ---
 

@@ -1,4 +1,5 @@
 ---
+date: "2025-12-24"
 layout: default
 title: Quenelles maison à la semoule
 tags: [quenelles, semoule, salé]

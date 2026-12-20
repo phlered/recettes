@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Pâte pour beignets fish and chips
 tags: [beignets, fish and chips, pâte, salé]

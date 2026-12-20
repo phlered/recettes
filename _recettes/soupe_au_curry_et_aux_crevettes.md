@@ -1,4 +1,5 @@
 ---
+date: "2026-12-20"
 layout: default
 title: Soupe au curry et aux crevettes
 tags: [soupe, curry, crevettes, curcuma, lait de coco, fenouil, entrée, plat principal]

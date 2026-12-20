@@ -1,4 +1,5 @@
 ---
+date: "2026-12-20"
 layout: default
 title: Velouté de châtaignes à la chicorée
 tags: [velouté, soupe, châtaignes, chicorée, entrée, facile, rapide]

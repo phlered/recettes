@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Financiers
 tags: [financiers, amande, sucré]

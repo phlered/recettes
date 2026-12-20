@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Pain de mie légèrement brioché – version T65 bio
 tags: [pain, boulangerie, T65, bio]

@@ -91,6 +91,7 @@ Pour des raisons de droits d'auteur, le PDF source est conservé **uniquement en
 ---
 layout: default
 title: Titre de la recette
+date: "AAAA-MM-JJ"
 tags: [mot-clé1, mot-clé2, plat principal, facile]
 ---
 
@@ -121,7 +122,7 @@ tags: [mot-clé1, mot-clé2, plat principal, facile]
 ```
 
 Règles de rédaction :
-- front matter YAML entre `---`, sans indentation ; `layout: default`, `title:`, `tags: [ ... ]` (inclure le type de plat : `entrée`, `plat principal`, `dessert` ;
+- front matter YAML entre `---`, sans indentation ; `layout: default`, `title:`, `date: "AAAA-MM-JJ"` (date du jour, sert au tri par date d'ajout sur l'accueil), `tags: [ ... ]` (inclure le type de plat : `entrée`, `plat principal`, `dessert` ;
   ajouter `végétarien` si pertinent).
 - sections Markdown : `#` pour le titre, `##` pour `Ingrédients`, `Préparation`, `Astuces` ; listes `-   ` et étapes numérotées `1.  `.
 - **Aucune ligne `Source`, aucun lien vers le PDF, aucune citation de magazine** dans la fiche publiée (droits d'auteur).

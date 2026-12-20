@@ -1,4 +1,5 @@
 ---
+date: "2026-12-20"
 layout: default
 title: Crêpes roulées poireau-jambon
 tags: [crêpes, crêpes roulées, poireau, jambon, jambon blanc, fromage blanc, plat principal, facile]

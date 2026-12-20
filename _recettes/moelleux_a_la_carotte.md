@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Moelleux à la carotte
 tags: [cake, carotte, sucré, diététique]

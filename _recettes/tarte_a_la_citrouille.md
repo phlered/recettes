@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Tarte à la citrouille
 tags: [tarte, citrouille, sucré]

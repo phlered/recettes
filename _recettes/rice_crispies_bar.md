@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Rice crispies bar
 tags: [rice crispies, barres, sucré]

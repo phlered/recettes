@@ -1,4 +1,5 @@
 ---
+date: "2026-12-18"
 layout: default
 title: Verrine de betterave rouge et St Môret
 tags: [verrine, betterave rouge, st môret, fromage frais, entrée, apéritif, facile, rapide, noix]

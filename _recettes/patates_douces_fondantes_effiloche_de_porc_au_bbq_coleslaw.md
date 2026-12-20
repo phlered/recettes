@@ -1,4 +1,5 @@
 ---
+date: "2026-12-19"
 layout: default
 title: Patates douces fondantes, effiloché de porc au BBQ & coleslaw
 tags: [patates douces, pulled pork, effiloché de porc, porc, barbecue, bbq, coleslaw, plat principal]

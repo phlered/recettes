@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Cake aux fruits confits
 tags: [cake, fruits confits, sucré]

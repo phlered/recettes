@@ -1,4 +1,5 @@
 ---
+date: "2026-12-20"
 layout: default
 title: Velouté de potimarron au bleu et au bacon grillé
 tags: [velouté, soupe, potimarron, courge, bleu d'auvergne, bacon, poitrine fumée, entrée, facile]

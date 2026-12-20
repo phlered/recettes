@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Tarte amandine poires chocolat
 tags: [tarte, amande, poire, chocolat, sucré]

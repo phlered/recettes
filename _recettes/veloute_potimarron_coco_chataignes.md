@@ -1,4 +1,5 @@
 ---
+date: "2025-12-14"
 layout: default
 title: Velouté de potimarron au lait de coco et éclats de châtaignes
 tags: [velouté, potimarron, coco, châtaignes, automne, soupe, recette facile, noël,végétarien]

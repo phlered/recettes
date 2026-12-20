@@ -35,6 +35,7 @@ Structure exacte d'une fiche de recette du dépôt :
 ---
 layout: default
 title: Titre de la recette
+date: "AAAA-MM-JJ"
 tags: [mot-clé1, mot-clé2, entrée, facile, rapide]
 ---
 
@@ -59,7 +60,7 @@ tags: [mot-clé1, mot-clé2, entrée, facile, rapide]
 [Source : Nom du site](https://url-source)
 ```
 
-- Le front matter YAML commence et finit par `---`, sans indentation, et contient `layout: default`, `title:` (en texte simple, quotes si nécessaire) et `tags:` sous forme de liste `[tag1, tag2, ...]` (minuscules, sans accents inutiles, inclure le type de plat : `entrée`, `plat principal`, `dessert`…).
+- Le front matter YAML commence et finit par `---`, sans indentation, et contient `layout: default`, `title:` (en texte simple, quotes si nécessaire), `date: "AAAA-MM-JJ"` (date du jour, sert au tri par date d'ajout sur l'accueil) et `tags:` sous forme de liste `[tag1, tag2, ...]` (minuscules, sans accents inutiles, inclure le type de plat : `entrée`, `plat principal`, `dessert`…).
 - Les tags et le titre doivent refléter fidèlement le contenu ; ne pas inventer d'informations.
 - Les sections sont en Markdown : `#` pour le titre, `##` pour `Ingrédients`, `Préparation`, `Astuces`. Listes à puces avec `-   `, étapes numérotées avec `1.  `.
 
@@ -94,6 +95,7 @@ tags: [mot-clé1, mot-clé2, entrée, facile, rapide]
 ---
 layout: default
 title: <Titre fourni>
+date: "AAAA-MM-JJ"
 tags: [à compléter]
 ---
 

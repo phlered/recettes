@@ -1,4 +1,5 @@
 ---
+date: "2026-12-20"
 layout: default
 title: Porridge châtaigne et figues
 tags: [porridge, petit-déjeuner, flocons d'avoine, châtaigne, figues, amandes, facile, rapide]

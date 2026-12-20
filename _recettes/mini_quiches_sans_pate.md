@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Mini-Quiches sans pâte
 tags: [quiche, mini, diététique, salé]

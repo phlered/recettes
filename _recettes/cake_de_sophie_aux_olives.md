@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Cake de Sophie aux olives
 tags: [cake, olives, jambon, salé]

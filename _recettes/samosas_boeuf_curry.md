@@ -1,4 +1,5 @@
 ---
+date: "2026-06-30"
 layout: default
 title: Samosas au bœuf
 tags: [samosas, bœuf, curry, courgette, carotte, brick, indien]

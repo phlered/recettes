@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Tarte au citron (copine maman)
 tags: [tarte, citron, meringue, sucré]

@@ -1,4 +1,5 @@
 ---
+date: "2025-12-14"
 layout: default
 title: Risotto aux cèpes et aux éclats de noix
 description: Un risotto crémeux aux cèpes et aux éclats de noix, parfait pour une soirée automnale.

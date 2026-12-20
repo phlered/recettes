@@ -1,4 +1,5 @@
 ---
+date: "2026-12-20"
 layout: default
 title: Cannellonis express ricotta et courgette
 tags: [cannellonis, pâtes, ricotta, courgette, végétarien, plat principal, express]

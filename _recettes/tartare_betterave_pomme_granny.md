@@ -1,4 +1,5 @@
 ---
+date: "2025-12-14"
 layout: default
 title: Tartare de betterave et pomme granny smith, sauce aux noix
 tags: [entrée, végétarien, facile, rapide, betterave, pomme,végétarien,noël]

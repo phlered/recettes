@@ -1,4 +1,5 @@
 ---
+date: "2025-12-22"
 layout: default
 title: Pâte à fish and chips croustillante
 description: Pâte ultralégère et croustillante pour fish and chips anglais

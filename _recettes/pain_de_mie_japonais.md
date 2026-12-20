@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Pain de mie japonais (Shokupan)
 tags: [pain, boulangerie, japonais, shokupan, T65, bio]

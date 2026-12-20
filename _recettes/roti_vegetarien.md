@@ -1,4 +1,5 @@
 ---
+date: "2025-12-24"
 layout: default
 title: Rôti végétarien lentilles, champignons & noix
 tags: [végétarien, plat, facile, lentilles, champignons, noix, fête, roti]

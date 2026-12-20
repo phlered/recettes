@@ -125,6 +125,68 @@ layout: null
         nextBtn.addEventListener('click', () => navigateRecipe(1));
       }
       
+      // ===== Tri des recettes (page d'accueil seulement) =====
+      const sortButtons = document.querySelectorAll('.sort-btn');
+      const SORT_STORAGE_KEY = 'recetteSort';
+
+      function compareTitles(a, b) {
+        return (a.dataset.title || '').localeCompare(b.dataset.title || '', 'fr', { sensitivity: 'base' });
+      }
+
+      function sortCards(mode) {
+        if (!recetteCards) return;
+        const cards = Array.from(recetteCards.querySelectorAll('.recette-card'));
+
+        if (mode === 'alpha') {
+          cards.sort(compareTitles);
+        } else if (mode === 'random') {
+          for (let i = cards.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [cards[i], cards[j]] = [cards[j], cards[i]];
+          }
+        } else {
+          // Par date d'ajout, la plus récente en premier
+          cards.sort((a, b) => {
+            const da = a.dataset.date || '';
+            const db = b.dataset.date || '';
+            if (da !== db) return db.localeCompare(da);
+            return compareTitles(a, b);
+          });
+        }
+
+        const fragment = document.createDocumentFragment();
+        cards.forEach(card => fragment.appendChild(card));
+        recetteCards.appendChild(fragment);
+
+        sortButtons.forEach(btn => {
+          btn.setAttribute('aria-pressed', btn.dataset.sort === mode ? 'true' : 'false');
+        });
+      }
+
+      if (isHomePage && sortButtons.length) {
+        let currentSort = 'date';
+        try {
+          const saved = localStorage.getItem(SORT_STORAGE_KEY);
+          if (saved === 'alpha' || saved === 'date' || saved === 'random') {
+            currentSort = saved;
+          }
+        } catch (e) {}
+
+        sortButtons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const mode = btn.dataset.sort;
+            if (mode === currentSort && mode !== 'random') return;
+            currentSort = mode;
+            sortCards(mode);
+            try {
+              localStorage.setItem(SORT_STORAGE_KEY, mode);
+            } catch (e) {}
+          });
+        });
+
+        sortCards(currentSort);
+      }
+
       // ===== Gestion de la barre de recherche (page d'accueil seulement) =====
       function debounce(fn, delay) {
         let timer = null;

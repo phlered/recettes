@@ -1,4 +1,5 @@
 ---
+date: "2026-12-18"
 layout: default
 title: Mendiants
 tags: [chocolat, festif, amande, noix, noisette, fruits confits, gourmandise]

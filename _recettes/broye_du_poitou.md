@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Broyé du Poitou
 tags: [broyé, poitou, gâteau, sucré]

@@ -1,4 +1,5 @@
 ---
+date: "2026-12-18"
 layout: default
 title: Oeufs en meurette
 tags: [oeufs, meurette, bourguignon, entrée chaude, entrée, plat principal, vin rouge, facile]

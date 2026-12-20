@@ -1,4 +1,5 @@
 ---
+date: "2025-12-24"
 layout: default
 title: Falafels express
 tags: [falafels, pois chiches, végétarien]

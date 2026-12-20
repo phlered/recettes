@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Galettes de blé noir
 tags: [crêpe, blé noir, salé]

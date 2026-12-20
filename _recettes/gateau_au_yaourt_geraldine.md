@@ -1,4 +1,5 @@
 ---
+date: "2025-12-08"
 layout: default
 title: Gâteau au yaourt (recette de Géraldine)
 tags: [gâteau, yaourt, sucré]

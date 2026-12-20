@@ -1,4 +1,5 @@
 ---
+date: "2025-12-14"
 layout: default
 title: Salade de lentilles aux agrumes, grenade et herbes fraîches
 tags: [salade, lentilles, agrumes, grenade, recette facile, végétarien, noël]

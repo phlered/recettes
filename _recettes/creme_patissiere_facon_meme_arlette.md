@@ -1,4 +1,5 @@
 ---
+date: "2026-12-19"
 layout: default
 title: Crème pâtissière façon mémé Arlette
 tags: [crème, pâtissière, sucré]

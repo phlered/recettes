@@ -1,4 +1,5 @@
 ---
+date: "2025-12-09"
 layout: default
 title: Fondue au fromage
 tags: [fondue, fromage, salé]
