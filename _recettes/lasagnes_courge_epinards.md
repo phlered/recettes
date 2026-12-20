@@ -42,5 +42,3 @@ tags: [lasagnes, courge, butternut, épinards, végétarien, plat principal, fac
 ## Astuces
 
 -   La béchamel sans beurre réduit la quantité de matières grasses ajoutées, tout en conservant une texture crémeuse. Si le lait vous ballonne, opter pour une version sans lactose.
-
-[Source : Vital Food – hiver 2026/2027, p. 36](https://www.cafeyn.co/fr/reader/1895678/22729433)

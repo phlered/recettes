@@ -1,3 +1,6 @@
+# PDF sources archivés localement (non publiés sur le site)
+pdfs/
+
 # Site généré par Jekyll
 _site/
 .jekyll-cache/

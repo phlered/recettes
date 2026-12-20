@@ -37,6 +37,7 @@ exclude:
   - marmiton
   - marmiton.py
   - slugify.py
+  - pdfs
   - Gemfile
   - Gemfile.lock
   - node_modules

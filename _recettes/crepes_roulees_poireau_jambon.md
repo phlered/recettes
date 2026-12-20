@@ -39,5 +39,3 @@ tags: [crêpes, crêpes roulées, poireau, jambon, jambon blanc, fromage blanc, 
 4.  Mélanger les poireaux avec le fromage blanc, la moutarde, du sel, du poivre et 1 pincée de muscade hors du feu. Préchauffer le four à 180 °C.
 5.  Déposer sur chaque crêpe ½ tranche de jambon et 2 cuillerées à soupe de fondue de poireau. Rouler fermement les crêpes et les disposer côte à côte dans un plat allant au four. Parsemer d'emmental râpé et de fondue de poireau. Poivrer.
 6.  Enfourner pour 10 à 15 minutes, jusqu'à ce que le fromage soit bien fondu et doré.
-
-[Source : Vital Food – hiver 2026/2027, p. 44]

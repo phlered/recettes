@@ -32,5 +32,3 @@ tags: [cannellonis, pâtes, ricotta, courgette, végétarien, plat principal, ex
 3.  Préchauffer le four à 180 °C. Verser un tiers du bocal de sauce tomate dans le fond du plat à gratin avec 2 cuillerées à soupe d'eau et mélanger un peu.
 4.  Garnir les cannellonis de farce à la cuillère ou à la poche à douille et les aligner dans le plat. Napper avec le reste de sauce tomate pour bien recouvrir les cannellonis. Parsemer de parmesan râpé et de thym frais. Poivrer.
 5.  Enfourner pour 25 à 30 minutes, jusqu'à ce que les pâtes soient tendres et le dessus bien gratiné.
-
-[Source : Vital Food – hiver 2026/2027, p. 43]

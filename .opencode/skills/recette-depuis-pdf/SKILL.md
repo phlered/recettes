@@ -38,7 +38,7 @@ Si le texte d'une page s'avère trop petit pour être lu, relancer le script ave
 Notes pratiques :
 - 150 dpi suffit en général pour lire un texte de magazine (A4 ≈ 1240×1754 px). Monter à 200–250 dpi si un petit texte est illisible.
 - Le script utilise `pdftotext`, `pdftoppm`, `pdfinfo` (poppler) et `magick identify` (ImageMagick).
-- Ne pas lancer de commandes shell non autorisées sans nécessité : le projet `recettes` a une liste blanche (`.opencode/opencode.json`) qui autorise `mdfind`, `ls`, `pdfinfo`, `pdftotext`, `pdftoppm`, `magick` et les scripts `pdf-pages.sh` / `pdf-cleanup.sh` ; le reste (git, curl, rm…) demande une confirmation.
+- Ne pas lancer de commandes shell non autorisées sans nécessité : le projet `recettes` a une liste blanche (`.opencode/opencode.json`) qui autorise `mdfind`, `ls`, `cp`, `pdfinfo`, `pdftotext`, `pdftoppm`, `magick` et les scripts `pdf-pages.sh` / `pdf-cleanup.sh` ; le reste (git, curl, rm…) demande une confirmation.
 
 ## 3. Extraire fidèlement la recette
 
@@ -48,7 +48,7 @@ Une fois la page lue visuellement, relever **sans rien inventer** :
 - **Nombre de portions**, temps (préparation, cuisson, repos) s'ils sont indiqués.
 - **Ingrédients** avec quantités exactes, en distinguant les sous-préparations (ex. « Pour la béchamel ») si le document le fait.
 - **Étapes** de préparation dans l'ordre, avec températures et durées.
-- **Notes / astuces** (« MALIN », encadrés conseils) et **source** (nom du magazine, numéro, page, ou URL/marque si présente).
+- **Notes / astuces** (« MALIN », encadrés conseils) et **source** (nom du magazine, numéro, page, ou URL/marque si présente) : la source sert seulement à ta compréhension, **elle ne doit pas être publiée dans la fiche** (voir section 5).
 - Ignorer : publicité, titres de rubrique hors sujet, mentions légales, crédits photo non utiles.
 
 Si un passage est ambigu ou illisible, le signaler à l'utilisateur plutôt que de l'inventer.
@@ -68,7 +68,20 @@ Si un passage est ambigu ou illisible, le signaler à l'utilisateur plutôt que 
 - La ligne Markdown correspondante, juste après le front matter, est :
   `![illustration de la recette]({{ site.baseurl }}/images/<slug>.jpg)`
 
-## 5. Créer la fiche `_recettes/<slug>.md`
+## 5. Archiver le PDF original en local (non publié)
+
+Pour des raisons de droits d'auteur, le PDF source est conservé **uniquement en local** dans le projet : il ne doit **jamais** être publié sur le site ni poussé sur GitHub.
+
+1. **Copier le PDF original** (pas de déplacement : le fichier d'origine reste intact) dans le dossier local `pdfs/` du projet, avec le même slug que la fiche :
+   ```bash
+   cp "<chemin-du-fichier.pdf>" "pdfs/<slug>.pdf"
+   ```
+   (commande `cp` déjà autorisée ; le dossier `pdfs/` existe à la racine du dépôt. Ne jamais écraser un PDF existant : s'il existe déjà, prévenir l'utilisateur et demander.)
+2. Le dossier `pdfs/` est **ignoré par Git** (`.gitignore`) et **exclu de Jekyll** (`_config.yml`) : ne jamais forcer son ajout (`git add -f` interdit) et ne jamais le publier.
+3. **Ne pas publier la source dans la fiche** : pas de ligne `Source`, pas de lien vers le PDF, pas de mention de l'URL du lecteur (Cafeyn, etc.). Le label de source relevé à l'étape 3 reste purement informatif pour l'échange avec l'utilisateur.
+4. Ne pas modifier le site (layout, CSS, configuration) pour ce workflow : la fiche reste une recette Markdown autonome avec son image.
+
+## 6. Créer la fiche `_recettes/<slug>.md`
 
 - **Slug** : minuscules, sans accents, séparé par des underscores, uniquement `a-z0-9_`. Le construire directement à partir du titre (ex. « Verrine de betterave rouge et St Môret » → `verrine_de_betterave_rouge_et_st_moret`) ; ne pas invoquer Python pour cela. Le plus important est que le `.md` et l'image partagent la même base.
 - **Ne pas écraser** une fiche existante : si `_recettes/<slug>.md` existe, prévenir et demander.
@@ -105,27 +118,26 @@ tags: [mot-clé1, mot-clé2, plat principal, facile]
 ## Astuces
 
 -   Astuce éventuelle.
-
-[Source : Nom du magazine – numéro, page](URL si disponible)
 ```
 
 Règles de rédaction :
 - front matter YAML entre `---`, sans indentation ; `layout: default`, `title:`, `tags: [ ... ]` (inclure le type de plat : `entrée`, `plat principal`, `dessert` ;
   ajouter `végétarien` si pertinent).
 - sections Markdown : `#` pour le titre, `##` pour `Ingrédients`, `Préparation`, `Astuces` ; listes `-   ` et étapes numérotées `1.  `.
-- La source issue d'un magazine sans URL peut s'écrire en texte simple : `Source : Vital Food – hiver 2026/2027, p. 36` (ou seulement le texte entre crochets si une URL est connue).
+- **Aucune ligne `Source`, aucun lien vers le PDF, aucune citation de magazine** dans la fiche publiée (droits d'auteur).
 - Ne pas ajouter de sections inutiles ni de champ YAML inventé.
 
-## 6. Vérifier puis conclure
+## 7. Vérifier puis conclure
 
-1. Relire le fichier créé (front matter valide, pas d'information inventée, image existante si la ligne est présente).
-2. Nettoyer le dossier temporaire avec le script dédié (déjà autorisé, sans confirmation), en passant le `TEMP_DIR` reçu du script :
+1. Relire le fichier créé (front matter valide, pas d'information inventée, image existante si la ligne est présente, **aucune ligne Source / lien vers le PDF**).
+2. Vérifier que le PDF archivé existe bien en local dans `pdfs/<slug>.pdf` (`ls -la "pdfs/<slug>.pdf"`) et qu'il n'est pas suivi par Git (`git status --short` ne doit pas le montrer).
+3. Nettoyer le dossier temporaire avec le script dédié (déjà autorisé, sans confirmation), en passant le `TEMP_DIR` reçu du script :
    ```bash
    bash .opencode/skills/recette-depuis-pdf/scripts/pdf-cleanup.sh "<TEMP_DIR>"
    ```
-3. **Ne pas commiter ni pousser** : la publication se fait ensuite via `/push`.
-4. Réponse finale courte :
-   `Recette « <Titre> » créée : _recettes/<slug>.md` + mention de l'image (`image : images/<slug>.jpg` ou « aucune image ») + rappel que `/push` permet de publier.
+4. **Ne pas commiter ni pousser** : la publication se fait ensuite via `/push` (qui ne publie que `_recettes` et `images`, jamais `pdfs/`).
+5. Réponse finale courte :
+   `Recette « <Titre> » créée : _recettes/<slug>.md` + mention de l'image (`image : images/<slug>.jpg` ou « aucune image ») + mention du PDF archivé en local (`pdf local : pdfs/<slug>.pdf`, non publié) + rappel que `/push` permet de publier.
 
 ## Pièges déjà rencontrés
 

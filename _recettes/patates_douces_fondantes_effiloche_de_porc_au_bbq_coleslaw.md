@@ -36,5 +36,3 @@ tags: [patates douces, pulled pork, effiloché de porc, porc, barbecue, bbq, col
 ## Astuces
 
 -   **Version veggie ?** Remplacer l'effiloché de viande par des champignons (type pleurotes ou king trumpet) émincés et cuits à la poêle avec des épices fumées et la sauce BBQ : c'est tout aussi bluffant !
-
-[Source : Vital Food – hiver 2026/2027, p. 41]

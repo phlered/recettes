@@ -10,6 +10,7 @@
       "pdftotext *": "allow",
       "pdftoppm *": "allow",
       "magick *": "allow",
+      "cp *": "allow",
       "bash .opencode/skills/recette-depuis-pdf/scripts/pdf-pages.sh *": "allow",
       "bash .opencode/skills/recette-depuis-pdf/scripts/pdf-cleanup.sh *": "allow"
     }
