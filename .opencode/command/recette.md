@@ -1,5 +1,5 @@
 ---
-description: Crée une recette dans _recettes/ — depuis une URL de site de cuisine (/recette https://...), depuis un PDF de recette (/recette fichier.pdf), ou une fiche vierge à remplir (/recette Titre de la recette)
+description: Crée une recette dans _recettes/ — depuis une URL de site de cuisine (/recette https://...), depuis un PDF de recette (/recette fichier.pdf), depuis une photo de recette (/recette photo.jpg), ou une fiche vierge à remplir (/recette Titre de la recette)
 ---
 
 Tu crées une fiche de recette dans le projet **recettes** (site Jekyll), sans faire de commit ni de push (c'est le rôle de `/push`).
@@ -8,16 +8,19 @@ Tu crées une fiche de recette dans le projet **recettes** (site Jekyll), sans f
 
 `$ARGUMENTS`
 
-Trois cas possibles :
+Quatre cas possibles :
 
 - **L'argument commence par `http://` ou `https://`** → mode **IMPORT** : récupère la recette depuis cette URL.
 - **L'argument désigne un PDF** (se termine par `.pdf`, ou un chemin/PDF joint dans la conversation) → mode **PDF** : suis intégralement le skill **`recette-depuis-pdf`** (conversion du PDF en texte ou en images, lecture, extraction fidèle, recadrage éventuel de l'illustration, création de la fiche).
+- **L'argument désigne une photo** (se termine par `.jpg`, `.jpeg`, `.png` ou `.webp`, ou est un chemin/une image jointe dans la conversation) → mode **PHOTO** : lis directement l'image avec l'outil Read, extrais la recette fidèlement, recadre l'illustration si besoin, crée la fiche et archive la photo en local (voir ci-dessous).
 - **Sinon** → mode **VIERGE** : crée une fiche à remplir à la main, dont le titre est la chaîne reçue.
-- Si l'argument est vide → pose **une seule question fermée** demandant soit une URL, soit un PDF, soit un titre.
+- Si l'argument est vide → pose **une seule question fermée** demandant soit une URL, soit un PDF ou une photo, soit un titre.
 
 ---
 
-## Règles communes aux deux modes
+## Règles communes à tous les modes
+
+- **Commandes shell** : pour éviter les demandes d'autorisation répétées, exécuter une seule commande simple par appel Bash, sans chaînage (`;`, `&&`, `||`), sans pipe (`|`) ni substitution de commande ; séparer les vérifications en appels distincts.
 
 ### Emplacement et nom de fichier
 
@@ -69,6 +72,17 @@ tags: [mot-clé1, mot-clé2, entrée, facile, rapide]
 - Le site référence les images par `![illustration de la recette]({{ site.baseurl }}/images/<slug>.<ext>)` — c'est cette **ligne Markdown** (et non un champ YAML) qui affiche l'image.
 - L'image est stockée à la racine du projet dans `images/`, avec le même nom de base que le `.md`.
 
+### Thèmes de la recette (`_data/themes.yml`)
+
+- Après avoir créé la fiche, ajoute une ligne `<slug>: [theme1, theme2]` dans `_data/themes.yml` (à la racine du projet), avec le **slug** exact du fichier `.md`, en la rangeant à sa place alphabétique.
+- Vocabulaire officiel (minuscules, sans accents, uniquement ces clés) :
+  - **type** : `entree`, `aperitif`, `plat`, `dessert`, `petit_dejeuner`, `accompagnement`, `base` ;
+  - **spécificités** : `vegetarien`, `vegan` (ajouter aussi `vegetarien`), `viande`, `poisson`, `saison`.
+- Exemples : `tarte_aux_oignons: [plat, vegetarien]`, `mendiants: [dessert, saison]`.
+- Choisis les thèmes fidèlement d'après le titre, les ingrédients et les tags, sans rien inventer : `viande`/`poisson` d'après les ingrédients ; `saison` si la recette est de saison ou de fête (noël, automne, estivale, châtaigne, potimarron, citrouille…).
+- Ne modifie aucune autre ligne de `_data/themes.yml`.
+- **Mode VIERGE** : n'ajoute pas de ligne dans `_data/themes.yml` tant que la fiche est vide (les thèmes seront ajoutés quand elle sera remplie).
+
 ---
 
 ## Mode IMPORT (argument = URL)
@@ -82,7 +96,22 @@ tags: [mot-clé1, mot-clé2, entrée, facile, rapide]
    - n'écrase pas une image existante.
 5. **Écris la fiche** `_recettes/<slug>.md` (outil d'écriture), avec en bas le lien de source : `[Source : <nom du site>](<url>)`.
 6. Ajoute une section `## Astuces` seulement si la page fournit des conseils (ou pour une note utile comme « multiplier les quantités » si la recette est indiquée « pour 1 personne »).
-7. **Vérifie** ensuite : le front matter est valide, le titre et le fichier image existent, et la ligne image pointe vers le bon nom.
+7. **Vérifie** ensuite : le front matter est valide, le titre et le fichier image existent, la ligne image pointe vers le bon nom, et la ligne de thèmes a été ajoutée dans `_data/themes.yml`.
+
+---
+
+## Mode PHOTO (argument = image .jpg/.jpeg/.png/.webp, ou image jointe)
+
+1. **Ouvre l'image** avec l'outil Read (chemins locaux). Si l'image est jointe dans la conversation et directement visible, exploite-la ; si un nom de fichier est donné, retrouve-le avec `mdfind -name "<nom.jpg>"` (en cas d'échec, demande le chemin à l'utilisateur). Si nécessaire, vérifie son type/format avec `file` ou ses dimensions avec `magick identify`.
+2. **Extrais fidèlement** : titre, nombre de portions, temps (préparation, cuisson, repos), ingrédients avec quantités, étapes de préparation dans l'ordre, notes/astuces éventuelles. Ignore : publicité, menus, commentaires, réseaux sociaux, mentions légales. Si un passage est illisible ou ambigu, signale-le à l'utilisateur plutôt que de l'inventer.
+3. **Illustration** (photo du plat) :
+   - si la photo montre le plat sans texte incrusté : copie-la telle quelle dans `images/<slug>.<ext>` (même extension que l'original ; `cp`, sans jamais écraser une image existante — sinon choisis un autre nom ou demande) ;
+   - si la photo est une page de magazine ou un visuel avec du texte incrusté : recadre une zone propre avec `magick` (exemple : `magick "<page.png>" -crop 388x560+854+130 +repage -quality 90 "images/<slug>.jpg"`, format largeur x hauteur + x + y) puis **vérifie visuellement le résultat avec Read** avant de l'utiliser ;
+   - si aucune zone propre n'est exploitable, ne mets pas de ligne image cassée : omets la ligne image et signale « aucune image » dans la réponse finale.
+4. **Archive la photo originale en local (non publiée)** : `cp "<chemin-photo>" "pdfs/<slug>.<ext>"` (dossier `pdfs/` ignoré par Git et exclu de Jekyll ; ne jamais l'écraser — s'il existe déjà, prévenir et demander). Ne jamais publier la photo source ni l'ajouter à Git.
+5. **Écris la fiche** `_recettes/<slug>.md` (outil d'écriture) au format du site, avec la ligne image `![illustration de la recette]({{ site.baseurl }}/images/<slug>.<ext>)` si l'image existe et en bas, comme en mode PDF, **pas de ligne `Source`** ni de mention de magazine/site (sauf demande explicite de l'utilisateur). Ajoute une section `## Astuces` si la photo en contient (ou note utile comme « multiplier les quantités » pour 1 personne).
+6. Ajoute la ligne de thèmes dans `_data/themes.yml` comme indiqué dans les règles communes.
+7. **Vérifie** ensuite : le front matter est valide, le titre et le fichier image existent (si ligne image), la ligne image pointe vers le bon nom, l'original est bien dans `pdfs/` (non suivi par Git), et la ligne de thèmes a été ajoutée dans `_data/themes.yml`.
 
 ---
 
@@ -129,4 +158,5 @@ tags: [à compléter]
 Réponds de façon très courte :
 
 - **Import** : `Recette « <Titre> » créée : _recettes/<slug>.md` + mention de l'image (`image : images/<slug>.<ext>` ou « aucune image »). Indique que `/push` permet de la publier.
+- **Photo** : `Recette « <Titre> » créée : _recettes/<slug>.md` + mention de l'image (`image : images/<slug>.<ext>` ou « aucune image ») + mention de la photo archivée en local (`photo locale : pdfs/<slug>.<ext>`, non publiée) + rappel que `/push` permet de publier.
 - **Vierge** : `Fiche vierge créée : _recettes/<slug>.md` (à remplir, puis `/push` pour publier).

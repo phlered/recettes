@@ -1,11 +1,13 @@
 ---
 name: recette-depuis-pdf
-description: Crée une fiche de recette du projet recettes à partir d'un PDF, d'un scan ou d'une photo de magazine/recette (y compris PDF image sans texte). Utiliser quand l'utilisateur fournit un PDF de recette (ex. « recette [PDF] », « recette fichier.pdf ») ou quand un PDF est joint et que le modèle ne peut pas le lire directement.
+description: Crée une fiche de recette du projet recettes à partir d'un PDF, d'un scan ou d'une photo de magazine/recette (y compris PDF image sans texte). Utiliser quand l'utilisateur fournit un PDF de recette (ex. « recette [PDF] », « recette fichier.pdf »), une photo de recette directement (.jpg, .jpeg, .png, .webp) ou quand un PDF est joint et que le modèle ne peut pas le lire directement.
 ---
 
 # Recette depuis un PDF (scan ou texte)
 
 Ce skill décrit la méthode éprouvée pour transformer un PDF de recette (magazine scanné, capture, recette téléchargée) en fiche Markdown du projet **recettes**, sans rien perdre ni inventer.
+
+> **Image directe (`.jpg`, `.jpeg`, `.png`, `.webp`)** : si l'entrée est une photo et non un PDF, ne pas passer par le script `pdf-pages.sh`. Lire l'image directement avec l'outil Read, puis appliquer les étapes 3 à 7 de ce skill (recadrage éventuel avec `magick`, archivage local de l'original dans `pdfs/<slug>.<ext>` sans écrasement, création de la fiche). Voir le mode PHOTO de la commande `/recette`.
 
 ## 1. Localiser le fichier et prévenir l'utilisateur
 
@@ -38,7 +40,8 @@ Si le texte d'une page s'avère trop petit pour être lu, relancer le script ave
 Notes pratiques :
 - 150 dpi suffit en général pour lire un texte de magazine (A4 ≈ 1240×1754 px). Monter à 200–250 dpi si un petit texte est illisible.
 - Le script utilise `pdftotext`, `pdftoppm`, `pdfinfo` (poppler) et `magick identify` (ImageMagick).
-- Ne pas lancer de commandes shell non autorisées sans nécessité : le projet `recettes` a une liste blanche (`.opencode/opencode.json`) qui autorise `mdfind`, `ls`, `cp`, `pdfinfo`, `pdftotext`, `pdftoppm`, `magick` et les scripts `pdf-pages.sh` / `pdf-cleanup.sh` ; le reste (git, curl, rm…) demande une confirmation.
+- Ne pas lancer de commandes shell non autorisées sans nécessité : le projet `recettes` a une liste blanche (`.opencode/opencode.json`) qui autorise `mdfind`, `ls`, `cp`, `grep`, `file`, `pdfinfo`, `pdftotext`, `pdftoppm`, `magick`, `git status/log/diff` et les scripts `pdf-pages.sh` / `pdf-cleanup.sh` ; le reste (git add/commit/push, curl, rm…) demande une confirmation.
+- **Éviter les demandes d'autorisation répétées** : lancer **une seule commande simple par appel Bash**, sans chaînage (`;`, `&&`, `||`), sans pipe (`|`) ni substitution de commande ; faire les vérifications dans des appels séparés (`ls`, puis `git status --short`, etc.). Une ligne composée ne correspond à aucun motif autorisé et déclenche une confirmation.
 
 ## 3. Extraire fidèlement la recette
 

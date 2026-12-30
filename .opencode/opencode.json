@@ -1,5 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "default_agent": "cuisinier",
   "permission": {
     "edit": "allow",
     "bash": {
@@ -11,8 +12,22 @@
       "pdftoppm *": "allow",
       "magick *": "allow",
       "cp *": "allow",
+      "grep *": "allow",
+      "file *": "allow",
+      "git status *": "allow",
+      "git log *": "allow",
+      "git diff *": "allow",
+      "git branch *": "allow",
       "bash .opencode/skills/recette-depuis-pdf/scripts/pdf-pages.sh *": "allow",
-      "bash .opencode/skills/recette-depuis-pdf/scripts/pdf-cleanup.sh *": "allow"
+      "bash .opencode/skills/recette-depuis-pdf/scripts/pdf-cleanup.sh *": "allow",
+      "bash .opencode/skills/recette-depuis-pdf/scripts/photo-recette.sh *": "allow"
+    },
+    "external_directory": {
+      "*": "ask",
+      "/tmp/*": "allow",
+      "/private/tmp/*": "allow",
+      "~/Downloads/*": "allow",
+      "/var/folders/*/T/opencode/*": "allow"
     }
   }
 }
