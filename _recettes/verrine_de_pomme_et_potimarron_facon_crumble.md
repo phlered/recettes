@@ -1,0 +1,44 @@
+---
+layout: default
+title: Verrine de pomme et potimarron façon crumble
+date: "2026-12-30"
+tags: [verrine, pomme, potimarron, crumble, chantilly, mascarpone, dessert, végétarien, automne]
+---
+
+![illustration de la recette]({{ site.baseurl }}/images/verrine_de_pomme_et_potimarron_facon_crumble.jpg)
+
+# Verrine de pomme et potimarron façon crumble
+
+**Pour 6 personnes** — Préparation 30 min — Cuisson 15 min
+
+## Ingrédients
+
+-   2 pommes
+-   300 g de potimarron épluché et coupé en dés
+-   ½ citron (jus)
+-   20 g de beurre
+-   6 palets bretons
+-   75 g de sucre muscovado
+-   5 cl de sirop d'érable
+-   1 pincée de cannelle moulue
+
+**Pour la pâte à crumble :**
+
+-   85 g de beurre demi-sel
+-   90 g de farine
+-   50 g de sucre roux
+-   45 g de flocons d'avoine
+
+**Pour la chantilly :**
+
+-   25 cl de crème entière liquide bien froide
+-   250 g de mascarpone bien froid
+-   50 g de sucre glace
+-   1 pincée de poudre de vanille
+
+## Préparation
+
+1.  Préchauffer le four à 200 °C. Chemiser de papier sulfurisé une plaque allant au four. Mélanger dans un saladier la farine, le sucre roux, les flocons d'avoine et le beurre demi-sel froid coupé en dés. Malaxer du bout des doigts pour obtenir une pâte sableuse. Parsemer la plaque de cette pâte et enfourner pour 15 minutes. Laisser complètement refroidir à la sortie du four.
+2.  Faire fondre 20 g de beurre dans une poêle. Ajouter le potimarron et le faire dorer 3 à 4 minutes. Additionner les pommes coupées en dés, le muscovado, le sirop d'érable, le jus de citron et la cannelle. Faire revenir l'ensemble pendant 8 minutes, puis laisser refroidir totalement.
+3.  Verser tous les ingrédients de la chantilly dans un saladier et battre la préparation à grande vitesse, jusqu'à ce que celle-ci soit ferme.
+4.  Émietter 1 biscuit par verrine. Déposer un peu de chantilly au-dessus, un peu de garniture pomme potimarron, puis de la pâte à crumble. Servir immédiatement.
