@@ -2,7 +2,7 @@
 layout: default
 title: Ceviche de légumes
 date: "2026-12-30"
-tags: [à compléter]
+tags: [ceviche, légumes, avocat, pamplemousse, concombre, champignons, lait de coco, coriandre, entrée, végétarien, vegan, facile]
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/ceviche_de_legumes.jpg)
