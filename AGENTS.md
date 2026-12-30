@@ -11,7 +11,7 @@ Site Jekyll de recettes publié sur GitHub Pages. L'agent par défaut de ce doss
 | `/recette photo.jpg` | Importe une recette depuis une photo (recette ou page de magazine). |
 | `/recette Titre de la recette` | Crée une fiche vierge à remplir à la main. |
 | `/photo <slug> <chemin-image>` | Ajoute une photo à une fiche existante, ex. `/photo ceviche_de_legumes ~/Downloads/photo.jpg`. |
-| `/push` ou `/push message` | Publie sur le site (`_recettes/` et `images/` seulement) : commit + push sur `main`. |
+| `/push` ou `/push message` | Publie sur le site (`_recettes/`, `images/` et `_data/themes.yml`) : commit + push sur `main`. |
 | `/aide` | Affiche ce mode d'emploi dans la conversation. |
 
 Astuce : tape `/` dans opencode pour voir la liste des commandes.
@@ -36,5 +36,5 @@ Astuce : tape `/` dans opencode pour voir la liste des commandes.
 - Ne pas inventer d'ingrédient, de quantité ou d'étape.
 - Une seule commande shell simple par appel Bash (pas de `;`, `&&`, `|`), pour éviter les demandes d'autorisation.
 - Ne pas écraser une fiche ou une image existante.
-- Ne pas publier les PDF/photos sources ni de secrets ; `/push` n'ajoute que `_recettes/` et `images/`.
+- Ne pas publier les PDF/photos sources ni de secrets ; `/push` n'ajoute que `_recettes/`, `images/` et `_data/themes.yml`.
 - Après modification de la configuration ou des commandes : quitter et relancer opencode.

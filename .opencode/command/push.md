@@ -1,5 +1,5 @@
 ---
-description: Publie les nouvelles recettes du projet recettes en ligne : ajoute _recettes/ et images/ à Git, crée un commit automatique et pousse sur la branche main (déclenche le déploiement GitHub Pages)
+description: Publie les nouvelles recettes du projet recettes en ligne : ajoute _recettes/, images/ et _data/themes.yml à Git, crée un commit automatique et pousse sur la branche main (déclenche le déploiement GitHub Pages)
 ---
 
 Tu publies les modifications de recettes de ce projet sur le site en ligne (GitHub Pages).
@@ -21,7 +21,7 @@ bash .opencode/skills/recette-depuis-pdf/scripts/push-recettes.sh "$ARGUMENTS"
 
 Ce script (déjà autorisé) fait tout :
 - vérifie qu'on est bien sur `main` ;
-- ajoute uniquement `_recettes/` et `images/` ;
+- ajoute uniquement `_recettes/`, `images/` et `_data/themes.yml` ;
 - construit le message de commit si nécessaire (nouveaux titres, ou `modif recette` / `modif image`) ;
 - s'il n'y a rien à publier, l'indique et s'arrête ;
 - crée le commit, pousse sur `origin main` sans jamais forcer, et affiche le hash court et les fichiers laissés de côté.

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Publie les recettes et leurs images sur main (commit + push).
+# Publie les recettes, leurs images et leurs thèmes sur main (commit + push).
 # Usage : bash .opencode/skills/recette-depuis-pdf/scripts/push-recettes.sh ["message de commit"]
 
 set -euo pipefail
@@ -15,10 +15,10 @@ if [ "$branch" != "main" ]; then
   exit 1
 fi
 
-git add _recettes images
+git add _recettes images _data/themes.yml
 
-if git diff --cached --quiet -- _recettes images; then
-  echo "Rien à publier : aucune modification dans _recettes/ ni images/."
+if git diff --cached --quiet -- _recettes images _data/themes.yml; then
+  echo "Rien à publier : aucune modification dans _recettes/, images/ ni _data/themes.yml."
   leftover="$(git status --short)"
   if [ -n "$leftover" ]; then
     echo "Fichiers laissés de côté :"
@@ -51,14 +51,14 @@ if [ -z "$message" ]; then
       fi
     done
     message="recettes $joined"
-  elif [ -z "$(git diff --cached --name-only -- _recettes)" ]; then
+  elif [ -z "$(git diff --cached --name-only -- _recettes _data/themes.yml)" ]; then
     message="modif image"
   else
     message="modif recette"
   fi
 fi
 
-git commit -m "$message" -- _recettes images
+git commit -m "$message" -- _recettes images _data/themes.yml
 git push origin main
 
 short_hash="$(git rev-parse --short HEAD)"
