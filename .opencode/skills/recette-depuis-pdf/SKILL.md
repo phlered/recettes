@@ -26,19 +26,22 @@ Tout est fait par le script du skill, en **un seul appel** (déjà autorisé, au
 bash .opencode/skills/recette-depuis-pdf/scripts/pdf-pages.sh "<chemin-du-fichier.pdf>"
 ```
 
-Il crée un dossier temporaire sous `$TMPDIR/opencode/recette-pdf.XXXXXXXX`, essaie d'extraire le texte puis, si le PDF est un scan sans texte, convertit les pages en PNG à 150 dpi. Sa sortie contient des lignes `CLE=VALEUR` :
+Il crée un dossier temporaire sous `$TMPDIR/opencode/recette-pdf.XXXXXXXX`, essaie d'extraire le texte puis, si le PDF est un scan sans texte, convertit les pages en PNG à 150 dpi **et génère aussi la version 300 dpi pour le recadrage**. Sa sortie contient des lignes `CLE=VALEUR` :
 
 - `TEMP_DIR=...` : le dossier temporaire à conserver (le transmettre tel quel au script de nettoyage à la fin) ;
 - `INFO: ...` : titre / nombre de pages / taille des pages du PDF ;
 - `TEXTE_CARACTERES=N` puis `MODE=texte` et `TEXTE=...` si le PDF contient une couche de texte lisible → **lire ce fichier avec Read** et utiliser son contenu, sans passer par les images ;
-- sinon `MODE=images` et une ligne `PAGE=<chemin.png> <largeur>x<hauteur>` par page → **lire les images avec l'outil Read**.
+- sinon `MODE=images` et une ligne `PAGE=<chemin.png> <largeur>x<hauteur>` par page → **lire les images avec l'outil Read** ;
+- `HI=<chemin.png>` : version 300 dpi déjà prête pour le recadrage de l'illustration → l'utiliser directement avec `magick`, sans relancer `pdftoppm`.
 
 Pour une image de magazine, la recette peut ne concerner qu'une page : les pages annexes (pub, sommaire) peuvent être ignorées après vérification rapide.
 
 Si le texte d'une page s'avère trop petit pour être lu, relancer le script avec un dpi plus élevé (2ᵉ argument, ex. `250`) : `...pdf-pages.sh "<fichier.pdf>" 250`.
 
 Notes pratiques :
-- 150 dpi suffit en général pour lire un texte de magazine (A4 ≈ 1240×1754 px). Monter à 200–250 dpi si un petit texte est illisible.
+- 150 dpi suffit en général pour lire un texte de magazine (A4 ≈ 1240×1754 px). Pour un petit texte illisible, relancer avec un dpi plus élevé ou lire directement le fichier `HI`.
+- **Vitesse — limiter les lectures d'images** : chaque `Read` d'image coûte cher en temps (vision). Lire la page une seule fois, en déduire les coordonnées du recadrage, produire le recadrage **définitif** avec `HI`, puis ne faire **qu'une seule lecture de vérification** du résultat. N'enchaîner des essais successifs que si le résultat contient encore du texte incrusté ou un bord blanc.
+- **Vitesse — contexte** : dans une longue conversation (beaucoup d'images/PDF déjà lus), le temps de réponse augmente. Pour un lot de recettes, ouvrir une nouvelle session ou compacter avant de commencer.
 - Le script utilise `pdftotext`, `pdftoppm`, `pdfinfo` (poppler) et `magick identify` (ImageMagick).
 - Ne pas lancer de commandes shell non autorisées sans nécessité : le projet `recettes` a une liste blanche (`.opencode/opencode.json`) qui autorise `mdfind`, `ls`, `cp`, `grep`, `file`, `pdfinfo`, `pdftotext`, `pdftoppm`, `magick`, `git status/log/diff` et les scripts `pdf-pages.sh` / `pdf-cleanup.sh` ; le reste (git add/commit/push, curl, rm…) demande une confirmation.
 - **Éviter les demandes d'autorisation répétées** : lancer **une seule commande simple par appel Bash**, sans chaînage (`;`, `&&`, `||`), sans pipe (`|`) ni substitution de commande ; faire les vérifications dans des appels séparés (`ls`, puis `git status --short`, etc.). Une ligne composée ne correspond à aucun motif autorisé et déclenche une confirmation.
@@ -60,12 +63,13 @@ Si un passage est ambigu ou illisible, le signaler à l'utilisateur plutôt que 
 
 - Si la page contient une belle photo du plat exploitable :
   - **ne pas utiliser la page entière** (texte et publicité par-dessus) : **recadrer** une zone propre avec ImageMagick, puis **vérifier le résultat visuellement** avec Read avant de l'utiliser ;
-  - choisir les coordonnées après avoir estimé la taille avec la ligne `PAGE=` du script (ou `magick identify`) et en visualisant la page ;
+  - choisir les coordonnées après avoir estimé la taille avec la ligne `PAGE=` du script et en visualisant la page une seule fois ;
+  - partir du fichier `HI=` (300 dpi, environ 2× les coordonnées de `PAGE=`) et écrire directement le recadrage final dans le dossier temporaire, puis une seule vérification Read ;
   - exemple de recadrage (commande `magick` déjà autorisée) :
     ```bash
-    magick "<chemin-page.png>" -crop 388x560+854+130 +repage -quality 90 "images/<slug>.jpg"
+    magick "<chemin-HI.png>" -crop 388x560+854+130 +repage -resize 800x -quality 90 "<tmp>/crop.jpg"
     ```
-    (format : largeur x hauteur + x + y ; pour un test, écrire d'abord dans le dossier temporaire).
+    (format : largeur x hauteur + x + y).
 - Si aucune photo propre n'existe (photo recouverte de texte partout, illustration seule, etc.), **ne pas mettre de ligne image cassée** : omettre la ligne image et signaler « aucune image » dans la réponse finale.
 - Destination : `images/<slug>.jpg` (même nom de base que la fiche). Ne jamais écraser une image existante avec le même nom : choisir un autre nom ou demander.
 - La ligne Markdown correspondante, juste après le front matter, est :

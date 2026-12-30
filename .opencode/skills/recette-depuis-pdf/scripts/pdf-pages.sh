@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Convertit un PDF de recette en texte ou en images de pages, dans un dossier temporaire.
 # Usage : bash .opencode/skills/recette-depuis-pdf/scripts/pdf-pages.sh "<fichier.pdf>" [dpi]
-# Sortie : lignes CLE=VALEUR (TEMP_DIR, INFO:, TEXTE_CARACTERES, MODE, TEXTE, PAGE).
+# Sortie : lignes CLE=VALEUR (TEMP_DIR, INFO:, TEXTE_CARACTERES, MODE, TEXTE, PAGE, HI).
 set -euo pipefail
 
 if [ "$#" -lt 1 ]; then
@@ -57,3 +57,17 @@ for f in "$tmp"/page-*.png; do
   fi
   echo "PAGE=$f ${dims}"
 done
+
+# Version 300 dpi prête pour le recadrage de l'illustration (évite un 2e appel pdftoppm).
+if [ "${dpi}" -lt 300 ]; then
+  pdftoppm -r 300 -png "$pdf" "$tmp/hi"
+  for f in "$tmp"/hi-*.png; do
+    [ -e "$f" ] || continue
+    echo "HI=$f"
+  done
+else
+  for f in "$tmp"/page-*.png; do
+    [ -e "$f" ] || continue
+    echo "HI=$f"
+  done
+fi
