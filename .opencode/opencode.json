@@ -21,7 +21,8 @@
       "git branch *": "allow",
       "bash .opencode/skills/recette-depuis-pdf/scripts/pdf-pages.sh *": "allow",
       "bash .opencode/skills/recette-depuis-pdf/scripts/pdf-cleanup.sh *": "allow",
-      "bash .opencode/skills/recette-depuis-pdf/scripts/photo-recette.sh *": "allow"
+      "bash .opencode/skills/recette-depuis-pdf/scripts/photo-recette.sh *": "allow",
+      "bash .opencode/skills/recette-depuis-pdf/scripts/push-recettes.sh *": "allow"
     },
     "external_directory": {
       "*": "ask",
