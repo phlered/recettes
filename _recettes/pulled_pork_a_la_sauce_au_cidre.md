@@ -1,0 +1,47 @@
+---
+layout: default
+title: "Pulled pork à la sauce au cidre"
+date: "2026-12-30"
+tags: ["plat", "viande", "porc"]
+image: "{{ site.baseurl }}/images/pulled_pork_a_la_sauce_au_cidre.jpg"
+---
+
+![illustration de la recette]({{ site.baseurl }}/images/pulled_pork_a_la_sauce_au_cidre.jpg)
+
+# Pulled pork à la sauce au cidre
+
+**Pour 4 personnes**
+
+## Ingrédients (4 personnes)
+
+- 1000 g d'échine de porc
+- 2 oignons
+- 3 gousses d'ail
+- 1 pomme
+- 33 cl de cidre brut
+- 2 c. à soupe de concentré de tomate
+- 1 c. à soupe de moutarde de Dijon
+- 2 c. à soupe de vinaigre de cidre
+- 2 c. à café de paprika fumé
+- 1 c. à soupe de cassonade
+- 2 c. à soupe de huile d'olive
+- sel
+- poivre
+
+
+## Préparation
+
+1. Préchauffer le four à 150 °C. Mélanger le paprika fumé, la cassonade, le sel et le poivre, puis en frotter l'épaule de porc sur toutes les faces.
+2. Faire chauffer l'huile d'olive dans une cocotte et y saisir la viande 4 à 5 minutes par face jusqu'à ce qu'elle soit bien colorée. Réserver.
+3. Dans la même cocotte, faire revenir les oignons émincés 5 minutes, ajouter l'ail haché et la pomme coupée en dés, puis laisser cuire 3 minutes de plus.
+4. Ajouter le concentré de tomate, la moutarde et le vinaigre de cidre, remuer 1 minute, puis déglacer avec le cidre en grattant les sucs.
+5. Remettre la viande dans la cocotte, couvrir et enfourner 3 h à 3 h 30, jusqu'à ce que la viande se détache facilement à la fourchette.
+6. Sortir la viande, la déchiqueter à la fourchette et réserver au chaud.
+7. Faire réduire le jus de cuisson 10 à 15 minutes à feu vif jusqu'à ce qu'il nappe le dos d'une cuillère, puis saler et poivrer si besoin.
+8. Remettre la viande effilochée dans la sauce et mélanger généreusement. 
+
+## Astuces
+
+- Le pulled pork est encore meilleur réchauffé : préparez-le la veille et laissez-le mijoter doucement avant de servir.
+- Choisissez un cidre brut plutôt que doux pour éviter une sauce trop sucrée.
+- Si la sauce réduit trop, ajoutez un peu d'eau ou de bouillon en cours de cuisson.
