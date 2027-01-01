@@ -16,6 +16,32 @@ ingredients:
   - "Huile d'olive"
   - "Jus de citron"
   - "Vinaigre de cidre"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 371
+  proteins_g: 7.8
+  carbohydrates_g: 18.2
+  sugars_g: 13.1
+  fiber_g: 6.1
+  fat_g: 27.8
+  saturated_fat_g: 3.0
+  monounsaturated_fat_g: 6.1
+  polyunsaturated_fat_g: 17.3
+  cholesterol_mg: 0
+  sodium_mg: 11
+  salt_g: 0.05
+  potassium_mg: 491
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Huile d'olive"
+    - "Jus de citron"
+    - "Vinaigre de cidre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/salade_de_chou_blanc_au_gingembre.jpg)
 

@@ -3,6 +3,30 @@ layout: default
 title: Avocado toast, œuf poché et pickles de radis d'hiver
 date: "2026-12-20"
 tags: [tartine, avocado toast, œuf poché, radis, pickles, brunch, végétarien, facile, rapide]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 2
+  kcal: 409
+  proteins_g: 10.6
+  carbohydrates_g: 21.9
+  sugars_g: 9.3
+  fiber_g: 5.3
+  fat_g: 28.8
+  saturated_fat_g: 6.0
+  monounsaturated_fat_g: 16.8
+  polyunsaturated_fat_g: 3.8
+  cholesterol_mg: 186
+  sodium_mg: 217
+  salt_g: 0.54
+  potassium_mg: 606
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Sel et poivre"
+  uncertain_ingredients:
+    - "1 pincée de piment en poudre (facultatif)"
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/avocado_toast_oeuf_poche_et_pickles_de_radis_d_hiver.jpg)

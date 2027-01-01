@@ -3,6 +3,29 @@ date: "2025-12-08"
 layout: default
 title: Cheesecake
 tags: [cheesecake, fromage, sucré]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 551
+  proteins_g: 14.1
+  carbohydrates_g: 43.6
+  sugars_g: 27.7
+  fiber_g: 2.2
+  fat_g: 35.2
+  saturated_fat_g: 21.7
+  monounsaturated_fat_g: 8.6
+  polyunsaturated_fat_g: 1.6
+  cholesterol_mg: 225
+  sodium_mg: 172
+  salt_g: 0.43
+  potassium_mg: 243
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Cheesecake

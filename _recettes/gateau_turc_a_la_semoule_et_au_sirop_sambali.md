@@ -16,6 +16,29 @@ ingredients:
   - "2 tasses de farine de semoule"
   - "1/2 cuillère à café de bicarbonate de soude"
   - "Environ 1/2 tasse d'amandes"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 701
+  proteins_g: 11.9
+  carbohydrates_g: 138.6
+  sugars_g: 93.9
+  fiber_g: 3.9
+  fat_g: 9.5
+  saturated_fat_g: 1.1
+  monounsaturated_fat_g: 5.4
+  polyunsaturated_fat_g: 2.2
+  cholesterol_mg: 2
+  sodium_mg: 128
+  salt_g: 0.32
+  potassium_mg: 396
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/gateau_turc_a_la_semoule_et_au_sirop_sambali.jpg)
 

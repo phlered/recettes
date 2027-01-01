@@ -3,6 +3,31 @@ date: "2026-12-20"
 layout: default
 title: Cannellonis express ricotta et courgette
 tags: [cannellonis, pâtes, ricotta, courgette, végétarien, plat principal, express]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 207
+  proteins_g: 12.3
+  carbohydrates_g: 30.1
+  sugars_g: 7.9
+  fiber_g: 3.3
+  fat_g: 9.2
+  saturated_fat_g: 4.2
+  monounsaturated_fat_g: 2.3
+  polyunsaturated_fat_g: 1.7
+  cholesterol_mg: 25
+  sodium_mg: 84
+  salt_g: 0.23
+  potassium_mg: 671
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Quelques brins de thym frais"
+    - "Muscade"
+    - "Sel et poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/cannellonis_express_ricotta_et_courgette.jpg)

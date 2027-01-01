@@ -3,6 +3,29 @@ date: "2025-12-08"
 layout: default
 title: Visitandine
 tags: [visitandine, amande, sucré]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 467
+  proteins_g: 10.1
+  carbohydrates_g: 46.6
+  sugars_g: 32.7
+  fiber_g: 2.5
+  fat_g: 25.7
+  saturated_fat_g: 12.0
+  monounsaturated_fat_g: 9.8
+  polyunsaturated_fat_g: 2.7
+  cholesterol_mg: 44
+  sodium_mg: 71
+  salt_g: 0.18
+  potassium_mg: 229
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Visitandine

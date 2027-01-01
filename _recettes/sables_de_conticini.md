@@ -14,6 +14,29 @@ ingredients:
   - "2 pincées de fleur de sel"
   - "1 paquet de levure chimique"
   - "250 g de farine"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 300
+  proteins_g: 4.4
+  carbohydrates_g: 35.4
+  sugars_g: 13.1
+  fiber_g: 1.1
+  fat_g: 15.3
+  saturated_fat_g: 10.1
+  monounsaturated_fat_g: 3.8
+  polyunsaturated_fat_g: 0.6
+  cholesterol_mg: 107
+  sodium_mg: 182
+  salt_g: 0.45
+  potassium_mg: 66
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/sables_de_conticini.jpg)
 

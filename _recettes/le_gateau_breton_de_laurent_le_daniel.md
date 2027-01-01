@@ -13,6 +13,29 @@ ingredients:
   - "4 g de fleur de sel"
   - "125 g de beurre demi sel (mou mais pas pommade)"
   - "60 g de jaunes d’oeufs (soit environ 3 gros jaunes)"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 310
+  proteins_g: 3.9
+  carbohydrates_g: 39.8
+  sugars_g: 15.8
+  fiber_g: 0.8
+  fat_g: 14.8
+  saturated_fat_g: 9.6
+  monounsaturated_fat_g: 4.2
+  polyunsaturated_fat_g: 0.9
+  cholesterol_mg: 105
+  sodium_mg: 379
+  salt_g: 0.95
+  potassium_mg: 57
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/le_gateau_breton_de_laurent_le_daniel.jpg)
 

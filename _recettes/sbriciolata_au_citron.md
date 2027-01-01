@@ -3,6 +3,29 @@ layout: default
 title: Sbriciolata au citron
 date: "2027-01-01"
 tags: [dessert, tarte, citron, sbriciolata, crumble, italien, végétarien, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  kcal: 504
+  proteins_g: 10.0
+  carbohydrates_g: 79.0
+  sugars_g: 39.6
+  fiber_g: 1.8
+  fat_g: 15.6
+  saturated_fat_g: 9.3
+  monounsaturated_fat_g: 4.2
+  polyunsaturated_fat_g: 0.9
+  cholesterol_mg: 172
+  sodium_mg: 161
+  salt_g: 0.4
+  potassium_mg: 216
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Le zeste râpé d'1 citron non traité"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/sbriciolata_au_citron.jpg)

@@ -3,6 +3,30 @@ layout: default
 title: Tartines gourmandes poire et brie
 date: "2026-12-30"
 tags: [tartines, pain, poire, brie, fromage, noix, miel, végétarien, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 472
+  proteins_g: 11.8
+  carbohydrates_g: 64.3
+  sugars_g: 25.1
+  fiber_g: 6.5
+  fat_g: 17.3
+  saturated_fat_g: 6.6
+  monounsaturated_fat_g: 4.0
+  polyunsaturated_fat_g: 6.1
+  cholesterol_mg: 48
+  sodium_mg: 480
+  salt_g: 1.15
+  potassium_mg: 389
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Quelques brins de thym"
+    - "Huile d'olive"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/tartines_gourmandes_poire_et_brie.jpg)

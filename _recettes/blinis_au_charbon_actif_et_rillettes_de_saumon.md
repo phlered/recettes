@@ -3,6 +3,32 @@ layout: default
 title: Blinis au charbon actif et rillettes de saumon
 date: "2026-12-30"
 tags: [blinis, charbon actif, saumon, rillettes, saumon fumé, apéritif, entrée, poisson, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 6
+  kcal: 315
+  proteins_g: 21.8
+  carbohydrates_g: 29.0
+  sugars_g: 4.0
+  fiber_g: 3.6
+  fat_g: 10.9
+  saturated_fat_g: 2.5
+  monounsaturated_fat_g: 4.0
+  polyunsaturated_fat_g: 2.8
+  cholesterol_mg: 102
+  sodium_mg: 562
+  salt_g: 1.4
+  potassium_mg: 578
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Huile"
+    - "Sel et poivre"
+    - "Quelques brins d'aneth"
+  uncertain_ingredients:
+    - "1 c. à café de charbon actif (facultatif)"
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/blinis_au_charbon_actif_et_rillettes_de_saumon.jpg)

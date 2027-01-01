@@ -13,6 +13,29 @@ ingredients:
   - "115 g d'eau"
   - "165 g de beurre tempéré"
   - "165 g de sucre"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 316
+  proteins_g: 2.4
+  carbohydrates_g: 36.8
+  sugars_g: 21.0
+  fiber_g: 0.8
+  fat_g: 17.4
+  saturated_fat_g: 12.4
+  monounsaturated_fat_g: 3.9
+  polyunsaturated_fat_g: 0.4
+  cholesterol_mg: 48
+  sodium_mg: 153
+  salt_g: 0.38
+  potassium_mg: 52
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/kouign_amann.jpg)
 

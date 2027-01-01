@@ -3,6 +3,28 @@ layout: default
 title: "Croque-monsieur"
 date: "2026-12-30"
 tags: ["plat", "rapide", "fromage"]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 811
+  proteins_g: 30.4
+  carbohydrates_g: 62.0
+  sugars_g: 8.5
+  fiber_g: 4.4
+  fat_g: 47.6
+  saturated_fat_g: 28.5
+  monounsaturated_fat_g: 10.9
+  polyunsaturated_fat_g: 2.3
+  cholesterol_mg: 138
+  sodium_mg: 991
+  salt_g: 2.44
+  potassium_mg: 378
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/croque_monsieur.jpeg)

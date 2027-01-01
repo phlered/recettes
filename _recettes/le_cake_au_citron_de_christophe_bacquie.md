@@ -23,6 +23,30 @@ ingredients:
   - "80 grammes de sucre glace"
   - "30 grammes de jus de citron"
   - "La recette ne comporte pas de glaçage mais j’ai trouvé qu’il apportait une touche acidulée bienvenue. Si vous voulez un glaçage très blanc il faudra augmenter la quantité de sucre glace. Si vous le préférez bien citronné et transparent, les quantités ci-dessous seront suffisantes."
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 271
+  proteins_g: 3.4
+  carbohydrates_g: 43.7
+  sugars_g: 32.4
+  fiber_g: 0.6
+  fat_g: 9.0
+  saturated_fat_g: 2.7
+  monounsaturated_fat_g: 4.7
+  polyunsaturated_fat_g: 0.6
+  cholesterol_mg: 54
+  sodium_mg: 45
+  salt_g: 0.11
+  potassium_mg: 66
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Zeste de 2 gros citrons"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/le_cake_au_citron_de_christophe_bacquie.png)
 

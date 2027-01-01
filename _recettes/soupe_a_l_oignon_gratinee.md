@@ -3,6 +3,28 @@ layout: default
 title: Soupe à l'oignon gratinée
 date: "2026-12-22"
 tags: [soupe, oignon, gratinée, gruyère, cognac, entrée, plat principal, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 673
+  proteins_g: 25.3
+  carbohydrates_g: 76.7
+  sugars_g: 15.6
+  fiber_g: 6.3
+  fat_g: 25.8
+  saturated_fat_g: 14.3
+  monounsaturated_fat_g: 7.2
+  polyunsaturated_fat_g: 1.3
+  cholesterol_mg: 56
+  sodium_mg: 2618
+  salt_g: 4.57
+  potassium_mg: 609
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/soupe_a_l_oignon_gratinee.webp)

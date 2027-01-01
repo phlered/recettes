@@ -3,6 +3,29 @@ date: "2025-12-08"
 layout: default
 title: Galettes de blé noir
 tags: [crêpe, blé noir, salé]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 263
+  proteins_g: 10.0
+  carbohydrates_g: 47.8
+  sugars_g: 4.0
+  fiber_g: 2.2
+  fat_g: 2.8
+  saturated_fat_g: 0.9
+  monounsaturated_fat_g: 0.6
+  polyunsaturated_fat_g: 0.2
+  cholesterol_mg: 50
+  sodium_mg: 781
+  salt_g: 1.96
+  potassium_mg: 227
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Galettes de blé noir

@@ -11,6 +11,31 @@ ingredients:
   - "poivre (pas trop)"
   - "sel"
 tags: [Galette de pommes de terre polonaise, galette de légumes, pomme de terre, farine, oeuf, poivre, sel, très facile, bon marché, rapide]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 90
+  proteins_g: 3.5
+  carbohydrates_g: 14.8
+  sugars_g: 0.6
+  fiber_g: 1.8
+  fat_g: 1.3
+  saturated_fat_g: 0.3
+  monounsaturated_fat_g: 0.5
+  polyunsaturated_fat_g: 0.2
+  cholesterol_mg: 46
+  sodium_mg: 16
+  salt_g: 0.04
+  potassium_mg: 340
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "poivre (pas trop)"
+    - "sel"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/galette_de_pommes_de_terre_polonaise.jpg)
 

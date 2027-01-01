@@ -21,6 +21,30 @@ ingredients:
   - "700 ml d'eau"
   - "1 jus de citron"
   - "Persil ciselé"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 494
+  proteins_g: 16.3
+  carbohydrates_g: 33.4
+  sugars_g: 10.9
+  fiber_g: 19.0
+  fat_g: 28.5
+  saturated_fat_g: 22.2
+  monounsaturated_fat_g: 3.8
+  polyunsaturated_fat_g: 1.2
+  cholesterol_mg: 26
+  sodium_mg: 399
+  salt_g: 1.03
+  potassium_mg: 1092
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Persil ciselé"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/ragout_de_lentilles_a_l_indienne.jpg)
 

@@ -3,6 +3,29 @@ date: "2025-12-08"
 layout: default
 title: Cake aux fruits confits
 tags: [cake, fruits confits, sucré]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 324
+  proteins_g: 4.8
+  carbohydrates_g: 38.3
+  sugars_g: 23.1
+  fiber_g: 1.4
+  fat_g: 14.6
+  saturated_fat_g: 9.3
+  monounsaturated_fat_g: 4.0
+  polyunsaturated_fat_g: 0.7
+  cholesterol_mg: 105
+  sodium_mg: 192
+  salt_g: 0.48
+  potassium_mg: 126
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Cake aux fruits confits

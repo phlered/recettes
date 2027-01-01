@@ -3,6 +3,29 @@ date: "2026-12-20"
 layout: default
 title: Velouté de châtaignes à la chicorée
 tags: [velouté, soupe, châtaignes, chicorée, entrée, facile, rapide]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 6
+  kcal: 254
+  proteins_g: 3.0
+  carbohydrates_g: 30.4
+  sugars_g: 5.4
+  fiber_g: 4.7
+  fat_g: 12.3
+  saturated_fat_g: 7.7
+  monounsaturated_fat_g: 2.4
+  polyunsaturated_fat_g: 0.3
+  cholesterol_mg: 32
+  sodium_mg: 452
+  salt_g: 1.15
+  potassium_mg: 330
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Sel et poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/veloute_de_chataignes_a_la_chicoree.jpg)

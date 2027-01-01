@@ -3,6 +3,28 @@ layout: default
 title: "Saint-Jacques & endives braisées à l'orange et au pain d'épices"
 date: "2026-12-20"
 tags: [saint-jacques, noix de saint-jacques, endives, orange, pain d'épices, plat principal, poisson, fêtes]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 1081
+  proteins_g: 19.6
+  carbohydrates_g: 28.6
+  sugars_g: 18.1
+  fiber_g: 12.2
+  fat_g: 95.7
+  saturated_fat_g: 15.9
+  monounsaturated_fat_g: 22.1
+  polyunsaturated_fat_g: 52.9
+  cholesterol_mg: 30
+  sodium_mg: 40
+  salt_g: 0.19
+  potassium_mg: 954
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/saint_jacques_et_endives_braisees_a_l_orange_et_au_pain_d_epices.jpg)

@@ -3,6 +3,30 @@ date: "2025-12-14"
 layout: default
 title: Salade de lentilles aux agrumes, grenade et herbes fraîches
 tags: [salade, lentilles, agrumes, grenade, recette facile, végétarien, noël]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 304
+  proteins_g: 13.9
+  carbohydrates_g: 35.8
+  sugars_g: 8.2
+  fiber_g: 10.7
+  fat_g: 8.9
+  saturated_fat_g: 1.3
+  monounsaturated_fat_g: 5.7
+  polyunsaturated_fat_g: 1.3
+  cholesterol_mg: 0
+  sodium_mg: 5
+  salt_g: 0.04
+  potassium_mg: 777
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Persil et coriandre frais"
+    - "Sel et poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 

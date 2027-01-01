@@ -1,0 +1,427 @@
+# Alias d'ingrédients vers les codes Ciqual 2025.
+# Les clés sont normalisées (minuscules, sans accents) par le script.
+# Les clés plus longues sont testées en premier.
+beurre demi sel: 16402
+beurre sale: 16403
+beurre doux: 16400
+beurre: 16400
+huile d'olive: 17270
+huile olive: 17270
+huile de tournesol: 17440
+huile de colza: 17130
+huile de sesame: 17400
+huile neutre: 17001
+huile vegetale: 17001
+huile: 17001
+farine de ble: 9435
+farine t45: 9440
+farine t55: 9436
+farine t65: 9435
+farine semi complete: 9445
+farine complete: 9415
+farine de riz: 9520
+farine de mais: 9545
+farine de semoule: 9610
+farine: 9435
+sucre vanille: 31044
+sucre glace: 31016
+sucre blanc: 31016
+sucre en poudre: 31016
+sucre poudre: 31016
+sucre semoule: 31016
+sucre cristallise: 31017
+sucre roux: 31017
+cassonade: 31017
+sucre: 31016
+fleur de sel: 11082
+sel: 11017
+poivre noir: 11015
+poivre: 11015
+oeufs entiers: 22000
+oeuf entier: 22000
+oeufs: 22000
+oeuf: 22000
+jaunes d'oeufs: 22002
+jaune d'oeuf: 22002
+jaunes d'oeuf: 22002
+blanc d'oeuf: 22001
+blancs d'oeufs: 22001
+lait demi ecreme: 19033
+lait entier: 19023
+lait ecreme: 19050
+lait de coco: 18041
+lait vegetal: 18113
+boisson soja: 18113
+lait: 19033
+creme fraiche epaisse: 19410
+creme fraiche liquide: 19417
+creme liquide entiere: 19417
+creme liquide: 19417
+creme fraiche: 19410
+creme epaisse: 19410
+creme double: 19410
+creme: 19415
+yaourt grec: 19860
+yaourt nature: 19593
+yaourt: 19593
+fromage blanc 0: 19644
+fromage frais 0: 19644
+fromage blanc: 19646
+fromage frais: 19646
+mascarpone: 19584
+ricotta: 19585
+parmesan: 12120
+gruyere: 12113
+comte: 12110
+emmental: 12115
+feta: 12060
+mozzarella: 19590
+cheddar: 12726
+chevre: 12815
+# Féculents, céréales, pains
+flocons d'avoine: 32140
+riz blanc: 9100
+riz: 9100
+pates seches: 9810
+pates fraiches: 9815
+pates: 9810
+semoule: 9610
+boulgour: 9690
+quinoa: 9340
+polenta: 9614
+pain de mie complet: 7111
+pain de mie: 7200
+pain complet: 7110
+pain baguette: 7001
+pain blanc: 7001
+pain: 7000
+pain d'epices: 23200
+chapelure: 7500
+feuille de brick: 51550
+brick: 51550
+pates feuilletees: 23424
+pates feuilletee: 23424
+pate feuilletee: 23424
+# Légumineuses
+lentilles vertes: 20585
+lentilles corail: 20535
+lentilles: 20585
+pois chiches: 20516
+haricots rouges en conserve: 20524
+haricots rouges: 20525
+haricots blancs: 20501
+haricots verts: 20061
+petits pois: 20072
+# Viandes, poissons, œufs
+blanc de poulet: 36017
+filet de poulet: 36017
+poulet: 36007
+steak hache: 6250
+boeuf: 6201
+echine de porc: 28302
+porc: 28302
+jambon de paris: 28900
+jambon blanc: 28900
+jambon cuit: 28900
+jambon cru: 28800
+jambon: 28900
+lardons: 28501
+bacon: 28727
+saucisse de toulouse: 30110
+saucisse: 30102
+merguez: 30150
+saumon fume: 26037
+saumon: 26036
+cabillaud: 26043
+colin: 26129
+lieu: 26134
+poisson blanc: 26043
+thon: 26053
+thon en conserve: 26180
+sardine a l'huile: 26034
+sardine: 26065
+moules: 10014
+moule: 10014
+crevettes: 10021
+crevette: 10021
+calamar: 10001
+poulpe: 10018
+seiche: 10016
+tofu: 20904
+seitan: 25598
+tempeh: 20917
+# Légumes
+tomate concentre: 20068
+concentre de tomate: 20068
+double concentre de tomate: 20268
+tomates concassees: 20170
+tomate concassee: 20170
+pulpe de tomate: 20170
+tomate: 20276
+pomme de terre: 4008
+oignon rouge: 20238
+oignon blanc: 20034
+oignon: 20034
+echalote: 20097
+ail: 11000
+carotte: 20009
+courgette: 20020
+aubergine: 20053
+poivron rouge: 20087
+poivron jaune: 20168
+poivron vert: 20085
+poivron: 20085
+champignon de paris: 20056
+champignons de paris: 20056
+champignon: 20056
+chou blanc: 20116
+chou fleur: 20016
+chou vert: 20069
+chou de bruxelles: 20058
+brocoli: 20057
+poireau: 20039
+concombre: 20019
+radis noir: 20089
+radis: 20045
+betterave: 20003
+epinards: 20059
+epinard: 20059
+mache: 20099
+roquette: 20217
+endive: 20026
+artichaut: 20052
+asperge: 20279
+celeri: 20023
+navet: 20064
+haricot vert: 20061
+gingembre: 11074
+avocat: 13004
+# Fruits
+citron vert: 13067
+jus de citron: 2028
+citron: 13009
+orange: 13034
+pamplemousse: 13614
+pomme: 13039
+banane: 13005
+fraise: 13014
+framboise: 13015
+myrtille: 13028
+cerise: 13008
+raisin: 13044
+peche: 13043
+abricot: 13000
+prune: 13100
+kiwi: 13021
+mangue: 13025
+ananas: 13002
+melon: 13026
+pasteque: 13036
+figue: 13012
+datte: 13011
+pruneau: 13042
+raisins secs: 13046
+raisin sec: 13046
+# Condiments, épices, matières grasses
+moutarde a l'ancienne: 11021
+moutarde de dijon: 11013
+moutarde: 11013
+vinaigre de cidre: 11090
+vinaigre balsamique: 11091
+vinaigre blanc: 11018
+vinaigre: 11018
+mayonnaise: 11054
+ketchup: 11008
+sauce soja: 11104
+bouillon de legumes: 11041
+levure chimique: 11046
+levure pour gateaux: 11046
+levure: 11010
+bicarbonate: 11507
+gelatine: 11007
+agar: 11085
+vanille: 11098
+gousse de vanille: 11057
+cacao en poudre: 18100
+cacao: 18100
+chocolat noir: 31074
+chocolat au lait: 31004
+chocolat blanc: 31010
+pepites de chocolat: 31074
+chocolat: 31074
+noix de muscade: 11048
+noix de pecan: 15026
+noix concassees: 15005
+cerneaux de noix: 15005
+noix: 15005
+poudre d'amande: 15041
+amande en poudre: 15041
+amandes: 15041
+amande: 15041
+noisettes: 15004
+noisette: 15004
+pignons de pin: 15025
+pignon de pin: 15025
+noix de coco: 15007
+miel: 31008
+sirop d'erable: 31034
+cannelle: 11025
+canelle: 11025
+paprika: 11049
+piment: 11088
+piment fort: 11088
+piment en poudre: 11088
+cumin: 11042
+curry: 11005
+curcuma: 11089
+coriandre: 11094
+graines de coriandre: 11026
+persil: 11014
+ciboulette: 11003
+aneth: 11093
+menthe: 11027
+basilic: 11033
+thym: 11070
+romarin: 11068
+laurier: 11053
+origan: 11035
+estragon: 11092
+sauge: 11069
+herbes de provence: 11060
+safran: 11039
+clou de girofle: 11052
+cardamome: 11075
+quatre epices: 11056
+epice: 11081
+ras el hanout: 11081
+eau: 18066
+# Compléments et cas ambigus
+cancoillotte: 12325
+biere: 5009
+biere blonde: 5009
+biere brune: 5000
+rhubarbe: 13047
+compote de rhubarbe: 13206
+chataigne: 15024
+chataigne cuite: 15039
+chataignes cuites: 15039
+marron: 15024
+marrons: 15024
+marrons cuits: 15039
+puree de marrons: 15015
+pistache: 15044
+pistaches: 15044
+pistache grillee salee: 15009
+pistaches grillees et salees: 15009
+pistaches grillees salees: 15009
+the: 18076
+maizena: 9510
+fecule: 9510
+fecule de mais: 9510
+fecule de pomme de terre: 4090
+miso: 20916
+nuoc mam: 11194
+sauce nuoc mam: 11194
+harissa: 11112
+pesto: 11179
+tapenade: 11043
+houmous: 25621
+marshmallow: 31050
+guimauve: 31050
+cannelloni: 9810
+cannellonis: 9810
+lasagne: 9810
+lasagnes: 9810
+spaghetti: 9810
+spaghettis: 9810
+vermicelle: 9902
+vermicelles: 9902
+vermicelle de riz: 9900
+vermicelle de soja: 9902
+vermicelles de soja: 9902
+vermicelle de haricot mungo: 9902
+haricot mungo: 20530
+pousse de haricot mungo: 20183
+pousses de haricot mungo: 20183
+graine germee de haricot mungo: 20183
+tahini: 15010
+rascasse: 26063
+ciboule: 11003
+cerfeuil: 11002
+oseille: 20111
+cresson: 20022
+fenouil: 20028
+bulbe de fenouil: 20028
+panais: 20181
+topinambour: 20196
+blette: 20004
+bette: 20004
+chou rave: 20065
+potimarron: 20132
+citrouille: 20166
+courge butternut: 20138
+butternut: 20138
+patate douce: 4101
+baguette: 7001
+pain baguette: 7001
+graines de courge: 15064
+graines de tournesol: 15011
+graines de sesame: 15010
+graines de lin: 15034
+fruits: 13008
+rhum: 1004
+cognac: 1023
+armagnac: 1023
+cidre: 5006
+cidre brut: 5006
+vin rouge: 5214
+vin blanc: 5215
+fruits confits: 31027
+fruit confit: 31027
+carre frais: 19646
+brie: 12020
+brie fermier: 12020
+kasha: 9380
+mais en conserve: 20066
+mais: 20066
+cepe: 20160
+cepes: 20160
+poire: 13037
+poire williams: 13189
+poire conference: 13188
+palet breton: 24049
+palets bretons: 24049
+grenade: 13018
+gambas: 10021
+gamba: 10021
+olive noire: 13032
+olives noires: 13032
+olive verte: 13033
+olives vertes: 13033
+chou rouge: 20014
+biscuit cuillere: 24430
+biscuits cuillere: 24430
+biscuit: 24001
+biscuits: 24001
+poitrine fumee: 28858
+tahini: 15010
+colombo: 11005
+poudre de colombo: 11005
+lemon juice: 2028
+steak: 6250
+rice crispies: 32006
+charbon actif: __IGNORE__
+bouillon de boeuf: 25930
+bouillon de boeuf reconstitue: 25930
+bouillon de volaille: 25947
+bouillon de legumes: 25948
+philadelphia: 19666
+fromage a la creme: 19666
+biscuit a the: 24001
+echalotte: 20097
+echalottes: 20097
+st moret: 19666
+chicoree liquide: 18152
+muscade: 11048
+muscade moulue: 11048
+noix de muscade moulue: 11048

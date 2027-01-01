@@ -12,6 +12,7 @@ Site Jekyll de recettes publié sur GitHub Pages. L'agent par défaut de ce doss
 | `/recette Titre de la recette` | Crée une fiche vierge à remplir à la main. |
 | `/photo <slug> <chemin-image>` | Ajoute une photo à une fiche existante, ex. `/photo ceviche_de_legumes ~/Downloads/photo.jpg`. |
 | `/push` ou `/push message` | Publie sur le site (`_recettes/`, `images/` et `_data/themes.yml`) : commit + push sur `main`. |
+| `/nutrition [slug...]` | Calcule/met à jour les valeurs nutritionnelles par portion avec Ciqual (`toutes`, `manquantes` ou slugs). |
 | `/aide` | Affiche ce mode d'emploi dans la conversation. |
 
 Astuce : tape `/` dans opencode pour voir la liste des commandes.
@@ -37,4 +38,5 @@ Astuce : tape `/` dans opencode pour voir la liste des commandes.
 - Une seule commande shell simple par appel Bash (pas de `;`, `&&`, `|`), pour éviter les demandes d'autorisation.
 - Ne pas écraser une fiche ou une image existante.
 - Ne pas publier les PDF/photos sources ni de secrets ; `/push` n'ajoute que `_recettes/`, `images/` et `_data/themes.yml`.
+- Nutrition : valeurs **par portion** uniquement, calculées par `.opencode/skills/nutrition/scripts/nutrition.py` avec Ciqual 2025 ; ne jamais inventer de quantité ni de code ; conserver `confidence`, `missing_ingredients` et `uncertain_ingredients`.
 - Après modification de la configuration ou des commandes : quitter et relancer opencode.

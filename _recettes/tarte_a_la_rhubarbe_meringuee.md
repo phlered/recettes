@@ -3,6 +3,32 @@ date: "2025-12-08"
 layout: default
 title: Tarte à la rhubarbe meringuée
 tags: [tarte, rhubarbe, meringue, sucré]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 169
+  proteins_g: 3.6
+  carbohydrates_g: 6.5
+  sugars_g: 3.1
+  fiber_g: 3.3
+  fat_g: 12.7
+  saturated_fat_g: 7.7
+  monounsaturated_fat_g: 2.8
+  polyunsaturated_fat_g: 0.6
+  cholesterol_mg: 79
+  sodium_mg: 30
+  salt_g: 0.07
+  potassium_mg: 359
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Pâte brisée sucrée (à partir de 300 g de farine, 100 g beurre, 50 g eau, sel, sucre)"
+    - "sucre : 75 g pour la macération, 100 g dans le flan"
+    - "Meringue : 2 blancs (voire plus) et 40 g de sucre par blanc"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Tarte à la rhubarbe meringuée

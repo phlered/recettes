@@ -3,6 +3,30 @@ date: "2025-12-08"
 layout: default
 title: Pain de mie légèrement brioché – version T65 bio
 tags: [pain, boulangerie, T65, bio]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 311
+  proteins_g: 8.3
+  carbohydrates_g: 49.6
+  sugars_g: 5.7
+  fiber_g: 2.3
+  fat_g: 8.0
+  saturated_fat_g: 5.0
+  monounsaturated_fat_g: 1.8
+  polyunsaturated_fat_g: 0.2
+  cholesterol_mg: 43
+  sodium_mg: 517
+  salt_g: 1.29
+  potassium_mg: 180
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "(ou 20 g de levure fraîche émiettée)*"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # 🥖 Pain de mie légèrement brioché – version T65 bio

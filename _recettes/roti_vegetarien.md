@@ -3,6 +3,29 @@ date: "2025-12-24"
 layout: default
 title: Rôti végétarien lentilles, champignons & noix
 tags: [végétarien, plat, facile, lentilles, champignons, noix, fête, roti]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 6
+  kcal: 342
+  proteins_g: 15.2
+  carbohydrates_g: 27.9
+  sugars_g: 2.8
+  fiber_g: 8.1
+  fat_g: 16.8
+  saturated_fat_g: 2.3
+  monounsaturated_fat_g: 6.4
+  polyunsaturated_fat_g: 7.0
+  cholesterol_mg: 62
+  sodium_mg: 365
+  salt_g: 0.94
+  potassium_mg: 641
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Poivre, peu de sel"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ##  Rôti végétarien lentilles, champignons & noix

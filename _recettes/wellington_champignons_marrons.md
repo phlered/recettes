@@ -3,6 +3,29 @@ date: "2025-12-14"
 layout: default
 title: Wellington végétarien aux champignons et aux marrons
 tags: [plat principal, végétarien, pâte feuilletée, champignons, marrons, noël]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 6
+  kcal: 245
+  proteins_g: 6.1
+  carbohydrates_g: 26.8
+  sugars_g: 4.4
+  fiber_g: 3.5
+  fat_g: 11.7
+  saturated_fat_g: 7.2
+  monounsaturated_fat_g: 2.8
+  polyunsaturated_fat_g: 0.7
+  cholesterol_mg: 35
+  sodium_mg: 401
+  salt_g: 1.02
+  potassium_mg: 453
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Huile d’olive, sel, poivre, herbes (thym, persil)"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 

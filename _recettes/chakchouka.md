@@ -20,6 +20,31 @@ ingredients:
   - "1/4 CAC de canelle"
   - "1 CAS d'huile d'olive"
   - "Merguez ou huile d'olive (facultatif)"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 257
+  proteins_g: 11.9
+  carbohydrates_g: 23.6
+  sugars_g: 11.1
+  fiber_g: 7.3
+  fat_g: 10.6
+  saturated_fat_g: 2.4
+  monounsaturated_fat_g: 5.0
+  polyunsaturated_fat_g: 1.8
+  cholesterol_mg: 209
+  sodium_mg: 429
+  salt_g: 1.07
+  potassium_mg: 1962
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Merguez ou huile d'olive (facultatif)"
+  uncertain_ingredients:
+    - "Merguez ou huile d'olive (facultatif)"
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/chakchouka.jpg)
 

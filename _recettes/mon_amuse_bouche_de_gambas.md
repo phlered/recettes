@@ -12,6 +12,31 @@ ingredients:
   - "mélange 5 baies"
   - "2 cuillères à soupe d'huile d'olive"
 tags: [Mon Amuse-bouche de Gambas, bouchée ou amuse-bouche, gambas, carré frais, miel, sésame, mélange 5 baies, huile d'olive, facile, bon marché, rapide]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 141
+  proteins_g: 10.5
+  carbohydrates_g: 5.4
+  sugars_g: 3.9
+  fiber_g: 0.0
+  fat_g: 8.6
+  saturated_fat_g: 1.7
+  monounsaturated_fat_g: 5.7
+  polyunsaturated_fat_g: 0.7
+  cholesterol_mg: 70
+  sodium_mg: 90
+  salt_g: 0.22
+  potassium_mg: 164
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "sésame"
+    - "mélange 5 baies"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/mon_amuse_bouche_de_gambas.jpg)
 

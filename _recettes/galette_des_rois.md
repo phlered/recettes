@@ -3,6 +3,29 @@ date: "2025-12-08"
 layout: default
 title: Galette des Rois
 tags: [galette, amande, rois, sucré]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 725
+  proteins_g: 12.7
+  carbohydrates_g: 52.8
+  sugars_g: 28.4
+  fiber_g: 5.0
+  fat_g: 49.4
+  saturated_fat_g: 24.0
+  monounsaturated_fat_g: 18.5
+  polyunsaturated_fat_g: 5.1
+  cholesterol_mg: 123
+  sodium_mg: 477
+  salt_g: 1.19
+  potassium_mg: 243
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Galette des Rois

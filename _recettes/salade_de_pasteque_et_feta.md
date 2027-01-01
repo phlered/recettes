@@ -12,6 +12,30 @@ ingredients:
   - "20 g de feuilles de basilic"
   - "1/2 oignon rouge émincé"
   - "Huile d'olive"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 374
+  proteins_g: 14.6
+  carbohydrates_g: 43.4
+  sugars_g: 40.8
+  fiber_g: 2.9
+  fat_g: 17.2
+  saturated_fat_g: 9.9
+  monounsaturated_fat_g: 3.5
+  polyunsaturated_fat_g: 0.4
+  cholesterol_mg: 49
+  sodium_mg: 713
+  salt_g: 1.79
+  potassium_mg: 602
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Huile d'olive"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/salade_de_pasteque_et_feta.jpg)
 

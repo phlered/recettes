@@ -3,6 +3,29 @@ date: "2025-12-08"
 layout: default
 title: Brownie au chocolat
 tags: [brownie, chocolat, sucré]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 871
+  proteins_g: 14.0
+  carbohydrates_g: 52.0
+  sugars_g: 33.7
+  fiber_g: 9.2
+  fat_g: 65.2
+  saturated_fat_g: 33.9
+  monounsaturated_fat_g: 22.0
+  polyunsaturated_fat_g: 6.0
+  cholesterol_mg: 202
+  sodium_mg: 82
+  salt_g: 0.2
+  potassium_mg: 579
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Brownie au chocolat

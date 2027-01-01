@@ -20,6 +20,29 @@ ingredients:
   - "1 c à café de graine de fenugrec"
   - "1 c à café graine de cumin"
   - "4 c à soupe de vinaigre blanc"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 152
+  proteins_g: 6.4
+  carbohydrates_g: 18.1
+  sugars_g: 12.7
+  fiber_g: 11.8
+  fat_g: 3.3
+  saturated_fat_g: 0.8
+  monounsaturated_fat_g: 0.8
+  polyunsaturated_fat_g: 1.1
+  cholesterol_mg: 0
+  sodium_mg: 102
+  salt_g: 0.26
+  potassium_mg: 1028
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/achard_aux_legumes.jpg)
 

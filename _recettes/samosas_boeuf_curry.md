@@ -3,6 +3,37 @@ date: "2026-06-30"
 layout: default
 title: Samosas au bœuf
 tags: [samosas, bœuf, curry, courgette, carotte, brick, indien]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 214
+  proteins_g: 20.5
+  carbohydrates_g: 18.4
+  sugars_g: 3.4
+  fiber_g: 3.4
+  fat_g: 5.7
+  saturated_fat_g: 1.7
+  monounsaturated_fat_g: 2.2
+  polyunsaturated_fat_g: 0.6
+  cholesterol_mg: 93
+  sodium_mg: 250
+  salt_g: 0.63
+  potassium_mg: 551
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Paprika ou piment (facultatif)"
+    - "Sel, poivre"
+    - "Persil ou coriandre"
+    - "Huile d'olive"
+  uncertain_ingredients:
+    - "1 petit oignon (facultatif)"
+    - "1/2 c. à café de cumin (facultatif)"
+    - "Paprika ou piment (facultatif)"
+    - "1 œuf (facultatif, pour dorer)"
+  calculated_at: "2027-01-01"
 ---
 
 # Samosas croustillants au bœuf, courgette, carotte et curry

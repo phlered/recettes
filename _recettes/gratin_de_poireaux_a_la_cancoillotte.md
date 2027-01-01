@@ -3,6 +3,29 @@ layout: default
 title: Gratin de poireaux à la cancoillotte
 date: "2026-12-30"
 tags: [gratin, poireaux, cancoillotte, jambon, plat principal, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 178
+  proteins_g: 20.0
+  carbohydrates_g: 6.2
+  sugars_g: 4.7
+  fiber_g: 2.6
+  fat_g: 7.6
+  saturated_fat_g: 4.5
+  monounsaturated_fat_g: 1.9
+  polyunsaturated_fat_g: 0.5
+  cholesterol_mg: 34
+  sodium_mg: 797
+  salt_g: 1.94
+  potassium_mg: 439
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Sel et poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/gratin_de_poireaux_a_la_cancoillotte.jpg)

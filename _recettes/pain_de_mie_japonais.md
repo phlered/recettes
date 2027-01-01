@@ -3,6 +3,31 @@ date: "2025-12-08"
 layout: default
 title: Pain de mie japonais (Shokupan)
 tags: [pain, boulangerie, japonais, shokupan, T65, bio]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 309
+  proteins_g: 8.3
+  carbohydrates_g: 51.5
+  sugars_g: 7.6
+  fiber_g: 2.3
+  fat_g: 7.0
+  saturated_fat_g: 4.2
+  monounsaturated_fat_g: 1.5
+  polyunsaturated_fat_g: 0.2
+  cholesterol_mg: 40
+  sodium_mg: 468
+  salt_g: 1.17
+  potassium_mg: 180
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "(ou 20 g de levure fraîche émiettée)*"
+    - "Tangzhong (préparé plus haut)"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # 🍶 Pain de mie japonais (Shokupan) – version T65 bio et KitchenAid

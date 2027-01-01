@@ -3,6 +3,30 @@ date: "2025-12-08"
 layout: default
 title: Tarte à la citrouille
 tags: [tarte, citrouille, sucré]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 303
+  proteins_g: 7.1
+  carbohydrates_g: 43.2
+  sugars_g: 23.9
+  fiber_g: 1.5
+  fat_g: 10.8
+  saturated_fat_g: 5.7
+  monounsaturated_fat_g: 2.6
+  polyunsaturated_fat_g: 0.6
+  cholesterol_mg: 130
+  sodium_mg: 73
+  salt_g: 0.17
+  potassium_mg: 391
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "sel"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Tarte à la citrouille

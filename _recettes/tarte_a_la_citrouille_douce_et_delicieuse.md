@@ -18,6 +18,29 @@ ingredients:
   - "1 zeste d'orange"
   - "2 cuillères à soupe de rhum brun (ou Cointreau ou jus d'orange)"
   - "1 pincée de sel"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 211
+  proteins_g: 5.5
+  carbohydrates_g: 31.3
+  sugars_g: 17.6
+  fiber_g: 2.0
+  fat_g: 5.5
+  saturated_fat_g: 0.7
+  monounsaturated_fat_g: 3.0
+  polyunsaturated_fat_g: 1.1
+  cholesterol_mg: 47
+  sodium_mg: 166
+  salt_g: 0.41
+  potassium_mg: 224
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/tarte_a_la_citrouille_douce_et_delicieuse.jpg)
 

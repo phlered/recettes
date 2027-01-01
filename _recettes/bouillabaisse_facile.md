@@ -18,6 +18,37 @@ ingredients:
   - "500 g de moules"
   - "gambas (facultatif)"
 tags: [Bouillabaisse facile, bouillabaisse, pomme de terre, poireau, pulpe de tomate, ail, safran, poivre, sel, huile d'olive, vin blanc, rascasse, moules, gambas, très facile, moyen, rapide]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 400
+  proteins_g: 47.4
+  carbohydrates_g: 37.8
+  sugars_g: 5.9
+  fiber_g: 5.6
+  fat_g: 4.7
+  saturated_fat_g: 1.2
+  monounsaturated_fat_g: 0.9
+  polyunsaturated_fat_g: 1.9
+  cholesterol_mg: 82
+  sodium_mg: 600
+  salt_g: 1.5
+  potassium_mg: 2540
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "ail"
+    - "safran"
+    - "poivre"
+    - "sel"
+    - "huile d'olive"
+    - "vin blanc"
+    - "gambas (facultatif)"
+  uncertain_ingredients:
+    - "gambas (facultatif)"
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/bouillabaisse_facile.jpg)
 

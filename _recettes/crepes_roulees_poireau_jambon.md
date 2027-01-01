@@ -3,6 +3,30 @@ date: "2026-12-20"
 layout: default
 title: Crêpes roulées poireau-jambon
 tags: [crêpes, crêpes roulées, poireau, jambon, jambon blanc, fromage blanc, plat principal, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 299
+  proteins_g: 21.2
+  carbohydrates_g: 29.7
+  sugars_g: 7.4
+  fiber_g: 5.2
+  fat_g: 9.1
+  saturated_fat_g: 3.0
+  monounsaturated_fat_g: 3.2
+  polyunsaturated_fat_g: 1.7
+  cholesterol_mg: 114
+  sodium_mg: 478
+  salt_g: 1.19
+  potassium_mg: 619
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Muscade"
+    - "Sel et poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/crepes_roulees_poireau_jambon.jpg)

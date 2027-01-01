@@ -3,6 +3,28 @@ layout: default
 title: Pannacotta au citron
 date: "2026-12-20"
 tags: [pannacotta, citron, lait de coco, agar-agar, végétarien, vegan, dessert, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 305
+  proteins_g: 3.0
+  carbohydrates_g: 14.6
+  sugars_g: 10.8
+  fiber_g: 1.2
+  fat_g: 28.9
+  saturated_fat_g: 25.5
+  monounsaturated_fat_g: 1.4
+  polyunsaturated_fat_g: 0.3
+  cholesterol_mg: 0
+  sodium_mg: 42
+  salt_g: 0.11
+  potassium_mg: 373
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/pannacotta_au_citron.jpg)

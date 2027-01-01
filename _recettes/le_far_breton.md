@@ -18,6 +18,29 @@ ingredients:
   - "15 g de rhum"
   - "15 pruneaux"
   - "60 g de beurre demi-sel (pour la cuisson)"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 293
+  proteins_g: 6.3
+  carbohydrates_g: 40.3
+  sugars_g: 24.9
+  fiber_g: 1.3
+  fat_g: 11.3
+  saturated_fat_g: 6.4
+  monounsaturated_fat_g: 3.2
+  polyunsaturated_fat_g: 0.8
+  cholesterol_mg: 140
+  sodium_mg: 254
+  salt_g: 0.63
+  potassium_mg: 250
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/le_far_breton.png)
 

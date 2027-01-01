@@ -12,6 +12,30 @@ ingredients:
   - "1/2 botte de menthe fraîche"
   - "1 concombre"
   - "Poivre"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 68
+  proteins_g: 4.6
+  carbohydrates_g: 6.9
+  sugars_g: 5.7
+  fiber_g: 1.3
+  fat_g: 1.8
+  saturated_fat_g: 1.1
+  monounsaturated_fat_g: 0.3
+  polyunsaturated_fat_g: 0.1
+  cholesterol_mg: 6
+  sodium_mg: 45
+  salt_g: 0.11
+  potassium_mg: 355
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/raita_concombre_et_menthe.jpg)
 

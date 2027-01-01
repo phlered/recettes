@@ -14,6 +14,31 @@ ingredients:
   - "2 à 3 càs de boulgour (gros ou fin, il s'agit de blé concassé, en épicerie, grande surfaces ou magasin bio)"
   - "le jus de 3 citrons jaunes"
   - "huile d'olive vierge extra et sel"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 77
+  proteins_g: 2.9
+  carbohydrates_g: 12.8
+  sugars_g: 4.9
+  fiber_g: 4.0
+  fat_g: 0.8
+  saturated_fat_g: 0.2
+  monounsaturated_fat_g: 0.1
+  polyunsaturated_fat_g: 0.1
+  cholesterol_mg: 0
+  sodium_mg: 37
+  salt_g: 0.2
+  potassium_mg: 428
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "le jus de 3 citrons jaunes"
+    - "huile d'olive vierge extra et sel"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/taboule_libanais.jpg)
 

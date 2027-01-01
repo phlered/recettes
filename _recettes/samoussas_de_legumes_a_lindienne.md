@@ -19,6 +19,32 @@ ingredients:
   - "Poivre noir"
   - "1 CS Coriandre ciselée"
   - "1 cc Cumin"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 109
+  proteins_g: 3.2
+  carbohydrates_g: 19.8
+  sugars_g: 3.2
+  fiber_g: 3.4
+  fat_g: 1.1
+  saturated_fat_g: 0.2
+  monounsaturated_fat_g: 0.3
+  polyunsaturated_fat_g: 0.1
+  cholesterol_mg: 0
+  sodium_mg: 286
+  salt_g: 0.71
+  potassium_mg: 339
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Huile d'olive - 1 filet + pour dorer"
+    - "Les épices (varier selon l'intensité désiré)"
+    - "Poivre noir"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/samoussas_de_legumes_a_lindienne.jpg)
 

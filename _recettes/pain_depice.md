@@ -3,6 +3,31 @@ date: "2025-12-08"
 layout: default
 title: Pain d'épice
 tags: [pain d'épice, miel, sucré]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 690
+  proteins_g: 22.1
+  carbohydrates_g: 129.7
+  sugars_g: 76.0
+  fiber_g: 3.5
+  fat_g: 8.1
+  saturated_fat_g: 3.7
+  monounsaturated_fat_g: 1.9
+  polyunsaturated_fat_g: 0.5
+  cholesterol_mg: 110
+  sodium_mg: 293
+  salt_g: 0.73
+  potassium_mg: 784
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "anis, muscade, cannelle, gingembre, 4 épices (1 cc de chaque)"
+    - "beurre : 150 g"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Pain d'épice

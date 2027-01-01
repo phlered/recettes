@@ -3,6 +3,28 @@ date: "2026-12-20"
 layout: default
 title: Porridge châtaigne et figues
 tags: [porridge, petit-déjeuner, flocons d'avoine, châtaigne, figues, amandes, facile, rapide]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 2
+  kcal: 670
+  proteins_g: 13.9
+  carbohydrates_g: 106.3
+  sugars_g: 13.0
+  fiber_g: 21.7
+  fat_g: 15.4
+  saturated_fat_g: 2.3
+  monounsaturated_fat_g: 6.8
+  polyunsaturated_fat_g: 3.4
+  cholesterol_mg: 0
+  sodium_mg: 137
+  salt_g: 0.34
+  potassium_mg: 1244
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/porridge_chataigne_et_figues.jpg)

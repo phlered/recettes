@@ -23,6 +23,31 @@ ingredients:
   - "1 gros oeuf (60 g)"
   - "Poivre du moulin"
   - "+ éventuellement quelques branches de thym frais"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 784
+  proteins_g: 11.6
+  carbohydrates_g: 56.2
+  sugars_g: 10.5
+  fiber_g: 4.8
+  fat_g: 54.4
+  saturated_fat_g: 28.9
+  monounsaturated_fat_g: 18.8
+  polyunsaturated_fat_g: 2.3
+  cholesterol_mg: 200
+  sodium_mg: 633
+  salt_g: 1.58
+  potassium_mg: 498
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Poivre du moulin"
+    - "+ éventuellement quelques branches de thym frais"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/tarte_aux_oignons.jpg)
 

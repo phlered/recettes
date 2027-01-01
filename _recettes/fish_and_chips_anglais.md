@@ -24,6 +24,29 @@ preptime: 20
 cooktime: 7
 servings: 4
 tags: [poisson, frit, anglais, pâte]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 197
+  proteins_g: 3.3
+  carbohydrates_g: 32.3
+  sugars_g: 0.4
+  fiber_g: 1.4
+  fat_g: 4.2
+  saturated_fat_g: 0.5
+  monounsaturated_fat_g: 2.0
+  polyunsaturated_fat_g: 1.0
+  cholesterol_mg: 0
+  sodium_mg: 170
+  salt_g: 0.43
+  potassium_mg: 82
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients: []
+  uncertain_ingredients:
+    - "1 c. à soupe d'huile neutre (optionnel)"
+  calculated_at: "2027-01-01"
 ---
 
 # Pâte à fish and chips croustillante

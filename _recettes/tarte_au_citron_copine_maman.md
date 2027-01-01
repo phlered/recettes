@@ -3,6 +3,28 @@ date: "2025-12-08"
 layout: default
 title: Tarte au citron (copine maman)
 tags: [tarte, citron, meringue, sucré]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 6
+  kcal: 760
+  proteins_g: 12.0
+  carbohydrates_g: 77.8
+  sugars_g: 43.4
+  fiber_g: 2.4
+  fat_g: 43.1
+  saturated_fat_g: 26.6
+  monounsaturated_fat_g: 12.3
+  polyunsaturated_fat_g: 2.4
+  cholesterol_mg: 223
+  sodium_mg: 73
+  salt_g: 0.18
+  potassium_mg: 256
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Tarte au citron (copine maman)

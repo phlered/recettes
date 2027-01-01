@@ -16,6 +16,29 @@ ingredients:
   - "25 ml d’huile de pépin de raisin"
   - "1 pincée de fleur de sel"
   - "90 g d’eau"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 307
+  proteins_g: 9.9
+  carbohydrates_g: 23.6
+  sugars_g: 1.8
+  fiber_g: 7.7
+  fat_g: 16.8
+  saturated_fat_g: 2.3
+  monounsaturated_fat_g: 4.8
+  polyunsaturated_fat_g: 9.0
+  cholesterol_mg: 0
+  sodium_mg: 55
+  salt_g: 0.15
+  potassium_mg: 349
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/les_crackers_facon_manon_fleury.jpg)
 

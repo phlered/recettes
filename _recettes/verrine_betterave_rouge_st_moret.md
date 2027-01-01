@@ -3,6 +3,30 @@ date: "2026-12-18"
 layout: default
 title: Verrine de betterave rouge et St Môret
 tags: [verrine, betterave rouge, st môret, fromage frais, entrée, apéritif, facile, rapide, noix]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 57
+  proteins_g: 2.2
+  carbohydrates_g: 4.8
+  sugars_g: 4.5
+  fiber_g: 1.4
+  fat_g: 2.9
+  saturated_fat_g: 0.7
+  monounsaturated_fat_g: 1.0
+  polyunsaturated_fat_g: 0.9
+  cholesterol_mg: 2
+  sodium_mg: 52
+  salt_g: 0.13
+  potassium_mg: 201
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Sel"
+    - "Poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/verrine_betterave_rouge_st_moret.jpg)

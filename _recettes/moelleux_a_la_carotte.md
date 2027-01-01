@@ -3,6 +3,29 @@ date: "2025-12-08"
 layout: default
 title: Moelleux à la carotte
 tags: [cake, carotte, sucré, diététique]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 229
+  proteins_g: 6.4
+  carbohydrates_g: 24.9
+  sugars_g: 2.3
+  fiber_g: 2.1
+  fat_g: 11.0
+  saturated_fat_g: 2.2
+  monounsaturated_fat_g: 5.1
+  polyunsaturated_fat_g: 2.5
+  cholesterol_mg: 71
+  sodium_mg: 108
+  salt_g: 0.27
+  potassium_mg: 177
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Moelleux à la carotte

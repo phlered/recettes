@@ -19,6 +19,29 @@ ingredients:
   - "3/4 tasse de farine tout usage"
   - "1 paquet de levure chimique (2 cuillères à café)"
   - "environ 1/3 tasse de noix de coco râpée non sucrée"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 451
+  proteins_g: 8.1
+  carbohydrates_g: 75.8
+  sugars_g: 48.1
+  fiber_g: 2.9
+  fat_g: 11.8
+  saturated_fat_g: 7.3
+  monounsaturated_fat_g: 2.2
+  polyunsaturated_fat_g: 1.1
+  cholesterol_mg: 93
+  sodium_mg: 167
+  salt_g: 0.42
+  potassium_mg: 186
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/gateau_turc_moelleux_revani_au_sirop.jpg)
 

@@ -14,6 +14,30 @@ ingredients:
   - "300 ml d'eau"
   - "500 ml de lait (très chaud)"
   - "Des dattes (et/ou des pistaches torréfiées concassées)"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 218
+  proteins_g: 4.4
+  carbohydrates_g: 46.9
+  sugars_g: 22.7
+  fiber_g: 0.5
+  fat_g: 1.2
+  saturated_fat_g: 0.7
+  monounsaturated_fat_g: 0.2
+  polyunsaturated_fat_g: 0.1
+  cholesterol_mg: 3
+  sodium_mg: 24
+  salt_g: 0.06
+  potassium_mg: 131
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Des dattes (et/ou des pistaches torréfiées concassées)"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/mhalbia_ou_mhalbi.jpg)
 

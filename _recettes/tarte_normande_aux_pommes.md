@@ -19,6 +19,29 @@ ingredients:
   - "1 cc d'extrait de vanille naturel"
   - "50 g de crème liquide"
   - "3 grosses pommes"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 467
+  proteins_g: 5.7
+  carbohydrates_g: 45.8
+  sugars_g: 23.2
+  fiber_g: 2.1
+  fat_g: 28.2
+  saturated_fat_g: 18.5
+  monounsaturated_fat_g: 7.0
+  polyunsaturated_fat_g: 1.1
+  cholesterol_mg: 118
+  sodium_mg: 149
+  salt_g: 0.37
+  potassium_mg: 175
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/tarte_normande_aux_pommes.jpg)
 

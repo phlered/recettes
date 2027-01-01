@@ -4,6 +4,30 @@ title: "Pulled pork à la sauce au cidre"
 date: "2026-12-30"
 tags: ["plat", "viande", "porc"]
 image: "{{ site.baseurl }}/images/pulled_pork_a_la_sauce_au_cidre.jpg"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 770
+  proteins_g: 44.5
+  carbohydrates_g: 16.0
+  sugars_g: 13.2
+  fiber_g: 2.7
+  fat_g: 55.7
+  saturated_fat_g: 14.9
+  monounsaturated_fat_g: 5.8
+  polyunsaturated_fat_g: 0.9
+  cholesterol_mg: 165
+  sodium_mg: 305
+  salt_g: 0.77
+  potassium_mg: 1006
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "sel"
+    - "poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/pulled_pork_a_la_sauce_au_cidre.jpg)

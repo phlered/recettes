@@ -3,6 +3,29 @@ date: "2026-12-20"
 layout: default
 title: Velouté de potimarron au bleu et au bacon grillé
 tags: [velouté, soupe, potimarron, courge, bleu d'auvergne, bacon, poitrine fumée, entrée, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 6
+  kcal: 551
+  proteins_g: 16.0
+  carbohydrates_g: 11.4
+  sugars_g: 6.1
+  fiber_g: 3.8
+  fat_g: 48.3
+  saturated_fat_g: 29.7
+  monounsaturated_fat_g: 12.4
+  polyunsaturated_fat_g: 2.0
+  cholesterol_mg: 128
+  sodium_mg: 909
+  salt_g: 2.26
+  potassium_mg: 953
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Sel et poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/veloute_de_potimarron_au_bleu_et_au_bacon_grille.jpg)

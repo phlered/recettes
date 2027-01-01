@@ -4,6 +4,34 @@ title: Ceviche de légumes
 date: "2026-12-30"
 tags: [ceviche, légumes, avocat, pamplemousse, concombre, champignons, lait de coco, coriandre, entrée, végétarien, vegan, facile]
 image: "{{ site.baseurl }}/images/ceviche_de_legumes.jpg"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 300
+  proteins_g: 2.9
+  carbohydrates_g: 16.1
+  sugars_g: 4.0
+  fiber_g: 5.2
+  fat_g: 23.1
+  saturated_fat_g: 4.0
+  monounsaturated_fat_g: 15.6
+  polyunsaturated_fat_g: 2.2
+  cholesterol_mg: 0
+  sodium_mg: 12
+  salt_g: 0.03
+  potassium_mg: 699
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "lait coco (125 ml)"
+    - "Sauce piment"
+    - "champignons de Paris, émincés (200 g)"
+    - "coriandre fraîche"
+    - "grenade"
+    - "sel"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/ceviche_de_legumes.jpg)

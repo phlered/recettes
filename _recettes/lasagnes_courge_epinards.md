@@ -3,6 +3,31 @@ date: "2026-12-19"
 layout: default
 title: Lasagnes à la courge et aux épinards
 tags: [lasagnes, courge, butternut, épinards, végétarien, plat principal, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 373
+  proteins_g: 17.3
+  carbohydrates_g: 45.9
+  sugars_g: 12.6
+  fiber_g: 6.9
+  fat_g: 11.4
+  saturated_fat_g: 5.0
+  monounsaturated_fat_g: 4.2
+  polyunsaturated_fat_g: 0.8
+  cholesterol_mg: 21
+  sodium_mg: 227
+  salt_g: 0.57
+  potassium_mg: 1440
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Noix de muscade"
+    - "Sel et poivre"
+    - "Sel et poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/lasagnes_courge_epinards.jpg)

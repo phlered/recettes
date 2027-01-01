@@ -19,6 +19,29 @@ ingredients:
   - "1 cuiller à soupe d’huile d’olive"
   - "1/2 cuiller à café de mélange de poivres concassés"
   - "1/2 cuiller à café de fleur de sel"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 314
+  proteins_g: 3.8
+  carbohydrates_g: 26.2
+  sugars_g: 10.3
+  fiber_g: 6.9
+  fat_g: 20.2
+  saturated_fat_g: 10.4
+  monounsaturated_fat_g: 6.1
+  polyunsaturated_fat_g: 0.7
+  cholesterol_mg: 44
+  sodium_mg: 350
+  salt_g: 0.87
+  potassium_mg: 661
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/veloute_carotte_chataigne.jpg)
 

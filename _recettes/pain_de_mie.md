@@ -3,6 +3,29 @@ date: "2025-12-08"
 layout: default
 title: Pain de mie
 tags: [pain, boulangerie, salé]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 481
+  proteins_g: 12.8
+  carbohydrates_g: 86.4
+  sugars_g: 7.6
+  fiber_g: 3.9
+  fat_g: 8.0
+  saturated_fat_g: 4.9
+  monounsaturated_fat_g: 1.6
+  polyunsaturated_fat_g: 0.1
+  cholesterol_mg: 20
+  sodium_mg: 910
+  salt_g: 2.28
+  potassium_mg: 271
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Pain de mie

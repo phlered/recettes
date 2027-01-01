@@ -17,6 +17,29 @@ ingredients:
   - "1 cc de piment rouge en poudre et sel pour chaque gozleme"
   - "200 g de fromage frais sec type feta"
   - "3 cs de beurre ou d'huile végétale"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 562
+  proteins_g: 17.7
+  carbohydrates_g: 87.4
+  sugars_g: 7.3
+  fiber_g: 7.8
+  fat_g: 13.2
+  saturated_fat_g: 8.3
+  monounsaturated_fat_g: 2.7
+  polyunsaturated_fat_g: 1.2
+  cholesterol_mg: 33
+  sodium_mg: 636
+  salt_g: 1.66
+  potassium_mg: 1113
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/gozleme_turque_au_fromage_et_aux_epinards.jpg)
 

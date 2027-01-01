@@ -3,6 +3,28 @@ layout: default
 title: Compotée de pomme au pain d'épices
 date: "2026-12-20"
 tags: [compotée, pomme, pain d'épices, cannelle, vanille, végétarien, dessert, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 326
+  proteins_g: 2.2
+  carbohydrates_g: 72.4
+  sugars_g: 55.4
+  fiber_g: 6.0
+  fat_g: 1.2
+  saturated_fat_g: 0.2
+  monounsaturated_fat_g: 0.3
+  polyunsaturated_fat_g: 0.3
+  cholesterol_mg: 1
+  sodium_mg: 90
+  salt_g: 0.29
+  potassium_mg: 367
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/compotee_de_pomme_au_pain_d_epices.jpg)

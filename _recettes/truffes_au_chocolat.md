@@ -12,6 +12,29 @@ ingredients:
   - "80 g de sucre glace"
   - "50 g de cacao"
 tags: [Truffes au chocolat, truffes en chocolat, chocolat noir, beurre doux, jaune d'oeuf, sucre vanillé, sucre glace, cacao, très facile, moyen, rapide]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 362
+  proteins_g: 5.5
+  carbohydrates_g: 20.2
+  sugars_g: 16.6
+  fiber_g: 5.8
+  fat_g: 27.5
+  saturated_fat_g: 17.7
+  monounsaturated_fat_g: 7.8
+  polyunsaturated_fat_g: 0.9
+  cholesterol_mg: 78
+  sodium_mg: 8
+  salt_g: 0.02
+  potassium_mg: 486
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/truffes_au_chocolat.jpg)
 

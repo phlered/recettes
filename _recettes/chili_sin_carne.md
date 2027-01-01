@@ -3,6 +3,29 @@ layout: default
 title: Chili sin carne
 date: "2026-12-20"
 tags: [chili, chili sin carne, haricots rouges, seitan, cheddar, tomates, végétarien, plat principal]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 514
+  proteins_g: 34.7
+  carbohydrates_g: 28.3
+  sugars_g: 10.1
+  fiber_g: 11.5
+  fat_g: 26.9
+  saturated_fat_g: 9.8
+  monounsaturated_fat_g: 10.2
+  polyunsaturated_fat_g: 4.2
+  cholesterol_mg: 39
+  sodium_mg: 919
+  salt_g: 2.31
+  potassium_mg: 819
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Sel et poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/chili_sin_carne.jpg)

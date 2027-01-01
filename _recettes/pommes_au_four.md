@@ -3,6 +3,28 @@ layout: default
 title: Pommes au four
 date: "2026-12-22"
 tags: [dessert, fruits, pomme, facile, rapide]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 198
+  proteins_g: 0.5
+  carbohydrates_g: 23.1
+  sugars_g: 21.1
+  fiber_g: 2.1
+  fat_g: 10.8
+  saturated_fat_g: 7.6
+  monounsaturated_fat_g: 2.4
+  polyunsaturated_fat_g: 0.3
+  cholesterol_mg: 29
+  sodium_mg: 8
+  salt_g: 0.02
+  potassium_mg: 201
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/pommes_au_four.jpeg)

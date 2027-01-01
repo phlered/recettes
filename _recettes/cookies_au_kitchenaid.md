@@ -3,6 +3,31 @@ date: "2025-12-08"
 layout: default
 title: Cookies au KitchenAid
 tags: [cookies, chocolat, sucré]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 1140
+  proteins_g: 15.9
+  carbohydrates_g: 113.4
+  sugars_g: 47.3
+  fiber_g: 9.5
+  fat_g: 66.8
+  saturated_fat_g: 44.7
+  monounsaturated_fat_g: 17.0
+  polyunsaturated_fat_g: 1.8
+  cholesterol_mg: 167
+  sodium_mg: 44
+  salt_g: 0.11
+  potassium_mg: 599
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "levure chimique"
+    - "sel"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 # Cookies au KitchenAid

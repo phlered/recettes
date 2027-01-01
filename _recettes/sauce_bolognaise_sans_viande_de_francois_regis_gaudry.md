@@ -20,6 +20,29 @@ ingredients:
   - "3 cac de paprika fumé"
   - "Une cac de moutarde à l'ancienne"
   - "Un généreux filet d'huile d'olive"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 248
+  proteins_g: 15.3
+  carbohydrates_g: 33.0
+  sugars_g: 8.8
+  fiber_g: 14.0
+  fat_g: 3.3
+  saturated_fat_g: 0.5
+  monounsaturated_fat_g: 1.4
+  polyunsaturated_fat_g: 1.0
+  cholesterol_mg: 0
+  sodium_mg: 113
+  salt_g: 0.31
+  potassium_mg: 1162
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/sauce_bolognaise_sans_viande_de_francois_regis_gaudry.jpg)
 

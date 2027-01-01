@@ -3,6 +3,30 @@ layout: default
 title: Spaghettis crème de betterave et parmesan
 date: "2026-12-30"
 tags: [spaghettis, pâtes, betterave, parmesan, fromage frais, pistaches, plat principal, végétarien, facile, rapide]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 567
+  proteins_g: 23.4
+  carbohydrates_g: 77.4
+  sugars_g: 5.7
+  fiber_g: 4.9
+  fat_g: 16.3
+  saturated_fat_g: 6.6
+  monounsaturated_fat_g: 5.1
+  polyunsaturated_fat_g: 2.5
+  cholesterol_mg: 25
+  sodium_mg: 191
+  salt_g: 0.48
+  potassium_mg: 485
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Huile d'olive"
+    - "Sel et poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/spaghettis_creme_de_betterave_et_parmesan.jpg)

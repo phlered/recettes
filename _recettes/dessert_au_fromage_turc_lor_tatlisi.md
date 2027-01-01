@@ -15,6 +15,31 @@ ingredients:
   - "1 cuillère à soupe de beurre bombée (30 gr.)"
   - "90 g (1/2 tasse) de sémoule"
   - "47 g (1/3 tasse) de farine"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 188
+  proteins_g: 3.0
+  carbohydrates_g: 38.5
+  sugars_g: 26.6
+  fiber_g: 0.6
+  fat_g: 2.2
+  saturated_fat_g: 1.4
+  monounsaturated_fat_g: 0.5
+  polyunsaturated_fat_g: 0.1
+  cholesterol_mg: 6
+  sodium_mg: 13
+  salt_g: 0.03
+  potassium_mg: 83
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "pistaches moulues ou flocons de noix de coco pour servir (facultatif)"
+  uncertain_ingredients:
+    - "pistaches moulues ou flocons de noix de coco pour servir (facultatif)"
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/dessert_au_fromage_turc_lor_tatlisi.jpg)
 

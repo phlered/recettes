@@ -3,6 +3,33 @@ date: "2025-12-24"
 layout: default
 title: Falafels express
 tags: [falafels, pois chiches, végétarien]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 386
+  proteins_g: 21.8
+  carbohydrates_g: 53.1
+  sugars_g: 3.8
+  fiber_g: 13.5
+  fat_g: 6.7
+  saturated_fat_g: 0.7
+  monounsaturated_fat_g: 1.6
+  polyunsaturated_fat_g: 2.8
+  cholesterol_mg: 0
+  sodium_mg: 100
+  salt_g: 0.28
+  potassium_mg: 865
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Sel, poivre"
+    - "Huile pour cuisson"
+  uncertain_ingredients:
+    - "1 c. à café de coriandre moulue (facultatif)"
+    - "½ c. à café de levure chimique (optionnel, mais plus moelleux)"
+  calculated_at: "2027-01-01"
 ---
 
 

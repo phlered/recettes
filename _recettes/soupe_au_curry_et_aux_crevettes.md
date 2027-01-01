@@ -3,6 +3,30 @@ date: "2026-12-20"
 layout: default
 title: Soupe au curry et aux crevettes
 tags: [soupe, curry, crevettes, curcuma, lait de coco, fenouil, entrée, plat principal]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 430
+  proteins_g: 25.5
+  carbohydrates_g: 23.6
+  sugars_g: 8.7
+  fiber_g: 6.2
+  fat_g: 24.8
+  saturated_fat_g: 18.1
+  monounsaturated_fat_g: 4.0
+  polyunsaturated_fat_g: 1.1
+  cholesterol_mg: 150
+  sodium_mg: 549
+  salt_g: 1.38
+  potassium_mg: 1146
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Quelques brins d'aneth frais"
+    - "Poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/soupe_au_curry_et_aux_crevettes.jpg)

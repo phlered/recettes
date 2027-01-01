@@ -4,6 +4,29 @@ layout: default
 title: Risotto aux cèpes et aux éclats de noix
 description: Un risotto crémeux aux cèpes et aux éclats de noix, parfait pour une soirée automnale.
 tags: [risotto, cèpes, noix, automne, plat principal, recette facile, végétarien, noël]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 513
+  proteins_g: 14.4
+  carbohydrates_g: 63.5
+  sugars_g: 3.1
+  fiber_g: 4.0
+  fat_g: 21.3
+  saturated_fat_g: 5.1
+  monounsaturated_fat_g: 8.3
+  polyunsaturated_fat_g: 6.5
+  cholesterol_mg: 12
+  sodium_mg: 706
+  salt_g: 1.8
+  potassium_mg: 475
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Sel, poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ## Ingrédients (4 personnes)

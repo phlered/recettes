@@ -19,6 +19,29 @@ ingredients:
   - "4 g de crème liquide entière"
   - "20 g de beurre salé"
   - "15 g de sucre roux non raffiné (j'ai mis de la vergeoise bien sûr !)"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 297
+  proteins_g: 5.5
+  carbohydrates_g: 28.5
+  sugars_g: 6.4
+  fiber_g: 1.2
+  fat_g: 17.5
+  saturated_fat_g: 11.5
+  monounsaturated_fat_g: 4.3
+  polyunsaturated_fat_g: 0.6
+  cholesterol_mg: 114
+  sodium_mg: 343
+  salt_g: 0.86
+  potassium_mg: 98
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/tarte_au_sucre_cedric_grolet.jpg)
 

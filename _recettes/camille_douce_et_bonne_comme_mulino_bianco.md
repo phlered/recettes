@@ -18,6 +18,30 @@ ingredients:
   - "1 zeste d'orange"
   - "1 pincée de sel"
   - "12 g de levure pour gâteaux"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 270
+  proteins_g: 5.4
+  carbohydrates_g: 32.9
+  sugars_g: 20.3
+  fiber_g: 2.8
+  fat_g: 12.2
+  saturated_fat_g: 2.4
+  monounsaturated_fat_g: 6.2
+  polyunsaturated_fat_g: 2.6
+  cholesterol_mg: 51
+  sodium_mg: 194
+  salt_g: 0.48
+  potassium_mg: 211
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients: []
+  uncertain_ingredients:
+    - "15 grammes de beurre (facultatif, vous pouvez le remplacer par une quantité égale d'huile)"
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/camille_douce_et_bonne_comme_mulino_bianco.jpg)
 

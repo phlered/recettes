@@ -14,6 +14,29 @@ ingredients:
   - "1 càs sucre"
   - "1 càs Levure boulangère instatanée"
   - "65 cl Eau tiède"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 431
+  proteins_g: 14.3
+  carbohydrates_g: 84.3
+  sugars_g: 5.1
+  fiber_g: 4.4
+  fat_g: 2.6
+  saturated_fat_g: 0.5
+  monounsaturated_fat_g: 0.6
+  polyunsaturated_fat_g: 0.5
+  cholesterol_mg: 46
+  sodium_mg: 282
+  salt_g: 0.71
+  potassium_mg: 246
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/mkhanfar_crepes_berberes_marocaines_hyper_moelleuses_et_legeres.jpg)
 

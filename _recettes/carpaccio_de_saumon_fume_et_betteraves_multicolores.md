@@ -3,6 +3,28 @@ layout: default
 title: Carpaccio de saumon fumé et betteraves multicolores
 date: "2026-12-20"
 tags: [carpaccio, saumon fumé, betteraves, betterave chioggia, radis, grenade, roquette, entrée, facile, rapide]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 277
+  proteins_g: 12.5
+  carbohydrates_g: 15.2
+  sugars_g: 14.0
+  fiber_g: 3.9
+  fat_g: 17.2
+  saturated_fat_g: 2.7
+  monounsaturated_fat_g: 10.6
+  polyunsaturated_fat_g: 2.9
+  cholesterol_mg: 32
+  sodium_mg: 624
+  salt_g: 1.48
+  potassium_mg: 743
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/carpaccio_de_saumon_fume_et_betteraves_multicolores.jpg)

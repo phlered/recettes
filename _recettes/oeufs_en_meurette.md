@@ -3,6 +3,30 @@ date: "2026-12-18"
 layout: default
 title: Oeufs en meurette
 tags: [oeufs, meurette, bourguignon, entrée chaude, entrée, plat principal, vin rouge, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 731
+  proteins_g: 28.8
+  carbohydrates_g: 42.3
+  sugars_g: 4.2
+  fiber_g: 5.2
+  fat_g: 32.9
+  saturated_fat_g: 14.3
+  monounsaturated_fat_g: 11.5
+  polyunsaturated_fat_g: 3.7
+  cholesterol_mg: 432
+  sodium_mg: 1020
+  salt_g: 4.37
+  potassium_mg: 1048
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "thym éventuellement"
+    - "laurier éventuellement"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/oeufs_en_meurette.jpg)

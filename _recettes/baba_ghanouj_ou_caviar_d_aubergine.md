@@ -14,6 +14,31 @@ ingredients:
   - "1 c-a-soupe d'huile d'olive"
   - "persil ciselé"
   - "Poivre de Cayenne"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  servings_estimated: true
+  kcal: 123
+  proteins_g: 2.7
+  carbohydrates_g: 3.7
+  sugars_g: 1.9
+  fiber_g: 3.3
+  fat_g: 9.5
+  saturated_fat_g: 1.4
+  monounsaturated_fat_g: 4.9
+  polyunsaturated_fat_g: 2.8
+  cholesterol_mg: 0
+  sodium_mg: 2
+  salt_g: 0.01
+  potassium_mg: 235
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "persil ciselé"
+    - "Poivre de Cayenne"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/baba_ghanouj_ou_caviar_d_aubergine.png)
 

@@ -3,6 +3,28 @@ layout: default
 title: Verrine de pomme et potimarron façon crumble
 date: "2026-12-30"
 tags: [verrine, pomme, potimarron, crumble, chantilly, mascarpone, dessert, végétarien, automne]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 6
+  kcal: 707
+  proteins_g: 7.2
+  carbohydrates_g: 65.8
+  sugars_g: 44.5
+  fiber_g: 4.0
+  fat_g: 45.0
+  saturated_fat_g: 30.3
+  monounsaturated_fat_g: 11.0
+  polyunsaturated_fat_g: 1.5
+  cholesterol_mg: 133
+  sodium_mg: 192
+  salt_g: 0.5
+  potassium_mg: 446
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "haute"
+  missing_ingredients: []
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/verrine_de_pomme_et_potimarron_facon_crumble.jpg)

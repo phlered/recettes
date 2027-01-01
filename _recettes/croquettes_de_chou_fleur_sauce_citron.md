@@ -3,6 +3,31 @@ layout: default
 title: Croquettes de chou-fleur, sauce citron
 date: "2026-12-20"
 tags: [croquettes, chou-fleur, citron, yaourt grec, végétarien, plat principal, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 152
+  proteins_g: 7.0
+  carbohydrates_g: 17.1
+  sugars_g: 5.3
+  fiber_g: 5.2
+  fat_g: 4.9
+  saturated_fat_g: 2.1
+  monounsaturated_fat_g: 1.2
+  polyunsaturated_fat_g: 0.8
+  cholesterol_mg: 50
+  sodium_mg: 86
+  salt_g: 0.22
+  potassium_mg: 569
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Quelques brins de persil"
+    - "Huile d'olive"
+    - "Sel et poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/croquettes_de_chou_fleur_sauce_citron.jpg)

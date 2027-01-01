@@ -22,6 +22,30 @@ ingredients:
   - "le jus d'un demi citron"
   - "50 ml d'eau de fleur d'oranger"
   - "1 cc de beurre"
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 8
+  servings_estimated: true
+  kcal: 471
+  proteins_g: 8.4
+  carbohydrates_g: 64.5
+  sugars_g: 42.3
+  fiber_g: 2.4
+  fat_g: 19.0
+  saturated_fat_g: 8.9
+  monounsaturated_fat_g: 7.0
+  polyunsaturated_fat_g: 2.0
+  cholesterol_mg: 56
+  sodium_mg: 145
+  salt_g: 0.36
+  potassium_mg: 213
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "le jus d'un demi citron"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/basboussa_aux_amandes.png)
 

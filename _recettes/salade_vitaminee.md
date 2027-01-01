@@ -3,6 +3,29 @@ layout: default
 title: Salade vitaminée
 date: "2026-12-20"
 tags: [salade, chou rouge, carottes, pois chiches, houmous, végétarien, plat principal, facile]
+nutrition:
+  version: 1
+  base: "portion"
+  servings: 4
+  kcal: 835
+  proteins_g: 30.2
+  carbohydrates_g: 80.3
+  sugars_g: 21.6
+  fiber_g: 25.6
+  fat_g: 38.6
+  saturated_fat_g: 4.9
+  monounsaturated_fat_g: 21.7
+  polyunsaturated_fat_g: 8.1
+  cholesterol_mg: 0
+  sodium_mg: 389
+  salt_g: 0.97
+  potassium_mg: 1842
+  source: "Ciqual 2025 (ANSES)"
+  confidence: "moyenne"
+  missing_ingredients:
+    - "Sel et poivre"
+  uncertain_ingredients: []
+  calculated_at: "2027-01-01"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/salade_vitaminee.jpg)
