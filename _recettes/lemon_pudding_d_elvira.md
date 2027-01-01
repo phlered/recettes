@@ -13,13 +13,13 @@ tags: [dessert, citron, pudding, lemon pudding, gâteau, végétarien, facile]
 
 ## Ingrédients
 
--   15 g de beurre pommade (+ une noix de beurre pour graisser le plat)
--   90 g de sucre
--   2 œufs
--   25 g de farine
--   125 ml de lait entier
--   1 gros citron bio
--   1 c. à café de sucre glace pour le dressage
+-   30 g de beurre pommade (+ une noix de beurre pour graisser le plat)
+-   180 g de sucre
+-   4 œufs
+-   50 g de farine
+-   250 ml de lait entier
+-   2 gros citrons bio
+-   2 c. à café de sucre glace pour le dressage
 
 ## Préparation
 
