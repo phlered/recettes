@@ -29,7 +29,7 @@ tags: [dessert, citron, pudding, lemon pudding, gâteau, végétarien, facile]
 4.  Ajouter ensuite le zeste et le jus de citron.
 5.  Fouetter puis ajouter le lait et fouetter de nouveau.
 6.  Monter les blancs en neige et les incorporer délicatement au mélange. Verser la préparation dans un plat beurré.
-7.  Cuire 35 minutes. Le mélange doit être juste pris et doré sur le dessus.
+7.  Cuire 30 à 35 minutes. Le mélange doit être juste pris et doré sur le dessus.
 8.  Servir chaud ou tiède.
 
 [Source : France Inter (Instagram)](https://www.instagram.com/reel/DcMh6xYG5ZO/)
