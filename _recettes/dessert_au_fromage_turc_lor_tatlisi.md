@@ -16,7 +16,7 @@ ingredients:
   - "90 g (1/2 tasse) de sémoule"
   - "47 g (1/3 tasse) de farine"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   servings_estimated: true
@@ -33,13 +33,51 @@ nutrition:
   sodium_mg: 13
   salt_g: 0.03
   potassium_mg: 83
+  portion_g: 103.6
+  portion_g_estime: true
+  added_sugars_g: 24.9
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 200.0
+  reperes:
+    coeur: 55
+    glycemie: 7
+    poids_satiete: 53
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 6.9
+      sel_g: 0.03
+      fibres_100kcal: 0.33
+      part_protecteurs_pct: 0.0
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 53.1
+      fibres_100kcal: 0.33
+      qualite_glucides: 0
+    poids_satiete:
+      densite_kcal_100g: 181.3
+      proteines_fibres_100kcal: 1.9
+      portion_g: 103.6
+      portion_reference_g: 125.0
+      type_plat: "dessert"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "pistaches moulues ou flocons de noix de coco pour servir (facultatif)"
   uncertain_ingredients:
     - "pistaches moulues ou flocons de noix de coco pour servir (facultatif)"
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/dessert_au_fromage_turc_lor_tatlisi.jpg)
 

@@ -19,7 +19,7 @@ ingredients:
   - "gambas (facultatif)"
 tags: [Bouillabaisse facile, bouillabaisse, pomme de terre, poireau, pulpe de tomate, ail, safran, poivre, sel, huile d'olive, vin blanc, rascasse, moules, gambas, très facile, moyen, rapide]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   servings_estimated: true
@@ -36,6 +36,44 @@ nutrition:
   sodium_mg: 600
   salt_g: 1.5
   potassium_mg: 2540
+  portion_g: 562.5
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 550.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 76
+    glycemie: 98
+    poids_satiete: 90
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 2.6
+      sel_g: 1.5
+      fibres_100kcal: 1.39
+      part_protecteurs_pct: 24.4
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 1.39
+      qualite_glucides: 100
+    poids_satiete:
+      densite_kcal_100g: 71.1
+      proteines_fibres_100kcal: 13.2
+      portion_g: 562.5
+      portion_reference_g: 350.0
+      type_plat: "plat"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
@@ -48,7 +86,7 @@ nutrition:
     - "gambas (facultatif)"
   uncertain_ingredients:
     - "gambas (facultatif)"
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/bouillabaisse_facile.jpg)
 

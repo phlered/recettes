@@ -4,7 +4,7 @@ layout: default
 title: Wellington végétarien aux champignons et aux marrons
 tags: [plat principal, végétarien, pâte feuilletée, champignons, marrons, noël]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 6
   kcal: 245
@@ -20,12 +20,50 @@ nutrition:
   sodium_mg: 401
   salt_g: 1.02
   potassium_mg: 453
+  portion_g: 183.5
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 606.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 57
+    glycemie: 87
+    poids_satiete: 47
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 26.6
+      sel_g: 1.02
+      fibres_100kcal: 1.43
+      part_protecteurs_pct: 55.0
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 1.43
+      qualite_glucides: 62
+    poids_satiete:
+      densite_kcal_100g: 133.6
+      proteines_fibres_100kcal: 3.9
+      portion_g: 183.5
+      portion_reference_g: 350.0
+      type_plat: "plat"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "Huile d’olive, sel, poivre, herbes (thym, persil)"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 

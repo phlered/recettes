@@ -1,0 +1,219 @@
+# Classification des ingrédients pour les repères nutritionnels.
+# Chaque groupe accepte :
+#   codes  : codes Ciqual exacts (optionnel)
+#   mots   : expressions recherchées dans le nom de l'ingrédient ou de l'aliment Ciqual
+#   exclure: expressions qui annulent la correspondance (optionnel)
+# Les mots sont normalisés (minuscules, sans accents) par le script.
+
+# Ordre de priorité pour le groupe principal d'un ingrédient.
+viandes_transformees:
+  mots:
+    - jambon
+    - lardon
+    - bacon
+    - saucisse
+    - merguez
+    - chorizo
+    - saucisson
+    - salami
+    - mortadelle
+    - rillettes
+    - pate de campagne
+    - pate en croute
+    - boudin
+    - andouille
+    - charcuterie
+    - viande transformee
+
+poissons_gras:
+  mots:
+    - saumon
+    - sardine
+    - maquereau
+    - hareng
+    - thon
+    - anchois
+    - truite
+    - sprat
+    - capelan
+
+legumes_secs:
+  mots:
+    - lentille
+    - pois chiche
+    - haricot rouge
+    - haricot blanc
+    - haricot mungo
+    - pois casse
+    - feve
+    - tofu
+    - tempeh
+    - edamame
+    - soja
+
+cereales_completes:
+  mots:
+    - complet
+    - complete
+    - t150
+    - t110
+    - t80
+    - avoine
+    - quinoa
+    - boulgour
+    - epeautre
+    - sarrasin
+    - orge
+    - seigle
+    - son
+    - riz brun
+    - riz semi complet
+    - pates completes
+    - pain complet
+    - pain aux cereales
+    - farine complete
+    - farine integrale
+  exclure:
+    - biscuit
+    - gateau
+    - cookie
+
+fruits_a_coque:
+  mots:
+    - amande
+    - noisette
+    - noix
+    - pistache
+    - cajou
+    - pecan
+    - pignon
+  exclure:
+    - muscade
+    - saint jacques
+    - noix de coco
+    - lait de noix
+
+matieres_grosses_vegetales:
+  mots:
+    - huile d'olive
+    - huile de colza
+    - huile de noix
+    - huile de lin
+    - huile de tournesol
+    - huile de sesame
+    - huile d'avocat
+    - huile vegetale
+    - margarine vegetale
+
+sucres_ajoutes:
+  mots:
+    - sucre
+    - miel
+    - sirop
+    - confiture
+    - marmelade
+    - confit
+    - chocolat
+    - cacao
+    - pate a tartiner
+    - nutella
+    - bonbon
+    - guimauve
+    - marshmallow
+    - biscuit
+    - gateau
+    - soda
+    - boisson sucree
+    - jus de fruits
+    - jus d'orange
+    - jus de pomme
+    - jus de raisin
+
+legumes:
+  mots:
+    - tomate
+    - poivron
+    - courgette
+    - aubergine
+    - carotte
+    - oignon
+    - echalote
+    - ail
+    - poireau
+    - epinard
+    - brocoli
+    - chou
+    - chou fleur
+    - champignon
+    - concombre
+    - radis
+    - betterave
+    - celeri
+    - fenouil
+    - courge
+    - potimarron
+    - butternut
+    - citrouille
+    - potiron
+    - haricot vert
+    - petit pois
+    - artichaut
+    - asperge
+    - navet
+    - panais
+    - topinambour
+    - salade
+    - mache
+    - roquette
+    - cresson
+    - endive
+    - blette
+    - bette
+    - chou rave
+    - poivron
+    - tomate concentre
+    - tomate concassee
+    - pulpe de tomate
+    - puree de tomate
+  exclure:
+    - pomme de terre
+    - patate douce
+    - mais
+    - frite
+
+fruits:
+  mots:
+    - pomme
+    - banane
+    - orange
+    - citron
+    - pamplemousse
+    - fraise
+    - framboise
+    - myrtille
+    - poire
+    - peche
+    - abricot
+    - prune
+    - kiwi
+    - mangue
+    - ananas
+    - melon
+    - pasteque
+    - raisin
+    - cerise
+    - figue
+    - datte
+    - grenade
+    - avocat
+    - fruits
+    - fruit
+  exclure:
+    - pomme de terre
+    - jus de
+    - confiture
+    - confit
+    - sirop
+    - sorbet
+    - glace
+    - yaourt

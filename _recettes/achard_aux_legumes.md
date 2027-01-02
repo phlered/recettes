@@ -21,7 +21,7 @@ ingredients:
   - "1 c à café graine de cumin"
   - "4 c à soupe de vinaigre blanc"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   servings_estimated: true
@@ -38,11 +38,49 @@ nutrition:
   sodium_mg: 102
   salt_g: 0.26
   potassium_mg: 1028
+  portion_g: 357.2
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: false
+  groupes:
+    legumes_g: 1279.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 95
+    glycemie: 100
+    poids_satiete: 68
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 4.7
+      sel_g: 0.26
+      fibres_100kcal: 7.79
+      part_protecteurs_pct: 89.5
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 7.79
+      qualite_glucides: 100
+    poids_satiete:
+      densite_kcal_100g: 42.5
+      proteines_fibres_100kcal: 12.0
+      portion_g: 357.2
+      portion_reference_g: 150.0
+      type_plat: "accompagnement"
   source: "Ciqual 2025 (ANSES)"
   confidence: "haute"
   missing_ingredients: []
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/achard_aux_legumes.jpg)
 

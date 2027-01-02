@@ -15,7 +15,7 @@ ingredients:
   - "le jus de 3 citrons jaunes"
   - "huile d'olive vierge extra et sel"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   servings_estimated: true
@@ -32,13 +32,51 @@ nutrition:
   sodium_mg: 37
   salt_g: 0.2
   potassium_mg: 428
+  portion_g: 151.9
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 450.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 37.5
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 97
+    glycemie: 100
+    poids_satiete: 83
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 1.9
+      sel_g: 0.2
+      fibres_100kcal: 5.18
+      part_protecteurs_pct: 74.1
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 5.18
+      qualite_glucides: 100
+    poids_satiete:
+      densite_kcal_100g: 50.6
+      proteines_fibres_100kcal: 8.9
+      portion_g: 151.9
+      portion_reference_g: 200.0
+      type_plat: "entree"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "le jus de 3 citrons jaunes"
     - "huile d'olive vierge extra et sel"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/taboule_libanais.jpg)
 

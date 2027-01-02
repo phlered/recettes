@@ -5,7 +5,7 @@ title: Risotto aux cèpes et aux éclats de noix
 description: Un risotto crémeux aux cèpes et aux éclats de noix, parfait pour une soirée automnale.
 tags: [risotto, cèpes, noix, automne, plat principal, recette facile, végétarien, noël]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   kcal: 513
@@ -21,12 +21,50 @@ nutrition:
   sodium_mg: 706
   salt_g: 1.8
   potassium_mg: 475
+  portion_g: 457.5
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 400.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 50.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 30.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 51
+    glycemie: 61
+    poids_satiete: 75
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 9.0
+      sel_g: 1.8
+      fibres_100kcal: 0.78
+      part_protecteurs_pct: 24.6
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 7.5
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 0.78
+      qualite_glucides: 19
+    poids_satiete:
+      densite_kcal_100g: 112.2
+      proteines_fibres_100kcal: 3.6
+      portion_g: 457.5
+      portion_reference_g: 350.0
+      type_plat: "plat"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "Sel, poivre"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ## Ingrédients (4 personnes)

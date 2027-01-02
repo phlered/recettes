@@ -20,7 +20,7 @@ ingredients:
   - "1 paquet de levure chimique (2 cuillères à café)"
   - "environ 1/3 tasse de noix de coco râpée non sucrée"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   servings_estimated: true
@@ -37,11 +37,49 @@ nutrition:
   sodium_mg: 167
   salt_g: 0.42
   potassium_mg: 186
+  portion_g: 199.9
+  portion_g_estime: true
+  added_sugars_g: 46.7
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 100.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 15.0
+    sucres_ajoutes_g: 375.0
+  reperes:
+    coeur: 35
+    glycemie: 13
+    poids_satiete: 55
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 14.5
+      sel_g: 0.42
+      fibres_100kcal: 0.63
+      part_protecteurs_pct: 6.3
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 1.9
+    glycemie:
+      sucres_ajoutes_pct_energie: 41.4
+      fibres_100kcal: 0.63
+      qualite_glucides: 2
+    poids_satiete:
+      densite_kcal_100g: 225.8
+      proteines_fibres_100kcal: 2.4
+      portion_g: 199.9
+      portion_reference_g: 125.0
+      type_plat: "dessert"
   source: "Ciqual 2025 (ANSES)"
   confidence: "haute"
   missing_ingredients: []
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/gateau_turc_moelleux_revani_au_sirop.jpg)
 

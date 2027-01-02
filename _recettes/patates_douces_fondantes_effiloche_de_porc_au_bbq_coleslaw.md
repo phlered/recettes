@@ -4,7 +4,7 @@ layout: default
 title: Patates douces fondantes, effiloché de porc au BBQ & coleslaw
 tags: [patates douces, pulled pork, effiloché de porc, porc, barbecue, bbq, coleslaw, plat principal]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   kcal: 707
@@ -20,13 +20,51 @@ nutrition:
   sodium_mg: 635
   salt_g: 1.59
   potassium_mg: 1315
+  portion_g: 477.6
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 280.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 15.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 46
+    glycemie: 73
+    poids_satiete: 82
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 12.3
+      sel_g: 1.59
+      fibres_100kcal: 1.25
+      part_protecteurs_pct: 14.7
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 3.8
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 1.25
+      qualite_glucides: 27
+    poids_satiete:
+      densite_kcal_100g: 148.1
+      proteines_fibres_100kcal: 5.5
+      portion_g: 477.6
+      portion_reference_g: 350.0
+      type_plat: "plat"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "Jeunes pousses"
     - "Sel et poivre"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/patates_douces_fondantes_effiloche_de_porc_au_bbq_coleslaw.jpg)

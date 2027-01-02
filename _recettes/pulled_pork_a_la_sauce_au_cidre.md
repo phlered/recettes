@@ -5,7 +5,7 @@ date: "2026-12-30"
 tags: ["plat", "viande", "porc"]
 image: "{{ site.baseurl }}/images/pulled_pork_a_la_sauce_au_cidre.jpg"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   kcal: 770
@@ -21,13 +21,51 @@ nutrition:
   sodium_mg: 305
   salt_g: 0.77
   potassium_mg: 1006
+  portion_g: 454.8
+  portion_g_estime: true
+  added_sugars_g: 3.6
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 239.0
+    fruits_g: 150.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 30.0
+    sucres_ajoutes_g: 15.0
+  reperes:
+    coeur: 33
+    glycemie: 75
+    poids_satiete: 83
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 17.4
+      sel_g: 0.77
+      fibres_100kcal: 0.35
+      part_protecteurs_pct: 21.4
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 7.5
+    glycemie:
+      sucres_ajoutes_pct_energie: 1.9
+      fibres_100kcal: 0.35
+      qualite_glucides: 100
+    poids_satiete:
+      densite_kcal_100g: 169.3
+      proteines_fibres_100kcal: 6.1
+      portion_g: 454.8
+      portion_reference_g: 350.0
+      type_plat: "plat"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "sel"
     - "poivre"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/pulled_pork_a_la_sauce_au_cidre.jpg)

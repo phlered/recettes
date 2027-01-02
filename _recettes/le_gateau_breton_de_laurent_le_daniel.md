@@ -14,7 +14,7 @@ ingredients:
   - "125 g de beurre demi sel (mou mais pas pommade)"
   - "60 g de jaunes d’oeufs (soit environ 3 gros jaunes)"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   servings_estimated: true
@@ -31,11 +31,49 @@ nutrition:
   sodium_mg: 379
   salt_g: 0.95
   potassium_mg: 57
+  portion_g: 71.1
+  portion_g_estime: true
+  added_sugars_g: 15.6
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 125.0
+  reperes:
+    coeur: 22
+    glycemie: 5
+    poids_satiete: 11
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 27.8
+      sel_g: 0.95
+      fibres_100kcal: 0.25
+      part_protecteurs_pct: 0.0
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 20.1
+      fibres_100kcal: 0.25
+      qualite_glucides: 0
+    poids_satiete:
+      densite_kcal_100g: 436.2
+      proteines_fibres_100kcal: 1.5
+      portion_g: 71.1
+      portion_reference_g: 125.0
+      type_plat: "dessert"
   source: "Ciqual 2025 (ANSES)"
   confidence: "haute"
   missing_ingredients: []
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/le_gateau_breton_de_laurent_le_daniel.jpg)
 

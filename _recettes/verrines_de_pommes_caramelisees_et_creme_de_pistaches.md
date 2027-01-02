@@ -4,7 +4,7 @@ title: "Verrines de pommes caramélisées & crème de pistaches"
 date: "2026-12-20"
 tags: [verrines, pommes caramélisées, pistache, fromage blanc, biscuits, dessert, Noël]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   kcal: 473
@@ -20,11 +20,49 @@ nutrition:
   sodium_mg: 230
   salt_g: 0.58
   potassium_mg: 447
+  portion_g: 270.8
+  portion_g_estime: false
+  added_sugars_g: 22.1
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 600.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 80.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 170.0
+  reperes:
+    coeur: 55
+    glycemie: 50
+    poids_satiete: 39
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 15.7
+      sel_g: 0.58
+      fibres_100kcal: 1.01
+      part_protecteurs_pct: 62.8
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 18.7
+      fibres_100kcal: 1.01
+      qualite_glucides: 100
+    poids_satiete:
+      densite_kcal_100g: 174.6
+      proteines_fibres_100kcal: 3.1
+      portion_g: 270.8
+      portion_reference_g: 125.0
+      type_plat: "dessert"
   source: "Ciqual 2025 (ANSES)"
   confidence: "haute"
   missing_ingredients: []
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/verrines_de_pommes_caramelisees_et_creme_de_pistaches.jpg)

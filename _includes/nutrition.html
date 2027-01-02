@@ -1,0 +1,106 @@
+{% assign n = page.nutrition %}
+{% if page.collection == 'recettes' and n %}
+<details class="nutrition-recette" id="nutrition-recette">
+  <summary class="nutrition-summary">
+    <span class="nutrition-summary-main">
+      {% if n.reperes %}
+        <span class="nutrition-kcal">≈ {{ n.kcal }} kcal <small>/ portion</small></span>
+        <span class="nutrition-macros">P {{ n.proteins_g }} g · G {{ n.carbohydrates_g }} g · L {{ n.fat_g }} g</span>
+      {% else %}
+        <span class="nutrition-kcal">Analyse nutritionnelle incomplète</span>
+        <span class="nutrition-macros">Quantités insuffisantes pour calculer les repères</span>
+      {% endif %}
+    </span>
+    <span class="nutrition-open">
+      <span class="nutrition-open-ferme">Voir l’analyse</span>
+      <span class="nutrition-open-ouvert">Masquer l’analyse</span>
+    </span>
+  </summary>
+
+  <div class="nutrition-panel">
+    {% if n.reperes %}
+      <p class="nutrition-intro">Trois repères indicatifs pour cette portion, sans note globale : <strong>Cœur</strong>, <strong>Équilibre glycémique</strong> et <strong>Poids-satiété</strong>. {% if n.reperes_estimes %}<span class="nutrition-badge-estimation">Estimation</span>{% endif %}</p>
+
+      <div class="nutrition-axes">
+        {% assign score = n.reperes.coeur %}
+        <div class="nutrition-axe">
+          <div class="nutrition-axe-head">
+            <span class="nutrition-axe-nom">Cœur</span>
+            <span class="nutrition-axe-score">{{ score }}/100</span>
+            <span class="nutrition-axe-label">{% if score >= 70 %}favorable{% elsif score >= 40 %}à équilibrer{% else %}à limiter{% endif %}</span>
+          </div>
+          <div class="nutrition-meter" role="img" aria-label="Cœur : {{ score }} sur 100">
+            <span class="nutrition-dot" style="left: {{ score }}%"></span>
+          </div>
+          <p class="nutrition-axe-detail">Acides gras saturés {{ n.reperes_detail.coeur.ags_pct_energie }} % de l’énergie · sel {{ n.reperes_detail.coeur.sel_g }} g/portion · fibres {{ n.reperes_detail.coeur.fibres_100kcal }} g/100 kcal · végétaux protecteurs {{ n.reperes_detail.coeur.part_protecteurs_pct }} %</p>
+        </div>
+
+        {% assign score = n.reperes.glycemie %}
+        <div class="nutrition-axe">
+          <div class="nutrition-axe-head">
+            <span class="nutrition-axe-nom">Équilibre glycémique</span>
+            <span class="nutrition-axe-score">{{ score }}/100</span>
+            <span class="nutrition-axe-label">{% if score >= 70 %}favorable{% elsif score >= 40 %}à équilibrer{% else %}à limiter{% endif %}</span>
+          </div>
+          <div class="nutrition-meter" role="img" aria-label="Équilibre glycémique : {{ score }} sur 100">
+            <span class="nutrition-dot" style="left: {{ score }}%"></span>
+          </div>
+          <p class="nutrition-axe-detail">Sucres ajoutés estimés {{ n.reperes_detail.glycemie.sucres_ajoutes_pct_energie }} % de l’énergie · fibres {{ n.reperes_detail.glycemie.fibres_100kcal }} g/100 kcal · qualité des glucides {{ n.reperes_detail.glycemie.qualite_glucides }}/100</p>
+        </div>
+
+        {% assign score = n.reperes.poids_satiete %}
+        <div class="nutrition-axe">
+          <div class="nutrition-axe-head">
+            <span class="nutrition-axe-nom">Poids-satiété</span>
+            <span class="nutrition-axe-score">{{ score }}/100</span>
+            <span class="nutrition-axe-label">{% if score >= 70 %}favorable{% elsif score >= 40 %}à équilibrer{% else %}à limiter{% endif %}</span>
+          </div>
+          <div class="nutrition-meter" role="img" aria-label="Poids-satiété : {{ score }} sur 100">
+            <span class="nutrition-dot" style="left: {{ score }}%"></span>
+          </div>
+          <p class="nutrition-axe-detail">Densité {{ n.reperes_detail.poids_satiete.densite_kcal_100g }} kcal/100 g · protéines + fibres {{ n.reperes_detail.poids_satiete.proteines_fibres_100kcal }} g/100 kcal · portion {{ n.reperes_detail.poids_satiete.portion_g }} g (référence {{ n.reperes_detail.poids_satiete.portion_reference_g }} g)</p>
+        </div>
+      </div>
+
+      {% if n.portion_g %}
+      {% assign facteur100 = 100.0 | divided_by: n.portion_g %}
+      <p class="nutrition-pour100">Poids de portion : ≈ {{ n.portion_g }} g (poids cru estimé avant cuisson{% if n.portion_g_estime %} · estimation{% endif %}). Pour 100 g : ≈ {{ n.kcal | times: facteur100 | round: 0 }} kcal · protéines {{ n.proteins_g | times: facteur100 | round: 1 }} g · glucides {{ n.carbohydrates_g | times: facteur100 | round: 1 }} g · lipides {{ n.fat_g | times: facteur100 | round: 1 }} g · sel {{ n.salt_g | times: facteur100 | round: 1 }} g.</p>
+      {% endif %}
+
+      <div class="nutrition-nutrients">
+        <h3>Valeurs par portion</h3>
+        <div class="nutrition-grid">
+          <div><span>Énergie</span><strong>{{ n.kcal }} kcal</strong></div>
+          <div><span>Protéines</span><strong>{{ n.proteins_g }} g</strong></div>
+          <div><span>Glucides</span><strong>{{ n.carbohydrates_g }} g</strong></div>
+          <div><span>dont sucres totaux</span><strong>{{ n.sugars_g }} g</strong></div>
+          <div><span>dont sucres ajoutés estimés</span><strong>{{ n.added_sugars_g }} g{% if n.added_sugars_estime %} <small>est.</small>{% endif %}</strong></div>
+          <div><span>Fibres</span><strong>{{ n.fiber_g }} g</strong></div>
+          <div><span>Lipides</span><strong>{{ n.fat_g }} g</strong></div>
+          <div><span>Acides gras saturés</span><strong>{{ n.saturated_fat_g }} g</strong></div>
+          <div><span>Mono-insaturés</span><strong>{{ n.monounsaturated_fat_g }} g</strong></div>
+          <div><span>Poly-insaturés</span><strong>{{ n.polyunsaturated_fat_g }} g</strong></div>
+          <div><span>Cholestérol</span><strong>{{ n.cholesterol_mg }} mg</strong></div>
+          <div><span>Sodium</span><strong>{{ n.sodium_mg }} mg</strong></div>
+          <div><span>Sel</span><strong>{{ n.salt_g }} g</strong></div>
+          <div><span>Potassium</span><strong>{{ n.potassium_mg }} mg</strong></div>
+        </div>
+      </div>
+    {% else %}
+      <p class="nutrition-alert">Cette recette ne contient pas assez de quantités exploitables pour calculer des repères fiables. Les valeurs par portion ne sont pas affichées pour éviter un résultat trompeur.</p>
+    {% endif %}
+
+    {% if n.confidence and n.confidence != "haute" %}
+      <p class="nutrition-alert">Confiance {{ n.confidence }} : certaines quantités ou certains ingrédients sont estimés ou manquants.</p>
+    {% endif %}
+    {% if n.missing_ingredients.size > 0 %}
+      <p class="nutrition-alert"><strong>Ingrédients manquants ou non reconnus :</strong> {{ n.missing_ingredients | join: ", " | escape }}</p>
+    {% endif %}
+    {% if n.uncertain_ingredients.size > 0 %}
+      <p class="nutrition-alert"><strong>Ingrédients incertains :</strong> {{ n.uncertain_ingredients | join: ", " | escape }}</p>
+    {% endif %}
+
+    <p class="nutrition-method-link">Repères indicatifs, sans diagnostic médical ni avis individuel. <a href="{{ '/reperes-nutritionnels/' | relative_url }}">Méthode, seuils et sources</a> · Source : {{ n.source | default: "Ciqual 2025 (ANSES)" }}{% if n.calculated_at %} · calcul du {{ n.calculated_at }}{% endif %}</p>
+  </div>
+</details>
+{% endif %}

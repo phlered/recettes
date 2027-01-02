@@ -20,7 +20,7 @@ ingredients:
   - "1 CS Coriandre ciselée"
   - "1 cc Cumin"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   servings_estimated: true
@@ -37,6 +37,44 @@ nutrition:
   sodium_mg: 286
   salt_g: 0.71
   potassium_mg: 339
+  portion_g: 116.2
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 255.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 94
+    glycemie: 88
+    poids_satiete: 62
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 1.4
+      sel_g: 0.71
+      fibres_100kcal: 3.14
+      part_protecteurs_pct: 54.8
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 3.14
+      qualite_glucides: 59
+    poids_satiete:
+      densite_kcal_100g: 93.8
+      proteines_fibres_100kcal: 6.0
+      portion_g: 116.2
+      portion_reference_g: 200.0
+      type_plat: "entree"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
@@ -44,7 +82,7 @@ nutrition:
     - "Les épices (varier selon l'intensité désiré)"
     - "Poivre noir"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/samoussas_de_legumes_a_lindienne.jpg)
 

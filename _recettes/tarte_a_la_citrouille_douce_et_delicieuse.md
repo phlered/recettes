@@ -19,7 +19,7 @@ ingredients:
   - "2 cuillères à soupe de rhum brun (ou Cointreau ou jus d'orange)"
   - "1 pincée de sel"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   servings_estimated: true
@@ -36,11 +36,49 @@ nutrition:
   sodium_mg: 166
   salt_g: 0.41
   potassium_mg: 224
+  portion_g: 102.6
+  portion_g_estime: true
+  added_sugars_g: 13.9
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 125.0
+    fruits_g: 200.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 60.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 115.0
+  reperes:
+    coeur: 87
+    glycemie: 45
+    poids_satiete: 57
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 2.9
+      sel_g: 0.41
+      fibres_100kcal: 0.95
+      part_protecteurs_pct: 46.9
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 26.4
+      fibres_100kcal: 0.95
+      qualite_glucides: 88
+    poids_satiete:
+      densite_kcal_100g: 206.1
+      proteines_fibres_100kcal: 3.5
+      portion_g: 102.6
+      portion_reference_g: 125.0
+      type_plat: "dessert"
   source: "Ciqual 2025 (ANSES)"
   confidence: "haute"
   missing_ingredients: []
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/tarte_a_la_citrouille_douce_et_delicieuse.jpg)
 

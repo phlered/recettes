@@ -4,7 +4,7 @@ title: Gratin de poireaux à la cancoillotte
 date: "2026-12-30"
 tags: [gratin, poireaux, cancoillotte, jambon, plat principal, facile]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   kcal: 178
@@ -20,12 +20,50 @@ nutrition:
   sodium_mg: 797
   salt_g: 1.94
   potassium_mg: 439
+  portion_g: 221.2
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 450.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 200.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 43
+    glycemie: 99
+    poids_satiete: 74
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 22.8
+      sel_g: 1.94
+      fibres_100kcal: 1.46
+      part_protecteurs_pct: 50.8
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 50.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 1.46
+      qualite_glucides: 100
+    poids_satiete:
+      densite_kcal_100g: 80.3
+      proteines_fibres_100kcal: 12.7
+      portion_g: 221.2
+      portion_reference_g: 350.0
+      type_plat: "plat"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "Sel et poivre"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/gratin_de_poireaux_a_la_cancoillotte.jpg)

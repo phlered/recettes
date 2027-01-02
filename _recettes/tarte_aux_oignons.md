@@ -24,7 +24,7 @@ ingredients:
   - "Poivre du moulin"
   - "+ éventuellement quelques branches de thym frais"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   servings_estimated: true
@@ -41,13 +41,51 @@ nutrition:
   sodium_mg: 633
   salt_g: 1.58
   potassium_mg: 498
+  portion_g: 343.8
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 600.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 50.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 41
+    glycemie: 72
+    poids_satiete: 58
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 33.1
+      sel_g: 1.58
+      fibres_100kcal: 0.61
+      part_protecteurs_pct: 43.6
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 12.5
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 0.61
+      qualite_glucides: 67
+    poids_satiete:
+      densite_kcal_100g: 228.2
+      proteines_fibres_100kcal: 2.1
+      portion_g: 343.8
+      portion_reference_g: 350.0
+      type_plat: "plat"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "Poivre du moulin"
     - "+ éventuellement quelques branches de thym frais"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/tarte_aux_oignons.jpg)
 

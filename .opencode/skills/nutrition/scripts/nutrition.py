@@ -7,6 +7,7 @@ import json
 import re
 import sys
 import unicodedata
+from datetime import date
 from pathlib import Path
 
 import yaml
@@ -15,6 +16,8 @@ RACINE = Path(__file__).resolve().parents[4]
 DATA = Path(__file__).resolve().parent.parent / "data"
 CIQUAL = DATA / "ciqual.json"
 ALIAS = DATA / "alias.yml"
+GROUPES = DATA / "groupes.yml"
+THEMES = RACINE / "_data" / "themes.yml"
 RECETTES = RACINE / "_recettes"
 
 CHAMPS = (
@@ -32,6 +35,41 @@ CHAMPS = (
     "salt_g",
     "potassium_mg",
 )
+
+GROUPES_ORDRE = (
+    "viandes_transformees",
+    "poissons_gras",
+    "legumes_secs",
+    "cereales_completes",
+    "fruits_a_coque",
+    "matieres_grosses_vegetales",
+    "sucres_ajoutes",
+    "legumes",
+    "fruits",
+)
+GROUPES_SORTIE = (
+    "legumes",
+    "fruits",
+    "legumes_secs",
+    "cereales_completes",
+    "fruits_a_coque",
+    "poissons_gras",
+    "viandes_transformees",
+    "matieres_grosses_vegetales",
+    "sucres_ajoutes",
+)
+GROUPES_BONS_GLUCIDES = {"legumes", "legumes_secs", "cereales_completes", "fruits"}
+TYPE_PORTION_REF = {
+    "entree": 200.0,
+    "aperitif": 80.0,
+    "plat": 350.0,
+    "dessert": 125.0,
+    "petit_dejeuner": 200.0,
+    "accompagnement": 150.0,
+    "base": 200.0,
+}
+_GROUPES_CACHE: dict | None = None
+_THEMES_CACHE: dict | None = None
 
 _STOPWORDS = {
     "a", "au", "aux", "avec", "bien", "bio", "de", "des", "d", "du", "en", "et", "la", "le",
@@ -521,11 +559,199 @@ def trouver_aliment(ingredient: str, aliments: list[dict], index_nom: dict[str, 
     return None, meilleur_score, "aucun"
 
 
-def calculer(texte: str, arg_aliments: list[dict], index_nom: dict[str, dict], alias: dict[str, str], forcer_auto: bool = False) -> dict:
+def charger_groupes() -> dict:
+    global _GROUPES_CACHE
+    if _GROUPES_CACHE is None:
+        try:
+            donnees = yaml.safe_load(GROUPES.read_text(encoding="utf-8")) or {}
+            _GROUPES_CACHE = donnees if isinstance(donnees, dict) else {}
+        except (OSError, yaml.YAMLError):
+            _GROUPES_CACHE = {}
+    return _GROUPES_CACHE
+
+
+def _charger_themes() -> dict:
+    global _THEMES_CACHE
+    if _THEMES_CACHE is None:
+        try:
+            donnees = yaml.safe_load(THEMES.read_text(encoding="utf-8")) or {}
+            _THEMES_CACHE = donnees if isinstance(donnees, dict) else {}
+        except (OSError, yaml.YAMLError):
+            _THEMES_CACHE = {}
+    return _THEMES_CACHE
+
+
+def _type_plat(meta: dict, slug: str | None = None) -> str:
+    themes = _charger_themes().get(slug or "", []) if slug else []
+    if isinstance(themes, str):
+        themes = [themes]
+    for type_connu in ("plat", "entree", "aperitif", "dessert", "petit_dejeuner", "accompagnement", "base"):
+        if type_connu in themes:
+            return type_connu
+    tags = meta.get("tags") if isinstance(meta.get("tags"), list) else []
+    equivalences = {
+        "entree": "entree", "entrée": "entree",
+        "aperitif": "aperitif", "apéritif": "aperitif",
+        "plat": "plat", "plat principal": "plat",
+        "dessert": "dessert",
+        "petit_dejeuner": "petit_dejeuner", "petit déjeuner": "petit_dejeuner",
+        "accompagnement": "accompagnement",
+        "base": "base",
+    }
+    for tag in tags:
+        type_tag = equivalences.get(str(tag).strip().lower())
+        if type_tag:
+            return type_tag
+    return "plat"
+
+
+def _correspond_groupe(ing_nom: str, aliment: dict, config: dict) -> bool:
+    code = str(aliment.get("code") or "")
+    codes = {str(c) for c in (config.get("codes") or [])}
+    if code and code in codes:
+        return True
+    mots_texte = config.get("mots") or []
+    if not mots_texte:
+        return False
+    tokens_ing = tokens(ing_nom)
+    tokens_aliment = tokens(str(aliment.get("nom") or ""))
+    for exclusion in config.get("exclure") or []:
+        if _contient_sequence(tokens_ing, tokens(exclusion)) or _contient_sequence(tokens_aliment, tokens(exclusion)):
+            return False
+    for mot in mots_texte:
+        motif = tokens(str(mot))
+        if _contient_sequence(tokens_ing, motif) or _contient_sequence(tokens_aliment, motif):
+            return True
+    return False
+
+
+def classer_groupe(ing_nom: str, aliment: dict, groupes: dict) -> str | None:
+    for groupe in GROUPES_ORDRE:
+        config = groupes.get(groupe)
+        if isinstance(config, dict) and _correspond_groupe(ing_nom, aliment, config):
+            return groupe
+    return None
+
+
+def est_sucre_ajoute(ing_nom: str, aliment: dict, groupes: dict) -> bool:
+    config = groupes.get("sucres_ajoutes")
+    return isinstance(config, dict) and _correspond_groupe(ing_nom, aliment, config)
+
+
+def _interpoler(valeur: float, points: list[tuple[float, float]]) -> float:
+    if not points:
+        return 0.0
+    if valeur <= points[0][0]:
+        return points[0][1]
+    for (x1, y1), (x2, y2) in zip(points, points[1:]):
+        if valeur <= x2:
+            if x2 == x1:
+                return y2
+            return y1 + (valeur - x1) * (y2 - y1) / (x2 - x1)
+    return points[-1][1]
+
+
+def _borne(valeur: float, minimum: float = 0.0, maximum: float = 100.0) -> float:
+    return max(minimum, min(maximum, valeur))
+
+
+def calculer_reperes(
+    portion: dict,
+    groupe_g: dict,
+    poids_total_g: float,
+    servings: int,
+    glucides_bons_g: float,
+    type_plat: str = "plat",
+) -> tuple[dict | None, dict | None]:
+    """Calcule les trois repères 0–100 (cœur, glycémie, poids-satiété), sans note globale."""
+    kcal = max(0.0, float(portion.get("kcal") or 0.0))
+    if kcal <= 0 or poids_total_g <= 0 or servings <= 0:
+        return None, None
+    portion_g = poids_total_g / servings
+    sat_pct = max(0.0, float(portion.get("saturated_fat_g") or 0.0) * 9.0 / kcal * 100.0)
+    sel = max(0.0, float(portion.get("salt_g") or 0.0))
+    fibres_100kcal = max(0.0, float(portion.get("fiber_g") or 0.0) * 100.0 / kcal)
+    proteines_fibres_100kcal = (
+        max(0.0, float(portion.get("proteins_g") or 0.0))
+        + max(0.0, float(portion.get("fiber_g") or 0.0))
+    ) * 100.0 / kcal
+    densite = kcal / (portion_g / 100.0) if portion_g > 0 else 0.0
+    ajoutes = max(0.0, float(portion.get("added_sugars_g") or 0.0))
+    sucres_ajoutes_pct = ajoutes * 4.0 / kcal * 100.0
+    glucides_totaux = max(0.0, float(portion.get("carbohydrates_g") or 0.0))
+    qualite_glucides = _borne(100.0 * max(0.0, glucides_bons_g) / glucides_totaux) if glucides_totaux > 1.0 else 50.0
+    part_protecteurs = _borne(
+        100.0
+        * sum(float(groupe_g.get(g) or 0.0) for g in ("legumes", "fruits", "legumes_secs", "fruits_a_coque"))
+        / poids_total_g
+    )
+    poissons_g = float(groupe_g.get("poissons_gras") or 0.0) / servings
+    viandes_g = float(groupe_g.get("viandes_transformees") or 0.0) / servings
+    huiles_g = float(groupe_g.get("matieres_grosses_vegetales") or 0.0) / servings
+    score_groupes = _interpoler(part_protecteurs, [(0.0, 0.0), (50.0, 100.0)])
+    if poissons_g >= 30.0:
+        score_groupes += 15.0
+    if huiles_g >= 10.0:
+        score_groupes += 10.0
+    if viandes_g >= 30.0:
+        score_groupes -= 25.0
+    score_groupes = _borne(score_groupes)
+
+    coeur = _borne(
+        0.35 * _interpoler(sat_pct, [(0.0, 100.0), (5.0, 90.0), (10.0, 50.0), (15.0, 0.0)])
+        + 0.25 * _interpoler(sel, [(0.0, 100.0), (1.5, 60.0), (2.5, 0.0)])
+        + 0.20 * _interpoler(fibres_100kcal, [(0.0, 0.0), (1.5, 100.0)])
+        + 0.20 * score_groupes
+    )
+    glycemie = _borne(
+        0.40 * _interpoler(sucres_ajoutes_pct, [(0.0, 100.0), (5.0, 85.0), (10.0, 50.0), (15.0, 0.0)])
+        + 0.30 * _interpoler(fibres_100kcal, [(0.0, 0.0), (1.5, 100.0)])
+        + 0.30 * qualite_glucides
+    )
+    reference = TYPE_PORTION_REF.get(type_plat, TYPE_PORTION_REF["plat"])
+    ratio_portion = portion_g / reference if reference > 0 else 1.0
+    score_portion = _interpoler(ratio_portion, [(0.0, 0.0), (0.5, 0.0), (1.0, 100.0), (1.5, 100.0), (2.0, 0.0)])
+    poids_satiete = _borne(
+        0.35 * _interpoler(densite, [(0.0, 100.0), (150.0, 80.0), (250.0, 50.0), (400.0, 0.0)])
+        + 0.35 * _interpoler(proteines_fibres_100kcal, [(0.0, 0.0), (4.0, 50.0), (8.0, 100.0)])
+        + 0.30 * score_portion
+    )
+    reperes = {
+        "coeur": int(round(coeur)),
+        "glycemie": int(round(glycemie)),
+        "poids_satiete": int(round(poids_satiete)),
+    }
+    detail = {
+        "coeur": {
+            "ags_pct_energie": round(sat_pct, 1),
+            "sel_g": round(sel, 2),
+            "fibres_100kcal": round(fibres_100kcal, 2),
+            "part_protecteurs_pct": round(part_protecteurs, 1),
+            "poissons_gras_g": round(poissons_g, 1),
+            "viandes_transformees_g": round(viandes_g, 1),
+            "huiles_vegetales_g": round(huiles_g, 1),
+        },
+        "glycemie": {
+            "sucres_ajoutes_pct_energie": round(sucres_ajoutes_pct, 1),
+            "fibres_100kcal": round(fibres_100kcal, 2),
+            "qualite_glucides": int(round(qualite_glucides)),
+        },
+        "poids_satiete": {
+            "densite_kcal_100g": round(densite, 1),
+            "proteines_fibres_100kcal": round(proteines_fibres_100kcal, 1),
+            "portion_g": round(portion_g, 1),
+            "portion_reference_g": reference,
+            "type_plat": type_plat,
+        },
+    }
+    return reperes, detail
+
+
+def calculer(texte: str, arg_aliments: list[dict], index_nom: dict[str, dict], alias: dict[str, str], forcer_auto: bool = False, slug: str | None = None) -> dict:
+    meta = _lire_meta(texte)
     servings = extraire_servings(texte)
     servings_estime = servings is None
     if servings_estime:
-        meta = _lire_meta(texte)
         tags = " ".join(str(t) for t in (meta.get("tags") or [])).lower()
         titre = str(meta.get("title") or "").lower()
         texte_repere = f"{tags} {titre}"
@@ -544,7 +770,13 @@ def calculer(texte: str, arg_aliments: list[dict], index_nom: dict[str, dict], a
         else:
             servings = 4
     bruts = extraire_ingredients(texte)
+    groupes_config = charger_groupes()
     totaux = {champ: 0.0 for champ in CHAMPS}
+    groupe_g = {groupe: 0.0 for groupe in GROUPES_SORTIE}
+    poids_total = 0.0
+    glucides_bons = 0.0
+    added_sugars_total = 0.0
+    a_sucre_ajoute = False
     details = []
     non_reconnus = []
     quantites_manquantes = []
@@ -563,6 +795,7 @@ def calculer(texte: str, arg_aliments: list[dict], index_nom: dict[str, dict], a
             non_reconnus.append(f"{brut} — {ing['probleme']}")
             details.append({**ing, "aliment": None, "score": 0.0, "statut": ing["probleme"] or "unité inconnue"})
             continue
+        poids_total += float(ing["grammes"])
         aliment, score, methode = trouver_aliment(ing, arg_aliments, index_nom, alias)
         if aliment is None and methode == "ignore":
             details.append({**ing, "aliment": None, "score": 0.0, "methode": methode, "statut": "ignoré"})
@@ -578,10 +811,25 @@ def calculer(texte: str, arg_aliments: list[dict], index_nom: dict[str, dict], a
             valeur = aliment.get(champ)
             if valeur is not None:
                 totaux[champ] += float(valeur) * facteur
-        details.append({**ing, "aliment": aliment["nom"], "code": aliment["code"], "score": round(score, 2), "methode": methode, "statut": "ok"})
+        groupe_principal = classer_groupe(ing["nom"], aliment, groupes_config)
+        if groupe_principal in groupe_g:
+            groupe_g[groupe_principal] += float(ing["grammes"])
+        if groupe_principal in GROUPES_BONS_GLUCIDES:
+            try:
+                glucides_bons += float(aliment.get("carbohydrates_g") or 0.0) * facteur
+            except (TypeError, ValueError):
+                pass
+        if est_sucre_ajoute(ing["nom"], aliment, groupes_config):
+            a_sucre_ajoute = True
+            try:
+                added_sugars_total += float(aliment.get("sugars_g") or 0.0) * facteur
+            except (TypeError, ValueError):
+                pass
+        details.append({**ing, "aliment": aliment["nom"], "code": aliment["code"], "score": round(score, 2), "methode": methode, "statut": "ok", "groupe": groupe_principal})
+    portion_brute = {champ: totaux[champ] / servings for champ in CHAMPS}
     portion = {}
     for champ in CHAMPS:
-        valeur = totaux[champ] / servings
+        valeur = portion_brute[champ]
         if champ == "kcal":
             portion[champ] = int(round(valeur))
         elif champ in {"sodium_mg", "potassium_mg", "cholesterol_mg"}:
@@ -595,18 +843,41 @@ def calculer(texte: str, arg_aliments: list[dict], index_nom: dict[str, dict], a
         confiance = "moyenne"
     if non_reconnus:
         confiance = "faible"
+    portion_g_totale = poids_total / servings if servings else 0.0
+    portion_g_estime = bool(servings_estime or quantites_manquantes or non_reconnus)
+    added_sugars_estime = bool(a_sucre_ajoute or quantites_manquantes or non_reconnus)
+    type_plat = _type_plat(meta, slug)
+    portion_brute_avec_sucre = dict(portion_brute)
+    portion_brute_avec_sucre["added_sugars_g"] = added_sugars_total / servings
+    reperes, reperes_detail = calculer_reperes(
+        portion_brute_avec_sucre,
+        groupe_g,
+        poids_total,
+        servings,
+        glucides_bons,
+        type_plat,
+    )
+    reperes_estimes = bool(portion_g_estime or added_sugars_estime)
     return {
         "nutrition": {
-            "version": 1,
+            "version": 2,
             "base": "portion",
             "servings": servings,
             **({"servings_estimated": True} if servings_estime else {}),
             **portion,
+            "portion_g": round(portion_g_totale, 1) if portion_g_totale > 0 else None,
+            "portion_g_estime": portion_g_estime,
+            "added_sugars_g": round(added_sugars_total / servings, 1),
+            "added_sugars_estime": added_sugars_estime,
+            "groupes": {f"{g}_g": round(groupe_g.get(g, 0.0), 1) for g in GROUPES_SORTIE},
+            "reperes": reperes,
+            "reperes_estimes": reperes_estimes,
+            "reperes_detail": reperes_detail,
             "source": "Ciqual 2025 (ANSES)",
             "confidence": confiance,
             "missing_ingredients": [x.split(" — ")[0] for x in non_reconnus] + quantites_manquantes,
             "uncertain_ingredients": incertains,
-            "calculated_at": __import__("datetime").date.today().isoformat(),
+            "calculated_at": date.today().isoformat(),
         },
         "details": details,
         "non_reconnus": non_reconnus,
@@ -615,8 +886,9 @@ def calculer(texte: str, arg_aliments: list[dict], index_nom: dict[str, dict], a
         "servings": servings,
     }
 
-
 def _yaml_scalaire(valeur: object) -> str:
+    if valeur is None:
+        return "null"
     if isinstance(valeur, bool):
         return "true" if valeur else "false"
     if isinstance(valeur, (int, float)):
@@ -624,18 +896,36 @@ def _yaml_scalaire(valeur: object) -> str:
     return json.dumps(str(valeur), ensure_ascii=False)
 
 
+def _ajouter_lignes_yaml(lignes: list[str], cle: str, valeur: object, indent: int) -> None:
+    prefixe = " " * indent + f"{cle}:"
+    if isinstance(valeur, dict):
+        if not valeur:
+            lignes.append(f"{prefixe} {{}}")
+            return
+        lignes.append(prefixe)
+        for sous_cle, sous_valeur in valeur.items():
+            _ajouter_lignes_yaml(lignes, str(sous_cle), sous_valeur, indent + 2)
+        return
+    if isinstance(valeur, list):
+        if not valeur:
+            lignes.append(f"{prefixe} []")
+            return
+        lignes.append(prefixe)
+        for element in valeur:
+            if isinstance(element, dict):
+                lignes.append(" " * (indent + 2) + "-")
+                for sous_cle, sous_valeur in element.items():
+                    _ajouter_lignes_yaml(lignes, str(sous_cle), sous_valeur, indent + 4)
+            else:
+                lignes.append(" " * (indent + 2) + "- " + _yaml_scalaire(element))
+        return
+    lignes.append(f"{prefixe} {_yaml_scalaire(valeur)}")
+
+
 def bloc_nutrition_yaml(nutrition: dict) -> str:
     lignes = ["nutrition:"]
     for cle, valeur in nutrition.items():
-        if isinstance(valeur, list):
-            if not valeur:
-                lignes.append(f"  {cle}: []")
-            else:
-                lignes.append(f"  {cle}:")
-                for element in valeur:
-                    lignes.append(f"    - {_yaml_scalaire(element)}")
-        else:
-            lignes.append(f"  {cle}: {_yaml_scalaire(valeur)}")
+        _ajouter_lignes_yaml(lignes, str(cle), valeur, 2)
     return "\n".join(lignes)
 
 
@@ -659,14 +949,13 @@ def remplacer_nutrition(texte: str, nutrition: dict) -> str:
                 continue
             ignorer = False
         nouvelles.append(ligne)
-    front_nouveau = "\n".join(lignes[:0]) if False else "\n".join(nouvelles)
+    front_nouveau = "\n".join(nouvelles)
     bloc = "\n" + bloc_nutrition_yaml(nutrition)
     return "---" + front_nouveau + bloc + "\n---" + reste
 
-
 def traiter_recette(chemin: Path, arg_aliments: list[dict], index_nom: dict[str, dict], alias: dict[str, str], ecrire: bool = True) -> dict:
     texte = chemin.read_text(encoding="utf-8-sig")
-    resultat = calculer(texte, arg_aliments, index_nom, alias)
+    resultat = calculer(texte, arg_aliments, index_nom, alias, slug=chemin.stem)
     if ecrire:
         nouveau = remplacer_nutrition(texte, resultat["nutrition"])
         chemin.write_text(nouveau, encoding="utf-8")
@@ -709,7 +998,13 @@ def main() -> int:
             continue
         total += 1
         n = resultat["nutrition"]
-        print(f"{chemin.stem}: {n['kcal']} kcal/portion · P {n['proteins_g']} g · G {n['carbohydrates_g']} g · L {n['fat_g']} g · {n['confidence']}")
+        reperes = n.get("reperes") or {}
+        axes = (
+            f" · Cœur {reperes.get('coeur')} · Glycémie {reperes.get('glycemie')} · Poids {reperes.get('poids_satiete')}"
+            if reperes else " · repères indisponibles"
+        )
+        portion_g = n.get("portion_g")
+        print(f"{chemin.stem}: {n['kcal']} kcal/portion · {portion_g if portion_g is not None else '?'} g · P {n['proteins_g']} g · G {n['carbohydrates_g']} g · L {n['fat_g']} g · {n['confidence']}{axes}")
         if resultat["non_reconnus"]:
             alertes += 1
             print("  non reconnus: " + " | ".join(resultat["non_reconnus"]))

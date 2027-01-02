@@ -38,5 +38,5 @@ Astuce : tape `/` dans opencode pour voir la liste des commandes.
 - Une seule commande shell simple par appel Bash (pas de `;`, `&&`, `|`), pour éviter les demandes d'autorisation.
 - Ne pas écraser une fiche ou une image existante.
 - Ne pas publier les PDF/photos sources ni de secrets ; `/push` n'ajoute que `_recettes/`, `images/` et `_data/themes.yml`.
-- Nutrition : valeurs **par portion** uniquement, calculées par `.opencode/skills/nutrition/scripts/nutrition.py` avec Ciqual 2025 ; ne jamais inventer de quantité ni de code ; conserver `confidence`, `missing_ingredients` et `uncertain_ingredients`.
+- Nutrition : valeurs **par portion** uniquement, calculées par `.opencode/skills/nutrition/scripts/nutrition.py` avec Ciqual 2025 ; ne jamais inventer de quantité ni de code ; conserver `confidence`, `missing_ingredients`, `uncertain_ingredients`, les estimations et les trois repères (`coeur`, `glycemie`, `poids_satiete`). La méthode et les sources sont dans `reperes-nutritionnels.md`.
 - Après modification de la configuration ou des commandes : quitter et relancer opencode.

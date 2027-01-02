@@ -4,7 +4,7 @@ layout: default
 title: Gougères au fromage
 tags: [gougères, fromage, apéritif, salé]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   kcal: 419
@@ -20,11 +20,49 @@ nutrition:
   sodium_mg: 643
   salt_g: 1.61
   potassium_mg: 161
+  portion_g: 188.8
+  portion_g_estime: false
+  added_sugars_g: 0.0
+  added_sugars_estime: false
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 18
+    glycemie: 46
+    poids_satiete: 38
+  reperes_estimes: false
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 35.7
+      sel_g: 1.61
+      fibres_100kcal: 0.31
+      part_protecteurs_pct: 0.0
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 0.31
+      qualite_glucides: 0
+    poids_satiete:
+      densite_kcal_100g: 221.9
+      proteines_fibres_100kcal: 4.0
+      portion_g: 188.8
+      portion_reference_g: 80.0
+      type_plat: "aperitif"
   source: "Ciqual 2025 (ANSES)"
   confidence: "haute"
   missing_ingredients: []
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 # Gougères au fromage

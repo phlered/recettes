@@ -23,7 +23,7 @@ ingredients:
   - "50 ml d'eau de fleur d'oranger"
   - "1 cc de beurre"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   servings_estimated: true
@@ -40,12 +40,50 @@ nutrition:
   sodium_mg: 145
   salt_g: 0.36
   potassium_mg: 213
+  portion_g: 185.2
+  portion_g_estime: true
+  added_sugars_g: 39.9
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 100.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 320.0
+  reperes:
+    coeur: 32
+    glycemie: 10
+    poids_satiete: 57
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 17.0
+      sel_g: 0.36
+      fibres_100kcal: 0.51
+      part_protecteurs_pct: 6.8
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 33.8
+      fibres_100kcal: 0.51
+      qualite_glucides: 0
+    poids_satiete:
+      densite_kcal_100g: 254.6
+      proteines_fibres_100kcal: 2.3
+      portion_g: 185.2
+      portion_reference_g: 125.0
+      type_plat: "dessert"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "le jus d'un demi citron"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/basboussa_aux_amandes.png)
 

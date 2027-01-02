@@ -38,6 +38,7 @@ layout: null
       </div>
     </header>
     <main class="site-main recette-main">
+      {% if page.collection == 'recettes' %}{% include nutrition.html %}{% endif %}
       {{ content }}
     </main>
     
@@ -372,6 +373,16 @@ layout: null
             updateClearButton();
           }
         }
+      }
+    })();
+    </script>
+    <script>
+    (function() {
+      const carte = document.getElementById("nutrition-recette");
+      if (!carte) return;
+      const titre = document.querySelector(".recette-main h1");
+      if (titre && titre.parentNode) {
+        titre.parentNode.insertBefore(carte, titre.nextSibling);
       }
     })();
     </script>

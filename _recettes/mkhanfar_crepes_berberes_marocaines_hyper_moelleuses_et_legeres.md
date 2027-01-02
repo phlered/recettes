@@ -15,7 +15,7 @@ ingredients:
   - "1 càs Levure boulangère instatanée"
   - "65 cl Eau tiède"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   servings_estimated: true
@@ -32,11 +32,49 @@ nutrition:
   sodium_mg: 282
   salt_g: 0.71
   potassium_mg: 246
+  portion_g: 297.8
+  portion_g_estime: true
+  added_sugars_g: 3.7
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 15.0
+  reperes:
+    coeur: 68
+    glycemie: 56
+    poids_satiete: 77
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 1.0
+      sel_g: 0.71
+      fibres_100kcal: 1.01
+      part_protecteurs_pct: 0.0
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 3.5
+      fibres_100kcal: 1.01
+      qualite_glucides: 0
+    poids_satiete:
+      densite_kcal_100g: 144.9
+      proteines_fibres_100kcal: 4.3
+      portion_g: 297.8
+      portion_reference_g: 200.0
+      type_plat: "petit_dejeuner"
   source: "Ciqual 2025 (ANSES)"
   confidence: "haute"
   missing_ingredients: []
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/mkhanfar_crepes_berberes_marocaines_hyper_moelleuses_et_legeres.jpg)
 

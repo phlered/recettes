@@ -4,7 +4,7 @@ title: Avocado toast, œuf poché et pickles de radis d'hiver
 date: "2026-12-20"
 tags: [tartine, avocado toast, œuf poché, radis, pickles, brunch, végétarien, facile, rapide]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 2
   kcal: 409
@@ -20,13 +20,51 @@ nutrition:
   sodium_mg: 217
   salt_g: 0.54
   potassium_mg: 606
+  portion_g: 304.0
+  portion_g_estime: true
+  added_sugars_g: 7.5
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 15.0
+    fruits_g: 200.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 60.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 15.0
+    sucres_ajoutes_g: 15.0
+  reperes:
+    coeur: 59
+    glycemie: 83
+    poids_satiete: 74
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 13.3
+      sel_g: 0.54
+      fibres_100kcal: 1.28
+      part_protecteurs_pct: 35.4
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 7.5
+    glycemie:
+      sucres_ajoutes_pct_energie: 7.3
+      fibres_100kcal: 1.28
+      qualite_glucides: 100
+    poids_satiete:
+      densite_kcal_100g: 134.6
+      proteines_fibres_100kcal: 3.9
+      portion_g: 304.0
+      portion_reference_g: 200.0
+      type_plat: "petit_dejeuner"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "Sel et poivre"
   uncertain_ingredients:
     - "1 pincée de piment en poudre (facultatif)"
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/avocado_toast_oeuf_poche_et_pickles_de_radis_d_hiver.jpg)

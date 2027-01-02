@@ -4,7 +4,7 @@ layout: default
 title: Cake aux fruits confits
 tags: [cake, fruits confits, sucré]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   servings_estimated: true
@@ -21,11 +21,49 @@ nutrition:
   sodium_mg: 192
   salt_g: 0.48
   potassium_mg: 126
+  portion_g: 109.5
+  portion_g_estime: true
+  added_sugars_g: 19.5
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 200.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 175.0
+  reperes:
+    coeur: 37
+    glycemie: 32
+    poids_satiete: 43
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 25.9
+      sel_g: 0.48
+      fibres_100kcal: 0.42
+      part_protecteurs_pct: 22.8
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 24.1
+      fibres_100kcal: 0.42
+      qualite_glucides: 77
+    poids_satiete:
+      densite_kcal_100g: 295.9
+      proteines_fibres_100kcal: 1.9
+      portion_g: 109.5
+      portion_reference_g: 125.0
+      type_plat: "dessert"
   source: "Ciqual 2025 (ANSES)"
   confidence: "haute"
   missing_ingredients: []
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 # Cake aux fruits confits

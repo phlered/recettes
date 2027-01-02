@@ -4,7 +4,7 @@ title: Sbriciolata au citron
 date: "2027-01-01"
 tags: [dessert, tarte, citron, sbriciolata, crumble, italien, végétarien, facile]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   kcal: 504
@@ -20,12 +20,50 @@ nutrition:
   sodium_mg: 161
   salt_g: 0.4
   potassium_mg: 216
+  portion_g: 189.2
+  portion_g_estime: true
+  added_sugars_g: 36.1
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 100.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 290.0
+  reperes:
+    coeur: 30
+    glycemie: 8
+    poids_satiete: 55
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 16.6
+      sel_g: 0.4
+      fibres_100kcal: 0.36
+      part_protecteurs_pct: 6.6
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 28.7
+      fibres_100kcal: 0.36
+      qualite_glucides: 2
+    poids_satiete:
+      densite_kcal_100g: 266.3
+      proteines_fibres_100kcal: 2.3
+      portion_g: 189.2
+      portion_reference_g: 125.0
+      type_plat: "dessert"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "Le zeste râpé d'1 citron non traité"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/sbriciolata_au_citron.jpg)

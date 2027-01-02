@@ -4,7 +4,7 @@ layout: default
 title: Oeufs en meurette
 tags: [oeufs, meurette, bourguignon, entrée chaude, entrée, plat principal, vin rouge, facile]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   kcal: 731
@@ -20,13 +20,51 @@ nutrition:
   sodium_mg: 1020
   salt_g: 4.37
   potassium_mg: 1048
+  portion_g: 538.8
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 400.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 200.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 12
+    glycemie: 70
+    poids_satiete: 77
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 17.7
+      sel_g: 4.37
+      fibres_100kcal: 0.71
+      part_protecteurs_pct: 18.6
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 50.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 0.71
+      qualite_glucides: 54
+    poids_satiete:
+      densite_kcal_100g: 135.7
+      proteines_fibres_100kcal: 4.6
+      portion_g: 538.8
+      portion_reference_g: 350.0
+      type_plat: "plat"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "thym éventuellement"
     - "laurier éventuellement"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/oeufs_en_meurette.jpg)

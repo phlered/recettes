@@ -698,3 +698,284 @@ mark {
 .footer-home:hover {
   color: #c7d9ff;
 }
+
+/* =====================
+   Panneau nutrition par portion
+   ===================== */
+.nutrition-recette {
+  margin: 0 0 22px;
+  border: 1px solid rgba(232, 236, 242, 0.18);
+  border-radius: 14px;
+  background: rgba(15, 19, 29, 0.72);
+  color: #e8ecf2;
+  overflow: hidden;
+}
+
+.nutrition-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 13px 16px;
+  cursor: pointer;
+  list-style: none;
+  background: linear-gradient(90deg, rgba(255, 215, 0, 0.08), rgba(15, 19, 29, 0.2));
+}
+
+.nutrition-summary::-webkit-details-marker {
+  display: none;
+}
+
+.nutrition-summary:focus-visible {
+  outline: 2px solid #ffd700;
+  outline-offset: -3px;
+}
+
+.nutrition-summary-main {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  min-width: 0;
+}
+
+.nutrition-kcal {
+  font-size: 1.16rem;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+  color: #fff3c4;
+}
+
+.nutrition-kcal small {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #b8c2d0;
+}
+
+.nutrition-macros {
+  font-size: 0.86rem;
+  color: #b8c2d0;
+}
+
+.nutrition-open {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #ffd700;
+  white-space: nowrap;
+}
+
+.nutrition-open-ouvert {
+  display: none;
+}
+
+.nutrition-recette[open] .nutrition-open-ferme {
+  display: none;
+}
+
+.nutrition-recette[open] .nutrition-open-ouvert {
+  display: inline;
+}
+
+.nutrition-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  border-top: 1px solid rgba(232, 236, 242, 0.12);
+  background: rgba(10, 14, 22, 0.45);
+}
+
+.nutrition-intro,
+.nutrition-axe-detail,
+.nutrition-pour100,
+.nutrition-method-link {
+  margin: 0;
+  color: #b8c2d0;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.nutrition-intro strong {
+  color: #e8ecf2;
+}
+
+.nutrition-badge-estimation {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(251, 191, 36, 0.16);
+  color: #fbbf24;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  vertical-align: 1px;
+}
+
+.nutrition-axes {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.nutrition-axe {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nutrition-axe-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.nutrition-axe-nom {
+  font-weight: 700;
+  font-size: 0.94rem;
+}
+
+.nutrition-axe-score {
+  font-weight: 750;
+  font-size: 0.9rem;
+  color: #fff3c4;
+  font-variant-numeric: tabular-nums;
+}
+
+.nutrition-axe-label {
+  color: #b8c2d0;
+  font-size: 0.8rem;
+}
+
+.nutrition-meter {
+  position: relative;
+  height: 13px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #c94b4b 0%, #e39a2b 50%, #45a86b 100%);
+  border: 1px solid rgba(232, 236, 242, 0.16);
+  margin: 0 7px;
+}
+
+.nutrition-dot {
+  position: absolute;
+  top: 50%;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #f8fafc;
+  border: 3px solid #0f1117;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.55);
+  transform: translate(-50%, -50%);
+}
+
+.nutrition-nutrients h3 {
+  margin: 0 0 9px;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.nutrition-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.nutrition-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 9px;
+  border: 1px solid rgba(232, 236, 242, 0.1);
+  border-radius: 8px;
+  background: rgba(15, 19, 29, 0.55);
+  min-width: 0;
+}
+
+.nutrition-grid span {
+  color: #b8c2d0;
+  font-size: 0.74rem;
+  line-height: 1.25;
+}
+
+.nutrition-grid strong {
+  font-size: 0.88rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.nutrition-grid small {
+  color: #fbbf24;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.nutrition-alert {
+  margin: 0;
+  padding: 9px 11px;
+  border-left: 3px solid #fbbf24;
+  border-radius: 7px;
+  background: rgba(251, 191, 36, 0.08);
+  color: #d8cfec;
+  font-size: 0.83rem;
+  line-height: 1.45;
+}
+
+.nutrition-method-link {
+  padding-top: 3px;
+  font-size: 0.78rem;
+}
+
+.nutrition-method-link a {
+  color: #ffd700;
+}
+
+@media (max-width: 700px) {
+  .nutrition-summary {
+    padding: 12px 13px;
+  }
+
+  .nutrition-panel {
+    padding: 13px;
+  }
+
+  .nutrition-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nutrition-summary-main {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+}
+
+@media print {
+  .nutrition-recette {
+    break-inside: avoid;
+    border-color: #999;
+    background: #fff;
+    color: #111;
+  }
+
+  .nutrition-panel {
+    background: #fff;
+  }
+
+  .nutrition-intro,
+  .nutrition-axe-detail,
+  .nutrition-pour100,
+  .nutrition-method-link,
+  .nutrition-grid span,
+  .nutrition-axe-label,
+  .nutrition-macros {
+    color: #333;
+  }
+
+  .nutrition-kcal,
+  .nutrition-axe-score {
+    color: #111;
+  }
+}

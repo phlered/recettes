@@ -4,7 +4,7 @@ title: Lemon pudding d'Elvira
 date: "2027-01-01"
 tags: [dessert, citron, pudding, lemon pudding, gâteau, végétarien, facile]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   servings_estimated: true
@@ -21,11 +21,49 @@ nutrition:
   sodium_mg: 45
   salt_g: 0.11
   potassium_mg: 134
+  portion_g: 115.0
+  portion_g_estime: true
+  added_sugars_g: 23.7
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 200.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 190.0
+  reperes:
+    coeur: 35
+    glycemie: 6
+    poids_satiete: 61
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 15.6
+      sel_g: 0.11
+      fibres_100kcal: 0.14
+      part_protecteurs_pct: 21.7
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 46.0
+      fibres_100kcal: 0.14
+      qualite_glucides: 10
+    poids_satiete:
+      densite_kcal_100g: 179.0
+      proteines_fibres_100kcal: 2.6
+      portion_g: 115.0
+      portion_reference_g: 125.0
+      type_plat: "dessert"
   source: "Ciqual 2025 (ANSES)"
   confidence: "haute"
   missing_ingredients: []
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/lemon_pudding_d_elvira.jpg)

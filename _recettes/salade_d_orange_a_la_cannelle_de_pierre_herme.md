@@ -4,7 +4,7 @@ title: Salade d'orange à la cannelle de Pierre Hermé
 date: "2026-12-22"
 tags: [dessert, fruits, orange, cannelle, grenade, pain d'épices, sorbet au citron, noël, facile]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   servings_estimated: true
@@ -21,6 +21,23 @@ nutrition:
   sodium_mg: 0
   salt_g: 0.0
   potassium_mg: 0
+  portion_g: null
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 0.0
+  reperes: null
+  reperes_estimes: true
+  reperes_detail: null
   source: "Ciqual 2025 (ANSES)"
   confidence: "faible"
   missing_ingredients:
@@ -33,7 +50,7 @@ nutrition:
     - "Du sorbet au citron"
   uncertain_ingredients:
     - "Du zeste de citron (facultatif)"
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/salade_d_orange_a_la_cannelle_de_pierre_herme.jpg)

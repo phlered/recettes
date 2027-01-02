@@ -19,7 +19,7 @@ ingredients:
   - "1 pincée de sel"
   - "12 g de levure pour gâteaux"
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   servings_estimated: true
@@ -36,12 +36,50 @@ nutrition:
   sodium_mg: 194
   salt_g: 0.48
   potassium_mg: 211
+  portion_g: 110.3
+  portion_g_estime: true
+  added_sugars_g: 17.2
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 167.0
+    fruits_g: 150.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 67.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 38.0
+    sucres_ajoutes_g: 212.0
+  reperes:
+    coeur: 76
+    glycemie: 39
+    poids_satiete: 54
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 8.0
+      sel_g: 0.48
+      fibres_100kcal: 1.02
+      part_protecteurs_pct: 43.5
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 4.8
+    glycemie:
+      sucres_ajoutes_pct_energie: 25.5
+      fibres_100kcal: 1.02
+      qualite_glucides: 63
+    poids_satiete:
+      densite_kcal_100g: 245.1
+      proteines_fibres_100kcal: 3.0
+      portion_g: 110.3
+      portion_reference_g: 125.0
+      type_plat: "dessert"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients: []
   uncertain_ingredients:
     - "15 grammes de beurre (facultatif, vous pouvez le remplacer par une quantité égale d'huile)"
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/camille_douce_et_bonne_comme_mulino_bianco.jpg)
 

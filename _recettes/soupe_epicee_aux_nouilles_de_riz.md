@@ -4,7 +4,7 @@ title: Soupe épicée aux nouilles de riz
 date: "2026-12-30"
 tags: [soupe, nouilles de riz, brocoli, curry, gingembre, piment, végétarien, vegan]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   kcal: 370
@@ -20,6 +20,44 @@ nutrition:
   sodium_mg: 29
   salt_g: 0.07
   potassium_mg: 478
+  portion_g: 184.5
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 303.0
+    fruits_g: 50.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 15.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 97
+    glycemie: 74
+    poids_satiete: 43
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 2.2
+      sel_g: 0.07
+      fibres_100kcal: 1.86
+      part_protecteurs_pct: 47.8
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 3.8
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 1.86
+      qualite_glucides: 13
+    poids_satiete:
+      densite_kcal_100g: 200.8
+      proteines_fibres_100kcal: 4.3
+      portion_g: 184.5
+      portion_reference_g: 350.0
+      type_plat: "plat"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
@@ -29,7 +67,7 @@ nutrition:
     - "Graines de sésame grillées"
     - "Sauce soja"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/soupe_epicee_aux_nouilles_de_riz.jpg)

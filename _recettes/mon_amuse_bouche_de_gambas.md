@@ -13,7 +13,7 @@ ingredients:
   - "2 cuillères à soupe d'huile d'olive"
 tags: [Mon Amuse-bouche de Gambas, bouchée ou amuse-bouche, gambas, carré frais, miel, sésame, mélange 5 baies, huile d'olive, facile, bon marché, rapide]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 4
   servings_estimated: true
@@ -30,13 +30,51 @@ nutrition:
   sodium_mg: 90
   salt_g: 0.22
   potassium_mg: 164
+  portion_g: 78.8
+  portion_g_estime: true
+  added_sugars_g: 3.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 30.0
+    sucres_ajoutes_g: 15.0
+  reperes:
+    coeur: 38
+    glycemie: 24
+    poids_satiete: 87
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 10.8
+      sel_g: 0.22
+      fibres_100kcal: 0.0
+      part_protecteurs_pct: 0.0
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 7.5
+    glycemie:
+      sucres_ajoutes_pct_energie: 8.6
+      fibres_100kcal: 0.0
+      qualite_glucides: 0
+    poids_satiete:
+      densite_kcal_100g: 179.6
+      proteines_fibres_100kcal: 7.5
+      portion_g: 78.8
+      portion_reference_g: 80.0
+      type_plat: "aperitif"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
     - "sésame"
     - "mélange 5 baies"
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 ![illustration de la recette]({{ site.baseurl }}/images/mon_amuse_bouche_de_gambas.jpg)
 

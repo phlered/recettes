@@ -4,7 +4,7 @@ layout: default
 title: Broyé du Poitou
 tags: [broyé, poitou, gâteau, sucré]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 8
   servings_estimated: true
@@ -21,11 +21,49 @@ nutrition:
   sodium_mg: 651
   salt_g: 1.63
   potassium_mg: 311
+  portion_g: 301.6
+  portion_g_estime: true
+  added_sugars_g: 68.5
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 0.0
+    fruits_g: 0.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 0.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 0.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 550.0
+  reperes:
+    coeur: 18
+    glycemie: 8
+    poids_satiete: 7
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 29.8
+      sel_g: 1.63
+      fibres_100kcal: 0.39
+      part_protecteurs_pct: 0.0
+      poissons_gras_g: 0.0
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 20.1
+      fibres_100kcal: 0.39
+      qualite_glucides: 0
+    poids_satiete:
+      densite_kcal_100g: 451.3
+      proteines_fibres_100kcal: 1.6
+      portion_g: 301.6
+      portion_reference_g: 125.0
+      type_plat: "dessert"
   source: "Ciqual 2025 (ANSES)"
   confidence: "haute"
   missing_ingredients: []
   uncertain_ingredients: []
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 # Broyé du Poitou

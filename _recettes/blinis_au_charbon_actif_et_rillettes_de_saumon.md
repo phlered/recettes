@@ -4,7 +4,7 @@ title: Blinis au charbon actif et rillettes de saumon
 date: "2026-12-30"
 tags: [blinis, charbon actif, saumon, rillettes, saumon fumé, apéritif, entrée, poisson, facile]
 nutrition:
-  version: 1
+  version: 2
   base: "portion"
   servings: 6
   kcal: 315
@@ -20,6 +20,44 @@ nutrition:
   sodium_mg: 562
   salt_g: 1.4
   potassium_mg: 578
+  portion_g: 236.1
+  portion_g_estime: true
+  added_sugars_g: 0.0
+  added_sugars_estime: true
+  groupes:
+    legumes_g: 100.0
+    fruits_g: 300.0
+    legumes_secs_g: 0.0
+    cereales_completes_g: 200.0
+    fruits_a_coque_g: 0.0
+    poissons_gras_g: 380.0
+    viandes_transformees_g: 0.0
+    matieres_grosses_vegetales_g: 0.0
+    sucres_ajoutes_g: 0.0
+  reperes:
+    coeur: 71
+    glycemie: 93
+    poids_satiete: 64
+  reperes_estimes: true
+  reperes_detail:
+    coeur:
+      ags_pct_energie: 7.2
+      sel_g: 1.4
+      fibres_100kcal: 1.14
+      part_protecteurs_pct: 28.2
+      poissons_gras_g: 63.3
+      viandes_transformees_g: 0.0
+      huiles_vegetales_g: 0.0
+    glycemie:
+      sucres_ajoutes_pct_energie: 0.0
+      fibres_100kcal: 1.14
+      qualite_glucides: 100
+    poids_satiete:
+      densite_kcal_100g: 133.5
+      proteines_fibres_100kcal: 8.0
+      portion_g: 236.1
+      portion_reference_g: 80.0
+      type_plat: "aperitif"
   source: "Ciqual 2025 (ANSES)"
   confidence: "moyenne"
   missing_ingredients:
@@ -28,7 +66,7 @@ nutrition:
     - "Quelques brins d'aneth"
   uncertain_ingredients:
     - "1 c. à café de charbon actif (facultatif)"
-  calculated_at: "2027-01-01"
+  calculated_at: "2027-01-02"
 ---
 
 ![illustration de la recette]({{ site.baseurl }}/images/blinis_au_charbon_actif_et_rillettes_de_saumon.jpg)
