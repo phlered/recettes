@@ -79,7 +79,8 @@ Un carré de beurre de 10 g contient environ 75 kcal, mais sa densité énergét
 
 ## 3. Affichage et limites
 
-- Un point par repère sur une échelle commune 0–100, avec fond dégradé discret et libellé textuel (`à limiter`, `à équilibrer`, `favorable`).
+- Sous le titre de la fiche, le bandeau compact est **un bouton cliquable** : il affiche les calories de la portion (`≈ 257 kcal`) et trois mini-barres avec des icônes — cœur pour **Cœur**, carré de sucre pour **Équilibre glycémique**, silhouette pour **Poids-satiété**. Toucher n'importe où sur le bandeau ouvre ou referme l'analyse détaillée. Le texte « / portion », les valeurs par portion et les explications n'apparaissent que dans l'analyse ouverte.
+- Dans l'analyse détaillée, un point par repère sur une échelle commune 0–100, avec fond dégradé discret et libellé textuel (`à limiter`, `à équilibrer`, `favorable`).
 - Un badge **Estimation** quand les portions sont estimées, que des quantités manquent ou que les sucres ajoutés sont déduits des ingrédients.
 - Pas de points si les données sont insuffisantes ; par exemple une recette sans quantités exploitables affiche « analyse incomplète ».
 - Les repères ne tiennent pas compte d'une allergie, d'une maladie chronique, d'un traitement, d'une grossesse, d'un trouble du comportement alimentaire ni des préférences personnelles. En cas de diabète, de maladie cardiovasculaire, de maladie rénale ou de poids problématique, l'avis d'un médecin ou d'un diététicien reste indispensable.
